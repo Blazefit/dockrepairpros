@@ -12,4 +12,4 @@ src/pages/**
 !src/pages/404.md
 !src/pages/about.md
 !src/pages/get-featured.md
-!src/pages/thank-you.md
+!src/pages/thank-you.njk
