@@ -1,0 +1,122 @@
+---
+layout: base.njk
+title: Dock Repair Near Me
+description: Find dock repair companies near you. Search local dock builders for repair, new docks, floating docks, boat lifts, and marine construction.
+permalink: /index.html
+---
+
+<section class="hero">
+  <div class="container">
+    <h1>Dock Repair Near Me</h1>
+    <p class="hero-subtitle">{{ config.description }}</p>
+
+    <div class="search-box">
+      <input type="text" id="searchInput" placeholder="Search by name, city, state, or ZIP code..." aria-label="Search">
+      <button type="button" id="searchBtn" aria-label="Search">Search</button>
+    </div>
+
+    <div id="searchResults" class="search-results" style="display: none;"></div>
+  </div>
+</section>
+
+<section class="intro-section">
+  <div class="container">
+    <div class="intro-grid">
+      <div>
+        <h2>Find a dock repair company</h2>
+        <p>Search this directory for dock repair companies near you by city or ZIP. Listings focus on {{ config.niche }}, including floating docks, boat lifts, pilings, decking replacement, and seawall work when a company offers those services. Popular search areas include Cape Coral FL, Lake of the Ozarks MO, Charleston SC, and Jacksonville FL.</p>
+      </div>
+      <div>
+        <h2>About dock repair projects</h2>
+        <p>Dock repair and new dock costs vary by water depth, materials, access, and local permitting. Ask for a written scope, materials list, and warranty. We do not publish prices here because quotes differ by site and job.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+{% if config.serviceTypes and config.serviceTypes.length %}
+<section class="services-section">
+  <div class="container">
+    <h2>Common service types</h2>
+    <p class="section-lead">Companies in this niche often offer some or all of the following. Each listing shows the services we know about for that business.</p>
+    <ul class="service-type-list">
+      {% for service in config.serviceTypes %}
+      <li>{{ service }}</li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>
+{% endif %}
+
+<section class="featured-section">
+  <div class="container">
+    <h2>Featured {{ config.servicePlural }}</h2>
+    {% set featuredListings = listingsData.listings | selectattr('featured') | list %}
+    {% if featuredListings.length > 0 %}
+    <div class="listings-grid">
+      {% for listing in featuredListings %}
+        <article class="listing-card">
+          <div class="listing-header">
+            <h3><a href="{{ ('/listing/' + listing.id + '/') | url }}">{{ listing.name }}</a></h3>
+            <span class="featured-badge">Featured</span>
+          </div>
+          <p class="listing-location">{{ listing.city }}, {{ listing.state }} {{ listing.zip }}</p>
+          {% if listing.services %}
+          <p class="listing-services">{{ listing.services }}</p>
+          {% endif %}
+          {% if listing.phone %}
+          <p class="listing-phone"><strong>Phone:</strong> {{ listing.phone }}</p>
+          {% endif %}
+          <a href="{{ ('/listing/' + listing.id + '/') | url }}" class="btn btn-primary">View Details</a>
+        </article>
+      {% endfor %}
+    </div>
+    {% elif listingsData.listings.length == 0 %}
+    <p class="empty-state">Listings are being added. Use Get Featured to request inclusion, or check back soon for dock repair companies in your area.</p>
+    {% else %}
+    <p class="empty-state">No featured listings right now. Browse by state below or search for dock repair near you.</p>
+    {% endif %}
+  </div>
+</section>
+
+<section class="know-section">
+  <div class="container">
+    <h2>What to know before hiring</h2>
+    <ul class="know-list">
+      <li>Ask whether the company is licensed and insured for marine or contractor work where your locality requires it. Request a license number when applicable.</li>
+      <li>Confirm who pulls permits for docks, lifts, or seawall work, and whether inspections are part of the process in your area.</li>
+      <li>Request a written scope covering materials (wood, composite, aluminum), pilings or floats, hardware, and timeline.</li>
+      <li>Ask what warranty covers structure, decking, and workmanship, and what is excluded (storm damage, normal wear, water levels).</li>
+    </ul>
+  </div>
+</section>
+
+<section class="browse-section">
+  <div class="container">
+    <h2>Browse by State</h2>
+    {% if listingsData.listings.length == 0 %}
+    <p class="empty-state">No state pages yet. When listings are published, you will be able to browse dock repair companies by state and city.</p>
+    {% else %}
+    <div class="state-grid">
+      {% for state, stateListings in listingsData.listingsByState %}
+      <a href="{{ ('/' + state.toLowerCase() + '/') | url }}" class="state-card">
+        <h3>{{ state }}</h3>
+        <p>{{ stateListings.length }} listing{% if stateListings.length != 1 %}s{% endif %}</p>
+      </a>
+      {% endfor %}
+    </div>
+    {% endif %}
+  </div>
+</section>
+
+<section class="cta-section">
+  <div class="container">
+    <div class="cta-box">
+      <h2>List Your Dock Repair Business</h2>
+      <p>Get featured in our directory and reach property owners searching for dock repair near them.</p>
+      <a href="{{ '/get-featured/' | url }}" class="btn btn-secondary">Get Featured Today</a>
+    </div>
+  </div>
+</section>
+
+<script src="{{ '/js/search.js' | url }}"></script>
