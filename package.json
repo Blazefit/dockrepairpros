@@ -1,0 +1,20 @@
+{
+  "name": "dockrepairpros",
+  "version": "1.0.0",
+  "description": "Dock repair and dock building directory (dockrepairpros.com)",
+  "scripts": {
+    "build": "node build.js",
+    "serve": "npx @11ty/eleventy --serve",
+    "clean": "rm -rf _site"
+  },
+  "keywords": [
+    "directory",
+    "local-business",
+    "static-site"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@11ty/eleventy": "^2.0.1"
+  }
+}

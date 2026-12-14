@@ -1,0 +1,33 @@
+{
+  "siteName": "Dock Repair Pros",
+  "serviceName": "dock repair company",
+  "servicePlural": "dock repair companies",
+  "niche": "dock repair and dock building",
+  "domain": "https://blazefit.github.io",
+  "basePath": "/dockrepairpros",
+  "description": "Find local dock repair and dock building companies near you. Browse listings for dock repair, new docks, floating docks, boat lifts, pilings, decking, and marine construction across lake and coastal communities.",
+  "contactEmail": "listings@dockrepairpros.com-PLACEHOLDER",
+  "formSubmitProvider": "formsubmit",
+  "formSubmitUrl": "https://formsubmit.co/",
+  "serviceTypes": [
+    "Dock repair",
+    "Dock building / new docks",
+    "Floating docks",
+    "Boat lifts (install / repair)",
+    "Pilings",
+    "Decking replacement",
+    "Seawall / bulkhead work",
+    "Marine construction (general)"
+  ],
+  "colors": {
+    "primary": "#1a4a5c",
+    "primaryDark": "#123845",
+    "secondary": "#3d6b4f",
+    "text": "#1c2428",
+    "textLight": "#5a6a72",
+    "background": "#ffffff",
+    "backgroundAlt": "#f2f5f6",
+    "border": "#d3dce0"
+  },
+  "isDemo": false
+}
