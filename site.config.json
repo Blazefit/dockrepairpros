@@ -3,10 +3,10 @@
   "serviceName": "dock repair company",
   "servicePlural": "dock repair companies",
   "niche": "dock repair and dock building",
-  "domain": "https://blazefit.github.io",
-  "basePath": "/dockrepairpros",
+  "domain": "https://dockrepairpros.com",
+  "basePath": "",
   "description": "Find local dock repair and dock building companies near you. Browse listings for dock repair, new docks, floating docks, boat lifts, pilings, decking, and marine construction across lake and coastal communities.",
-  "contactEmail": "listings@dockrepairpros.com-PLACEHOLDER",
+  "contactEmail": "listings@dockrepairpros.com",
   "formSubmitProvider": "formsubmit",
   "formSubmitUrl": "https://formsubmit.co/",
   "serviceTypes": [
