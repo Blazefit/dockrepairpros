@@ -46,7 +46,7 @@ function yamlQuote(value) {
 }
 
 function removeGeneratedPages() {
-  const keep = new Set(['404.md', 'about.md', 'get-featured.md', 'thank-you.md']);
+  const keep = new Set(['404.md', 'about.md', 'get-featured.md', 'thank-you.njk']);
 
   fs.readdirSync(pagesDir, { withFileTypes: true }).forEach(entry => {
     if (keep.has(entry.name)) return;
@@ -126,7 +126,7 @@ Object.keys(listingsByState).forEach(state => {
 layout: state.njk
 state: ${yamlQuote(state)}
 cities: ${JSON.stringify(citiesInState)}
-title: ${yamlQuote(`${config.servicePlural} in ${state}`)}
+title: ${yamlQuote(`${config.servicePlural.charAt(0).toUpperCase()}${config.servicePlural.slice(1)} in ${state}`)}
 description: ${yamlQuote(`Find trusted ${config.servicePlural} in ${state}. Browse our directory of ${stateListings.length} ${config.serviceName} companies.`)}
 permalink: /${stateSlug}/index.html
 ---`;
