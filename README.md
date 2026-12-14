@@ -2,9 +2,9 @@
 
 Directory site for dock repair and dock building companies. Built from the [Blazefit/directory-template](https://github.com/Blazefit/directory-template) (Eleventy + `site.config.json` + `listings.json`).
 
-**Live (GitHub Pages):** https://blazefit.github.io/dockrepairpros/
+**Live:** https://dockrepairpros.com
 
-**Future custom domain:** https://dockrepairpros.com (not live yet; do not add a `CNAME` file until the domain is owned)
+**GitHub Pages project URL (legacy path):** https://blazefit.github.io/dockrepairpros/ (redirects once the custom domain is set)
 
 ## Quick Start
 
@@ -25,13 +25,13 @@ Edit `site.config.json`:
 | `siteName` / `serviceName` / `servicePlural` | Brand and copy |
 | `niche` / `serviceTypes` | Niche label and common services shown on the home/about pages |
 | `domain` + `basePath` | Canonical URL, sitemap, robots, FormSubmit `_next` redirects |
-| `contactEmail` | FormSubmit recipient (placeholder until a real inbox is ready) |
+| `contactEmail` | FormSubmit recipient |
 | `colors` | CSS variables injected in the base layout |
 | `isDemo` | When `true`, shows the demo banner (keep `false` for this site) |
 
-### Switching from GitHub Pages path to custom domain
+### Custom domain
 
-When `dockrepairpros.com` is ready, change **only** `site.config.json` (then rebuild/redeploy):
+The site is configured for the apex custom domain:
 
 ```json
 {
@@ -40,9 +40,11 @@ When `dockrepairpros.com` is ready, change **only** `site.config.json` (then reb
 }
 ```
 
-Optionally add a `CNAME` file with `dockrepairpros.com` for GitHub Pages custom-domain DNS. **Do not add CNAME until the domain is owned.**
+`src/CNAME` contains `dockrepairpros.com` and is copied into the deployed site root for GitHub Pages.
 
-Current GitHub Pages settings:
+DNS (owned): apex A records to GitHub Pages (`185.199.108.153`–`185.199.111.153`), `www` CNAME to `blazefit.github.io`.
+
+If you temporarily need the project-pages path again:
 
 ```json
 {
@@ -51,9 +53,11 @@ Current GitHub Pages settings:
 }
 ```
 
+(and remove or stop publishing the `CNAME` file).
+
 ## Listings
 
-Put real businesses in `listings.json` (JSON array). Ship with `[]` until data arrives. The build only generates state, city, and listing pages when listings exist, so empty data produces no empty location pages.
+Put real businesses in `listings.json` (JSON array). The build only generates state, city, and listing pages when listings exist.
 
 Each listing should include `services` (comma-separated), `source`, and `last_verified` so listing pages can show services offered, attribution, and verification date. Optional `license` and `license_source_url` fields show a license line on the listing page when present.
 
@@ -85,7 +89,7 @@ Example shape:
 
 ## Forms
 
-Claim listing and Get Featured forms use [FormSubmit](https://formsubmit.co/). Recipient is `contactEmail` in `site.config.json`. The `_next` thank-you redirect is built with `domain` + `basePath`.
+Claim listing and Get Featured forms use [FormSubmit](https://formsubmit.co/). Recipient is `contactEmail` in `site.config.json` (`listings@dockrepairpros.com`). The `_next` thank-you redirect is built with `domain` + `basePath`.
 
 ## Deploy
 
@@ -107,6 +111,7 @@ git push origin main
 ├── build.js
 ├── .eleventy.js
 └── src/
+    ├── CNAME
     ├── index.njk
     ├── _layouts/
     ├── _data/
