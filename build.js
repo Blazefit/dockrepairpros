@@ -40,6 +40,11 @@ function sanitizeForFilename(str) {
     .replace(/^-|-$/g, '');
 }
 
+function yamlQuote(value) {
+  const str = String(value == null ? '' : value);
+  return JSON.stringify(str);
+}
+
 function removeGeneratedPages() {
   const keep = new Set(['404.md', 'about.md', 'get-featured.md', 'thank-you.md']);
 
@@ -50,6 +55,24 @@ function removeGeneratedPages() {
 }
 
 removeGeneratedPages();
+
+// Canonicalize near-duplicate city spellings within a state (e.g. "St Petersburg"
+// vs "St. Petersburg") onto one display name / URL slug before grouping.
+const canonicalCityByStateSlug = {};
+listings.forEach(listing => {
+  const slug = sanitizeForFilename(listing.city);
+  const key = `${listing.state}|${slug}`;
+  const current = canonicalCityByStateSlug[key];
+  if (!current) {
+    canonicalCityByStateSlug[key] = listing.city;
+  } else if (listing.city.includes('St.') && !current.includes('St.')) {
+    canonicalCityByStateSlug[key] = listing.city;
+  }
+});
+listings.forEach(listing => {
+  const slug = sanitizeForFilename(listing.city);
+  listing.city = canonicalCityByStateSlug[`${listing.state}|${slug}`] || listing.city;
+});
 
 const listingsByState = groupBy(listings, 'state');
 const listingsByCity = {};
@@ -92,7 +115,8 @@ fs.writeFileSync(
 
 Object.keys(listingsByState).forEach(state => {
   const stateListings = listingsByState[state];
-  const citiesInState = [...new Set(stateListings.map(l => l.city))].sort();
+  const citiesInState = [...new Set(stateListings.map(l => l.city))]
+    .sort((a, b) => a.localeCompare(b));
 
   const stateSlug = state.toLowerCase();
   const stateDir = path.join(pagesDir, stateSlug);
@@ -100,10 +124,10 @@ Object.keys(listingsByState).forEach(state => {
 
   const statePageContent = `---
 layout: state.njk
-state: ${state}
+state: ${yamlQuote(state)}
 cities: ${JSON.stringify(citiesInState)}
-title: ${config.servicePlural} in ${state}
-description: Find trusted ${config.servicePlural} in ${state}. Browse our directory of ${stateListings.length} ${config.serviceName} companies.
+title: ${yamlQuote(`${config.servicePlural} in ${state}`)}
+description: ${yamlQuote(`Find trusted ${config.servicePlural} in ${state}. Browse our directory of ${stateListings.length} ${config.serviceName} companies.`)}
 permalink: /${stateSlug}/index.html
 ---`;
 
@@ -118,10 +142,10 @@ permalink: /${stateSlug}/index.html
 
     const cityPageContent = `---
 layout: city.njk
-state: ${state}
-city: ${city}
-title: Dock repair ${city} ${state} | ${config.servicePlural}
-description: Looking for dock repair near me in ${city}, ${state}? Compare local dock repair companies and marine contractors. ${cityListings.length} listing${cityListings.length === 1 ? '' : 's'} available.
+state: ${yamlQuote(state)}
+city: ${yamlQuote(city)}
+title: ${yamlQuote(`Dock repair ${city} ${state} | ${config.servicePlural}`)}
+description: ${yamlQuote(`Looking for dock repair near me in ${city}, ${state}? Compare local dock repair companies and marine contractors. ${cityListings.length} listing${cityListings.length === 1 ? '' : 's'} available.`)}
 permalink: /${stateSlug}/${citySlug}/index.html
 ---`;
 
@@ -137,9 +161,9 @@ if (listings.length > 0) {
     const desc = (listing.description || `${listing.name} in ${listing.city}, ${listing.state}`).substring(0, 155);
     const listingPageContent = `---
 layout: listing.njk
-listingId: ${listing.id}
-title: ${listing.name} - ${listing.city}, ${listing.state}
-description: ${desc.replace(/"/g, '\\"')}
+listingId: ${yamlQuote(listing.id)}
+title: ${yamlQuote(`${listing.name} - ${listing.city}, ${listing.state}`)}
+description: ${yamlQuote(desc)}
 permalink: /listing/${listing.id}/index.html
 ---`;
 

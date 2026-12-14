@@ -14,32 +14,26 @@ layout: base.njk
 {
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
-  "name": "{{ listing.name }}",
-  "description": "{{ listing.description }}",
+  "name": "{{ listing.name }}"{% if listing.description %},
+  "description": {{ listing.description | dump | safe }}{% endif %},
   "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "{{ listing.address }}",
-    "addressLocality": "{{ listing.city }}",
-    "addressRegion": "{{ listing.state }}",
-    "postalCode": "{{ listing.zip }}",
+    "@type": "PostalAddress"{% if listing.address %},
+    "streetAddress": {{ listing.address | dump | safe }}{% endif %},
+    "addressLocality": {{ listing.city | dump | safe }},
+    "addressRegion": {{ listing.state | dump | safe }}{% if listing.zip %},
+    "postalCode": {{ listing.zip | dump | safe }}{% endif %},
     "addressCountry": "US"
-  },
-  {% if listing.phone %}
-  "telephone": "{{ listing.phone }}",
-  {% endif %}
-  {% if listing.website %}
-  "url": "{{ listing.website }}",
-  {% endif %}
-  {% if listing.lat and listing.lng %}
+  }{% if listing.phone %},
+  "telephone": {{ listing.phone | dump | safe }}{% endif %}{% if listing.website %},
+  "url": {{ listing.website | dump | safe }}{% endif %}{% if listing.lat and listing.lng %},
   "geo": {
     "@type": "GeoCoordinates",
     "latitude": {{ listing.lat }},
     "longitude": {{ listing.lng }}
-  },
-  {% endif %}
+  }{% endif %},
   "areaServed": {
     "@type": "City",
-    "name": "{{ listing.city }}"
+    "name": {{ listing.city | dump | safe }}
   }
 }
 </script>
@@ -105,8 +99,8 @@ layout: base.njk
         <div class="info-card">
           <h2>Contact Information</h2>
           <dl class="info-list">
-            <dt>Address</dt>
-            <dd>{{ listing.address }}<br>{{ listing.city }}, {{ listing.state }} {{ listing.zip }}</dd>
+            <dt>{% if listing.address %}Address{% else %}Location{% endif %}</dt>
+            <dd>{% if listing.address %}{{ listing.address }}<br>{% endif %}{{ listing.city }}, {{ listing.state }}{% if listing.zip %} {{ listing.zip }}{% endif %}</dd>
 
             {% if listing.phone %}
             <dt>Phone</dt>
