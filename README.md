@@ -25,7 +25,7 @@ Edit `site.config.json`:
 | `siteName` / `serviceName` / `servicePlural` | Brand and copy |
 | `niche` / `serviceTypes` | Niche label and common services shown on the home/about pages |
 | `domain` + `basePath` | Canonical URL, sitemap, robots, form redirect URLs |
-| `web3formsAccessKey` / `web3formsEndpoint` / `web3formsFromName` | Web3Forms config for Get Featured and claim forms |
+| `forms` | Web3Forms endpoint, public access key, from-name and email subjects |
 | `colors` | CSS variables injected in the base layout |
 | `isDemo` | When `true`, shows the demo banner (keep `false` for this site) |
 
@@ -89,7 +89,7 @@ Example shape:
 
 ## Forms
 
-Claim listing and Get Featured forms use [Web3Forms](https://web3forms.com/) (`https://api.web3forms.com/submit`). Access key and from-name live in `site.config.json`. Forms include a honeypot (`botcheck`) and redirect to `/thank-you/` via the `redirect` field.
+Claim listing, Get Featured and new-listing forms use [Web3Forms](https://web3forms.com/) (`https://api.web3forms.com/submit`). The endpoint, public access key, from-name and subjects live in `site.config.json` → `forms`. Each form includes a `botcheck` honeypot and redirects to `/thank-you/?type=featured|claim|listing`.
 
 ## Deploy
 
