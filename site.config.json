@@ -1,11 +1,27 @@
 {
   "siteName": "Dock Repair Pros",
+  "brand": {
+    "name": "Dock Repair",
+    "accent": "Pros"
+  },
   "serviceName": "dock repair company",
   "servicePlural": "dock repair companies",
   "niche": "dock repair and dock building",
   "domain": "https://dockrepairpros.com",
   "basePath": "",
-  "description": "Find local dock repair and dock building companies near you. Browse listings for dock repair, new docks, floating docks, boat lifts, pilings, decking, and marine construction across lake and coastal communities.",
+  "description": "Find local dock repair and dock building companies. Browse listings for dock repair, new docks, floating docks, boat lifts, pilings, decking and marine construction.",
+  "contactEmail": "listings@dockrepairpros.com",
+  "forms": {
+    "provider": "web3forms",
+    "endpoint": "https://api.web3forms.com/submit",
+    "accessKey": "719c7f75-b1b1-4771-a58f-59326b61bd06",
+    "fromName": "dockrepairpros.com",
+    "subjects": {
+      "featured": "dockrepairpros.com: new featured request",
+      "claim": "dockrepairpros.com: listing claim",
+      "listing": "dockrepairpros.com: new listing request"
+    }
+  },
   "serviceTypes": [
     "Dock repair",
     "Dock building / new docks",
@@ -16,18 +32,229 @@
     "Seawall / bulkhead work",
     "Marine construction (general)"
   ],
-  "colors": {
-    "primary": "#1a4a5c",
-    "primaryDark": "#123845",
-    "secondary": "#3d6b4f",
-    "text": "#1c2428",
-    "textLight": "#5a6a72",
-    "background": "#ffffff",
-    "backgroundAlt": "#f2f5f6",
-    "border": "#d3dce0"
+  "primaryService": "dock repair",
+  "services": [
+    {
+      "name": "Dock repair",
+      "match": "dock repair",
+      "footer": true
+    },
+    {
+      "name": "Dock building / new docks",
+      "match": "dock building / new docks",
+      "footer": true
+    },
+    {
+      "name": "Floating docks",
+      "match": "floating docks"
+    },
+    {
+      "name": "Boat lifts (install / repair)",
+      "match": "boat lifts (install / repair)",
+      "footer": true
+    },
+    {
+      "name": "Pilings",
+      "match": "pilings"
+    },
+    {
+      "name": "Decking replacement",
+      "match": "decking replacement"
+    },
+    {
+      "name": "Seawall / bulkhead work",
+      "match": "seawall / bulkhead work"
+    },
+    {
+      "name": "Marine construction (general)",
+      "match": "marine construction (general)"
+    }
+  ],
+  "sources": {
+    "Business website (found via web search)": {
+      "label": "Contractor websites",
+      "profileLabel": "Contractor website"
+    },
+    "FMCA directory": {
+      "label": "Florida Marine Contractors Association directory",
+      "url": "https://myfmca.org/directory/contractors/"
+    },
+    "USACE dock builders list": {
+      "label": "U.S. Army Corps of Engineers dock builders list"
+    }
   },
-  "isDemo": false,
-  "web3formsAccessKey": "719c7f75-b1b1-4771-a58f-59326b61bd06",
-  "web3formsEndpoint": "https://api.web3forms.com/submit",
-  "web3formsFromName": "dockrepairpros.com"
+  "licenseLookups": {
+    "FL": {
+      "label": "Florida license search",
+      "url": "https://www.myfloridalicense.com/portalsearches/VerifyLicensee?mode=0"
+    }
+  },
+  "stateLicenseData": {
+    "match": "myfloridalicense.com",
+    "label": "Florida state licensing data"
+  },
+  "colors": {
+    "ink": "#123845",
+    "night": "#0c2834",
+    "body": "#23404c",
+    "muted": "#3d5963",
+    "action": "#1f5c4a",
+    "action-dark": "#174636",
+    "accent-soft": "#c9e6d8",
+    "action-tint": "#e7f3ee",
+    "tint": "#f3f7f5",
+    "edge": "#d3e2db",
+    "line": "#a9c4b8",
+    "cover-ink": "12 40 52"
+  },
+  "copy": {
+    "heroKicker": "Free directory",
+    "heroTitle": "Find dock repair",
+    "heroAccent": "near you.",
+    "heroLede": "Compare local dock and marine contractors by service and call them directly. No sign-up required.",
+    "searchPlaceholder": "Enter a city, ZIP code or business",
+    "searchButton": "Search",
+    "contractorNoun": "contractor",
+    "contractorPlural": "contractors",
+    "tradeLabel": "dock contractors",
+    "tradeLabelSingular": "dock contractor",
+    "stateOwnerTitle": "Dock contractor in {state}?",
+    "stateOwnerText": "Find your listing or explore paid placement in the cities you serve.",
+    "previewIntro": "Showcase your dock repairs, new docks and the waterfronts your business serves.",
+    "previewName": "Your Company Name",
+    "previewInitials": "YC",
+    "previewNote": "Illustrative advertising preview. Photograph shown for demonstration purposes.",
+    "advertiseBenefits": [
+      {
+        "icon": "search",
+        "title": "Reach a specialized audience",
+        "text": "Your business appears alongside searches for dock repair, new docks and boat lifts."
+      },
+      {
+        "icon": "phone",
+        "title": "Keep customer relationships direct",
+        "text": "People can call your business or visit your website without submitting a referral form."
+      },
+      {
+        "icon": "image",
+        "title": "Showcase your work",
+        "text": "Use your own project photograph, logo and introduction to distinguish your business."
+      },
+      {
+        "icon": "pin",
+        "title": "Choose your market",
+        "text": "Request placement in the eligible locations where your business operates."
+      }
+    ],
+    "pricingSteps": [
+      {
+        "title": "Request your options",
+        "text": "Tell us which city you want to advertise in."
+      },
+      {
+        "title": "Review your placement",
+        "text": "We\u2019ll email you availability, pricing and placement details."
+      },
+      {
+        "title": "Decide whether to proceed",
+        "text": "Review the offer before committing to anything."
+      }
+    ],
+    "standardIncludesTitle": "Included with every standard listing",
+    "standardIncludes": [
+      "Business name and location",
+      "Published services",
+      "Direct contact information",
+      "Free listing corrections"
+    ],
+    "featuredIncludesTitle": "Featured placement also includes",
+    "featuredIncludes": [
+      "Priority within eligible results",
+      "Project photograph and logo",
+      "Business introduction",
+      "Highlighted presentation"
+    ],
+    "stateHeading": "Dock repair and marine contractors in {state}",
+    "cityHeading": "Dock repair in {city}, {st}",
+    "primaryGroupHeading": "Dock repair contractors",
+    "relatedGroupHeading": "Other marine contractors",
+    "relatedGroupNote": "These businesses list related services. Contact them to confirm whether they handle dock repairs.",
+    "noPrimaryGroupNote": "None of these businesses list dock repair. Contact them to confirm whether they handle dock repairs.",
+    "otherServices": "related marine services",
+    "servicesPlaceholder": "e.g. Dock repair, boat lifts, pilings",
+    "footerTagline": "A free directory of dock repair and dock building companies.",
+    "disclosure": "{site} is an independent directory. Featured listings are paid placements. We do not perform the work or guarantee qualifications.",
+    "sourcesIntro": "We compile business information from publicly available contractor websites and industry lists.",
+    "profileQuestions": [
+      "Do you repair this type of dock and serve my address?",
+      "Do you offer separate repair and replacement estimates?",
+      "Who handles permits and inspections?"
+    ],
+    "salesKicker": "Advertise your dock business",
+    "salesTitle": "Get found by local waterfront owners.",
+    "salesLede": "Put your dock business in front of people searching for dock repair, boat lifts and new docks in your area.",
+    "salesBenefits": [
+      "Appear above standard listings in eligible searches.",
+      "Showcase your projects, logo and services.",
+      "Let people call you or visit your website directly."
+    ],
+    "bannerKicker": "For dock contractors",
+    "bannerTitle": "Get your business in front of people searching your area.",
+    "bannerText": "Claim your existing listing for free or explore paid placement above standard results in the cities you serve.",
+    "hireChecklist": [
+      "Ask if the crew handles your type of dock and serves your address.",
+      "Request a license number and proof of insurance.",
+      "Get a written scope covering permits, materials and warranties."
+    ],
+    "faq": [
+      {
+        "q": "What should I ask when I call?",
+        "a": "Describe the dock and the problem, and ask if the crew handles that kind of repair at your location. Ask about site visits, water access and who handles permits."
+      },
+      {
+        "q": "How do I compare estimates?",
+        "a": "Request a written scope that separates repair and replacement. Compare materials, access, cleanup and warranty terms for the same scope."
+      },
+      {
+        "q": "How can I check a license?",
+        "a": "Ask for the contractor\u2019s license number and the name it was issued under. In Florida, use the <a href=\"https://www.myfloridalicense.com/portalsearches/VerifyLicensee?mode=0\">Florida license search</a>. Elsewhere, contact your state or county licensing office."
+      },
+      {
+        "q": "Does paying for placement affect listings?",
+        "a": "A paid placement is labeled Featured. It changes visibility only. A contractor\u2019s credentials and the quality of their work are separate questions."
+      }
+    ],
+    "featuredFaq": [
+      {
+        "q": "How much does featured placement cost?",
+        "a": "Request pricing for your city and we\u2019ll email you the current options before you make a decision. Submitting a request does not create a purchase."
+      },
+      {
+        "q": "Where will my business appear?",
+        "a": "Above standard listings within the relevant service group on eligible city pages, in a labeled Featured section on eligible state pages, and above standard results when your business matches a site search. Your placement agreement lists the pages included. Every placement is labeled Featured."
+      },
+      {
+        "q": "Can people contact me directly?",
+        "a": "Yes. They can call your listed business number or visit your website directly. We don\u2019t sit between you and the customer."
+      },
+      {
+        "q": "How long does a placement last?",
+        "a": "The placement agreement lists the term, the pages included and how to cancel. Request pricing and we\u2019ll send the current terms."
+      },
+      {
+        "q": "What can I include?",
+        "a": "Your logo, a project photograph, a short introduction and the services you want shown. You confirm the details before anything is published."
+      },
+      {
+        "q": "How can I measure results?",
+        "a": "Featured businesses will receive a placement report covering listing views, profile visits, phone clicks and website clicks once that reporting is in place. The site does not show traffic figures today."
+      }
+    ]
+  },
+  "marketActivity": {
+    "enabled": false,
+    "reportingPeriod": "",
+    "markets": {}
+  },
+  "isDemo": false
 }
