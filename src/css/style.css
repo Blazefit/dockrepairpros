@@ -930,3 +930,14 @@ form {
     grid-template-columns: 1fr;
   }
 }
+
+/* Web3Forms honeypot — hidden from people, visible to naive bots */
+.botcheck {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  opacity: 0;
+  pointer-events: none;
+}

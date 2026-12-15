@@ -21,5 +21,6 @@ Temporarily replace `listings.json` with a few real-shaped objects (include opti
 
 - State and city pages are generated only for cities/states present in the data
 - Listing pages show services, Source, Last verified, and License when provided
-- Form `_next` URLs include the configured base path
+- Form `redirect` URLs use `domain` + `basePath` and point at `/thank-you/`
+- Forms post to Web3Forms (`api.web3forms.com/submit`) with `access_key`, `subject`, `from_name`, and `botcheck`
 - Restore `listings.json` to `[]` before committing

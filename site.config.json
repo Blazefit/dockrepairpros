@@ -6,9 +6,6 @@
   "domain": "https://dockrepairpros.com",
   "basePath": "",
   "description": "Find local dock repair and dock building companies near you. Browse listings for dock repair, new docks, floating docks, boat lifts, pilings, decking, and marine construction across lake and coastal communities.",
-  "contactEmail": "listings@dockrepairpros.com",
-  "formSubmitProvider": "formsubmit",
-  "formSubmitUrl": "https://formsubmit.co/",
   "serviceTypes": [
     "Dock repair",
     "Dock building / new docks",
@@ -29,5 +26,8 @@
     "backgroundAlt": "#f2f5f6",
     "border": "#d3dce0"
   },
-  "isDemo": false
+  "isDemo": false,
+  "web3formsAccessKey": "719c7f75-b1b1-4771-a58f-59326b61bd06",
+  "web3formsEndpoint": "https://api.web3forms.com/submit",
+  "web3formsFromName": "dockrepairpros.com"
 }

@@ -160,7 +160,7 @@ layout: base.njk
         <div class="info-card">
           <h3>Report an Issue</h3>
           <p>Is this information incorrect or outdated?</p>
-          <a href="mailto:{{ config.contactEmail }}?subject=Report Issue: {{ listing.name }}" class="text-link">Report a problem</a>
+          <p>Use the <a href="{{ '/get-featured/' | url }}" class="text-link">Get Featured form</a> to send an update, or claim this listing below.</p>
         </div>
       </aside>
     </div>
@@ -173,9 +173,12 @@ layout: base.njk
       <h2>Claim This Listing</h2>
       <button type="button" class="modal-close" onclick="hideClaimForm()">&times;</button>
     </div>
-    <form id="claimForm" action="{{ config.formSubmitUrl }}{{ config.contactEmail }}" method="POST">
-      <input type="hidden" name="_subject" value="Claim Listing: {{ listing.name }}">
-      <input type="hidden" name="_next" value="{{ ('/thank-you/?type=claim&listing=' + listing.id) | absoluteUrl }}">
+    <form id="claimForm" action="{{ config.web3formsEndpoint }}" method="POST">
+      <input type="hidden" name="access_key" value="{{ config.web3formsAccessKey }}">
+      <input type="hidden" name="subject" value="dockrepairpros.com: listing claim">
+      <input type="hidden" name="from_name" value="{{ config.web3formsFromName }}">
+      <input type="hidden" name="redirect" value="{{ ('/thank-you/?type=claim&listing=' + listing.id) | absoluteUrl }}">
+      <input type="checkbox" name="botcheck" class="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true">
       <input type="hidden" name="listing_name" value="{{ listing.name }}">
       <input type="hidden" name="listing_id" value="{{ listing.id }}">
 

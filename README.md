@@ -24,8 +24,8 @@ Edit `site.config.json`:
 | --- | --- |
 | `siteName` / `serviceName` / `servicePlural` | Brand and copy |
 | `niche` / `serviceTypes` | Niche label and common services shown on the home/about pages |
-| `domain` + `basePath` | Canonical URL, sitemap, robots, FormSubmit `_next` redirects |
-| `contactEmail` | FormSubmit recipient |
+| `domain` + `basePath` | Canonical URL, sitemap, robots, form redirect URLs |
+| `web3formsAccessKey` / `web3formsEndpoint` / `web3formsFromName` | Web3Forms config for Get Featured and claim forms |
 | `colors` | CSS variables injected in the base layout |
 | `isDemo` | When `true`, shows the demo banner (keep `false` for this site) |
 
@@ -89,7 +89,7 @@ Example shape:
 
 ## Forms
 
-Claim listing and Get Featured forms use [FormSubmit](https://formsubmit.co/). Recipient is `contactEmail` in `site.config.json` (`listings@dockrepairpros.com`). The `_next` thank-you redirect is built with `domain` + `basePath`.
+Claim listing and Get Featured forms use [Web3Forms](https://web3forms.com/) (`https://api.web3forms.com/submit`). Access key and from-name live in `site.config.json`. Forms include a honeypot (`botcheck`) and redirect to `/thank-you/` via the `redirect` field.
 
 ## Deploy
 
