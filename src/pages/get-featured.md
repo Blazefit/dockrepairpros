@@ -36,10 +36,13 @@ permalink: /get-featured/index.html
       <div class="form-wrapper">
         <div class="form-card">
           <h2>Request Featured Listing</h2>
-          <form id="featuredForm" action="{{ config.formSubmitUrl }}{{ config.contactEmail }}" method="POST">
-            <input type="hidden" name="_subject" value="Featured Listing Request">
-            <input type="hidden" name="_next" value="{{ '/thank-you/?type=featured' | absoluteUrl }}">
-            
+          <form id="featuredForm" action="{{ config.web3formsEndpoint }}" method="POST">
+            <input type="hidden" name="access_key" value="{{ config.web3formsAccessKey }}">
+            <input type="hidden" name="subject" value="dockrepairpros.com: new featured request">
+            <input type="hidden" name="from_name" value="{{ config.web3formsFromName }}">
+            <input type="hidden" name="redirect" value="{{ '/thank-you/?type=featured' | absoluteUrl }}">
+            <input type="checkbox" name="botcheck" class="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true">
+
             <div class="form-group">
               <label for="business_name">Business Name *</label>
               <input type="text" id="business_name" name="business_name" required>

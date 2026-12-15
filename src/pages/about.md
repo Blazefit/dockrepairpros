@@ -38,8 +38,7 @@ permalink: /about/index.html
       <p><a href="{{ '/get-featured/' | url }}" class="btn btn-primary">Get Featured Today</a></p>
 
       <h2>Contact Us</h2>
-      <p>Questions or feedback are welcome.</p>
-      <p>Email: <a href="mailto:{{ config.contactEmail }}">{{ config.contactEmail }}</a></p>
+      <p>Questions or feedback are welcome. Use the <a href="{{ '/get-featured/' | url }}">Get Featured form</a> to get in touch.</p>
     </div>
   </div>
 </section>

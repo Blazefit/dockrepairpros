@@ -80,12 +80,10 @@
             <li><a href="{{ '/get-featured/' | url }}">Get Featured</a></li>
           </ul>
         </div>
-        {% if config.contactEmail and 'PLACEHOLDER' not in config.contactEmail %}
         <div class="footer-section">
           <h3>Contact</h3>
-          <p>Email: <a href="mailto:{{ config.contactEmail }}">{{ config.contactEmail }}</a></p>
+          <p>Use the <a href="{{ '/get-featured/' | url }}">Get Featured form</a> to reach us.</p>
         </div>
-        {% endif %}
       </div>
       <div class="footer-bottom">
         <p>&copy; {% year %} {{ config.siteName }}. All rights reserved.</p>
