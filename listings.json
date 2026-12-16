@@ -12,6 +12,8 @@
     "zip": "35010",
     "phone": "(256) 203-8400",
     "website": "https://docksunlimitedllc.com/",
+    "email": "sales@docksunlimitedllc.com",
+    "email_source": "https://docksunlimitedllc.com/",
     "source_url": "https://docksunlimitedllc.com/"
   },
   {
@@ -28,6 +30,8 @@
     "zip": "35057",
     "phone": "(256) 287-0445",
     "website": "https://www.aluminumboatdocks.com",
+    "email": "info@aluminumboatdocks.com",
+    "email_source": "https://aluminumboatdocks.com/contact-flotation-systems/",
     "source_url": "https://www.sam.usace.army.mil/Portals/46/docs/recreation/OP-SL/Brochures/Dock%20Builders%20List_5-1-25.pdf",
     "lat": 34.213505,
     "lng": -86.760871
@@ -46,6 +50,8 @@
     "zip": "36024",
     "phone": "(334) 857-2443",
     "website": "https://lakescape.com/",
+    "email": "sales@lakescape.com",
+    "email_source": "https://lakescape.com/",
     "source_url": "https://lakescape.com/",
     "lat": 32.6408,
     "lng": -86.0427
@@ -93,6 +99,8 @@
     "zip": "36535",
     "phone": "(251) 979-3303",
     "website": "https://www.titanmarineconstruction.com/",
+    "email": "titanmarineconstruction@gmail.com",
+    "email_source": "https://www.titanmarineconstruction.com/",
     "source_url": "https://www.titanmarineconstruction.com/",
     "lat": 30.40608,
     "lng": -87.6838
@@ -111,6 +119,8 @@
     "zip": "36542",
     "phone": "(251) 215-1712",
     "website": "https://www.gulfcoastdockmasters.com/",
+    "email": "sales@gccm.pro",
+    "email_source": "https://www.gulfcoastdockmasters.com/",
     "source_url": "https://www.gulfcoastdockmasters.com/",
     "lat": 30.297592,
     "lng": -87.645087
@@ -128,6 +138,8 @@
     "zip": "36580",
     "phone": "(251) 550-8338",
     "website": "https://www.apmarineconstruction.com/",
+    "email": "andy@apmarineconstruction.com",
+    "email_source": "https://www.apmarineconstruction.com/",
     "source_url": "https://www.apmarineconstruction.com/"
   },
   {
@@ -178,6 +190,8 @@
     "last_verified": "2026-12-14",
     "phone": "(619) 208-5564",
     "website": "https://sandiegoboatlifts.com/",
+    "email": "sales@sdboatlifts.com",
+    "email_source": "https://sandiegoboatlifts.com/",
     "source_url": "https://sandiegoboatlifts.com/"
   },
   {
@@ -193,6 +207,8 @@
     "zip": "96158",
     "phone": "(530) 541-1111",
     "website": "https://www.boatdocksinc.com/",
+    "email": "boatdocksinc@gmail.com",
+    "email_source": "https://www.boatdocksinc.com/",
     "source_url": "https://www.boatdocksinc.com/"
   },
   {
@@ -226,6 +242,8 @@
     "zip": "32615",
     "phone": "(352) 339-3322",
     "website": "https://shorebuildersinc.net/",
+    "email": "office@shorebuildersinc.net",
+    "email_source": "https://shorebuildersinc.net/",
     "description": "Shore Builders is a full service Marine Contractor, specializing in pile driving, docks, boathouses, boat lifts, and seawalls.",
     "license": "CBC1258492",
     "license_source_url": "https://myfmca.org/?membership=shore-builders-inc",
@@ -245,6 +263,8 @@
     "zip": "33487",
     "phone": "(754) 732-9255",
     "website": "https://sflseawall.com/",
+    "email": "info@sflseawall.com",
+    "email_source": "https://sflseawall.com/",
     "source_url": "https://sflseawall.com/",
     "lat": 26.399207,
     "lng": -80.072191
@@ -263,6 +283,8 @@
     "zip": "34209",
     "phone": "(941) 720-6733",
     "website": "https://andersondockandlift.com/",
+    "email": "sales@andersondockandlift.com",
+    "email_source": "https://www.andersondockandlift.com/",
     "description": "We install and replace seawalls, docks, and boat lifts.",
     "license": "SCC131152520",
     "license_source_url": "https://myfmca.org/?membership=anderson-dock-lift-co",
@@ -284,6 +306,8 @@
     "zip": "34211",
     "phone": "(941) 751-3625",
     "website": "https://www.marinerdockandseawall.com/",
+    "email": "cs@marinerdockandseawall.com",
+    "email_source": "https://www.marinerdockandseawall.com/contact",
     "license": "SCC131152652",
     "license_source_url": "https://www2.myfloridalicense.com/sto/file_download/extracts/CONSTRUCTIONLICENSE_1.csv",
     "source_url": "https://www.marinerdockandseawall.com/",
@@ -304,6 +328,8 @@
     "zip": "34613",
     "phone": "(813) 448-3979",
     "website": "http://www.zionmarine.com/",
+    "email": "info@zionmarine.com",
+    "email_source": "https://zionmarine.com/contact",
     "description": "25 Years of Marine Construction & Commercial Diving experience providing services throughout the southeastern United States.",
     "license": "SCC131153096",
     "license_source_url": "https://myfmca.org/?membership=zion-marine-inc-dba-dock-perfect",
@@ -337,6 +363,8 @@
     "last_verified": "2026-12-14",
     "phone": "(239) 323-6131",
     "website": "https://www.seawallcapecoral.com/",
+    "email": "capecoralseawall@gmail.com",
+    "email_source": "https://www.seawallcapecoral.com/",
     "source_url": "https://www.seawallcapecoral.com/"
   },
   {
@@ -351,6 +379,8 @@
     "last_verified": "2026-12-14",
     "phone": "(239) 834-0095",
     "website": "https://ccdocksandlifts.com/",
+    "email": "ccdocksandlifts@gmail.com",
+    "email_source": "https://ccdocksandlifts.com/",
     "source_url": "https://ccdocksandlifts.com/"
   },
   {
@@ -385,6 +415,8 @@
     "zip": "33909",
     "phone": "(239) 772-8181",
     "website": "http://honcdocks.com/",
+    "email": "receptionist@honcdocks.com",
+    "email_source": "https://honcdocks.com/contact/",
     "source_url": "https://myfmca.org/?membership=honc-docks-lifts",
     "lat": 26.666224,
     "lng": -81.943569
@@ -401,6 +433,8 @@
     "last_verified": "2026-12-14",
     "phone": "(207) 837-4564",
     "website": "https://www.tidewaterhq.com/",
+    "email": "charlize@tidewaterhq.com",
+    "email_source": "https://www.tidewaterhq.com/",
     "source_url": "https://www.tidewaterhq.com/"
   },
   {
@@ -415,6 +449,8 @@
     "last_verified": "2026-12-14",
     "phone": "(239) 445-5595",
     "website": "https://www.waterfrontmarineconstructionfl.com/",
+    "email": "waterfront_construction@hotmail.com",
+    "email_source": "https://www.waterfrontmarineconstructionfl.com/",
     "source_url": "https://www.waterfrontmarineconstructionfl.com/"
   },
   {
@@ -431,6 +467,8 @@
     "zip": "33946",
     "phone": "(941) 661-1028",
     "website": "http://www.ecomarine.pro/",
+    "email": "sales@ecomarine.pro",
+    "email_source": "https://ecomarine.pro/contact-us/",
     "description": "Eco Marine Solutions, LLC installs concrete seawalls, rip rap seawalls, docks, boat lifts, customized projects, just to name a few.",
     "license": "SCC131151879",
     "license_source_url": "https://myfmca.org/?membership=eco-marine-solutions",
@@ -452,6 +490,8 @@
     "zip": "33764",
     "phone": "(727) 789-8989",
     "website": "https://gulfsidedocks.com/",
+    "email": "info@gulfsidedocks.com",
+    "email_source": "https://gulfsidedocks.com/contact-us/",
     "description": "A prominent marine construction contractor in the Tampa Bay area for over 40 years.",
     "license": "CGC1513225",
     "license_source_url": "https://myfmca.org/?membership=coastal-construction",
@@ -489,6 +529,8 @@
     "address": "2131 Range Rd.",
     "phone": "(727) 942-3111",
     "website": "https://gibson-marine.com/",
+    "email": "info@gibson-marine.com",
+    "email_source": "https://gibson-marine.com/",
     "source_url": "https://gibson-marine.com/",
     "lat": 27.977788,
     "lng": -82.7486
@@ -507,6 +549,8 @@
     "zip": "34215",
     "phone": "(941) 792-5322",
     "website": "http://www.wooddockandseawall.com/",
+    "email": "wooddockandseawall@msn.com",
+    "email_source": "https://wooddockandseawall.com/contact/",
     "description": "Residential and commercial marine construction.",
     "license": "StateCertifiedMarineContractor:SCC131150964andCertifiedResidentialcontractorCRC049564",
     "license_source_url": "https://myfmca.org/?membership=wood-dock-seawall",
@@ -528,6 +572,8 @@
     "zip": "33325",
     "phone": "(954) 444-6706",
     "website": "https://www.southfloridadockandseawall.com/",
+    "email": "s.fl.docknseawall@comcast.net",
+    "email_source": "https://southfloridadockandseawall.com/contact/",
     "source_url": "https://www.southfloridadockandseawall.com/",
     "lat": 26.107719,
     "lng": -80.332725
@@ -546,6 +592,8 @@
     "zip": "32114",
     "phone": "(386) 478-9063",
     "website": "http://www.eastcoastmarineconstruction.com/",
+    "email": "info@eastcoastmarineconstruction.com",
+    "email_source": "https://eastcoastmarineconstruction.com/contact/",
     "description": "Design, engineering and construction of commercial and residential marine projects.",
     "license": "CGC1526550",
     "license_source_url": "https://myfmca.org/?membership=east-coast-marine-construction-design",
@@ -606,6 +654,8 @@
     "zip": "32136",
     "phone": "(386) 693-4884",
     "website": "https://maritimeconstructioninc.com/",
+    "email": "mr0156828@gmail.com",
+    "email_source": "https://maritimeconstructioninc.com/",
     "source_url": "https://maritimeconstructioninc.com/",
     "lat": 29.400241,
     "lng": -81.023549
@@ -624,6 +674,8 @@
     "zip": "33901",
     "phone": "(239) 841-9674",
     "website": "https://crockermarine.com/",
+    "email": "info@crockermarineservices.com",
+    "email_source": "https://crockermarine.com/",
     "source_url": "https://crockermarine.com/"
   },
   {
@@ -661,6 +713,8 @@
     "zip": "33967",
     "phone": "(239) 432-9110",
     "website": "https://iqboatlifts.com/",
+    "email": "info@iqboatlifts.com",
+    "email_source": "https://iqboatlifts.com/",
     "source_url": "https://iqboatlifts.com/",
     "lat": 26.491825,
     "lng": -81.831539
@@ -696,6 +750,8 @@
     "last_verified": "2026-12-14",
     "phone": "(239) 922-0260",
     "website": "https://topnotchdocks.com/",
+    "email": "jake@topnotchdocks.com",
+    "email_source": "https://topnotchdocks.com/",
     "source_url": "https://topnotchdocks.com/"
   },
   {
@@ -712,6 +768,8 @@
     "zip": "33916",
     "phone": "(239) 283-2013",
     "website": "https://wbwilliamsonbros.com/",
+    "email": "info@wbdocks.com",
+    "email_source": "https://wbwilliamsonbros.com/",
     "source_url": "https://wbwilliamsonbros.com/",
     "lat": 26.629966,
     "lng": -81.853262
@@ -730,6 +788,8 @@
     "zip": "34946",
     "phone": "(772) 464-6090",
     "website": "https://summerlinsmarineconstruction.com/",
+    "email": "summerlinsmarineconstruction@gmail.com",
+    "email_source": "https://summerlinsmarineconstruction.com/",
     "source_url": "https://summerlinsmarineconstruction.com/",
     "lat": 27.478427,
     "lng": -80.337068
@@ -748,6 +808,8 @@
     "zip": "33304",
     "phone": "(954) 467-5055",
     "website": "http://lovellmarine.com/",
+    "email": "info@lovellmarine.com",
+    "email_source": "https://lovellmarine.com/contact/",
     "description": "Marine Construction Dredging-Docks-Seawall-Pilings-Barge Rental",
     "source_url": "https://myfmca.org/?membership=lovell-marine-construction",
     "lat": 26.135562,
@@ -767,6 +829,8 @@
     "zip": "32043",
     "phone": "(904) 284-3474",
     "website": "http://www.calusabuilders.com/",
+    "email": "calusabuildersinc@gmail.com",
+    "email_source": "https://www.calusabuilders.com/contact",
     "description": "Affordable Custom Marine Docks & Decks Designed and Constructed to Your Specification Creating Value to Your Investment.",
     "license": "CBC1255623",
     "license_source_url": "https://myfmca.org/?membership=calusa-builders-inc",
@@ -788,6 +852,8 @@
     "zip": "33455",
     "phone": "(561) 284-9628",
     "website": "https://www.AmericaStrongConstruction.com/",
+    "email": "office@americastrongconstruction.com",
+    "email_source": "https://americastrongconstruction.com/",
     "description": "State Marine Contractor primarily doing dock building.",
     "license": "SCC131152860",
     "license_source_url": "https://myfmca.org/?membership=america-strong-construction",
@@ -828,6 +894,8 @@
     "zip": "32202",
     "phone": "(904) 583-5484",
     "website": "https://atlanticpileworks.com/",
+    "email": "atlanticpileworks@gmail.com",
+    "email_source": "https://atlanticpileworks.com/",
     "source_url": "https://atlanticpileworks.com/",
     "lat": 30.3322,
     "lng": -81.6557
@@ -846,6 +914,8 @@
     "zip": "32246",
     "phone": "(904) 327-3931",
     "website": "https://barefootmarine.com/",
+    "email": "quote@barefootmarine.com",
+    "email_source": "https://barefootmarine.com/",
     "source_url": "https://barefootmarine.com/",
     "lat": 30.2886,
     "lng": -81.5234
@@ -882,6 +952,8 @@
     "zip": "32257",
     "phone": "(904) 736-4568",
     "website": "https://dockbuilderjacksonville.com/",
+    "email": "office@cmgdocks.com",
+    "email_source": "https://dockbuilderjacksonville.com/",
     "source_url": "https://dockbuilderjacksonville.com/",
     "lat": 30.1734,
     "lng": -81.5968
@@ -898,6 +970,8 @@
     "last_verified": "2026-12-14",
     "phone": "(904) 903-6809",
     "website": "https://elitemarineofnefl.com/",
+    "email": "info@elitemarineofnefl.com",
+    "email_source": "https://elitemarineofnefl.com/",
     "source_url": "https://elitemarineofnefl.com/"
   },
   {
@@ -951,6 +1025,8 @@
     "zip": "32218",
     "phone": "(904) 305-7534",
     "website": "https://northfloridamarineconstruction.com/",
+    "email": "team@northfloridamarineconstruction.com",
+    "email_source": "https://northfloridamarineconstruction.com/",
     "source_url": "https://northfloridamarineconstruction.com/",
     "lat": 30.533305,
     "lng": -81.621541
@@ -989,6 +1065,8 @@
     "zip": "33458",
     "phone": "(561) 400-4328",
     "website": "https://www.coastseawall.com/",
+    "email": "mduncan@coastseawall.com",
+    "email_source": "https://coastseawall.com/",
     "description": "Coast Seawall Dock & Boatlifts is a fully licensed and insured, family Marine Construction company based in Jupiter, Florida.",
     "license": "U-21680(PalmBeachCounty)",
     "license_source_url": "https://myfmca.org/?membership=coast-seawall-dock-boatlifts-inc",
@@ -1010,6 +1088,8 @@
     "zip": "33070",
     "phone": "(305) 853-2644",
     "website": "http://www.UKMC.com/",
+    "email": "office@ukmc.com",
+    "email_source": "https://ukmc.com/",
     "description": "Locally owned and operated since 1970.",
     "source_url": "https://myfmca.org/?membership=upper-keys-marine-construction"
   },
@@ -1027,6 +1107,8 @@
     "zip": "33040",
     "phone": "(305) 619-5086",
     "website": "https://pmccflkeys.com/?moved=1",
+    "email": "info@pmccflkeys.com",
+    "email_source": "https://pmccflkeys.com/contact/",
     "source_url": "https://pmccflkeys.com/?moved=1",
     "lat": 24.596778,
     "lng": -81.659503
@@ -1044,6 +1126,8 @@
     "zip": "34683",
     "phone": "(727) 330-1098",
     "website": "https://watersedgedockrepair.com/",
+    "email": "sales@watersedgedockrepair.com",
+    "email_source": "https://watersedgedockrepair.com/contact-us",
     "source_url": "https://watersedgedockrepair.com/"
   },
   {
@@ -1078,6 +1162,8 @@
     "zip": "33460",
     "phone": "(561) 296-4991",
     "website": "http://www.pdmarineinc.com/",
+    "email": "info@pdmarineinc.com",
+    "email_source": "https://www.pdmarineinc.com/contact/",
     "description": "Marine Construction & Dredging",
     "license": "CGC1516366",
     "license_source_url": "https://myfmca.org/?membership=poseidon-dredge-marine-inc",
@@ -1099,6 +1185,8 @@
     "zip": "33773",
     "phone": "(727) 391-7639",
     "website": "https://captainlevis.com/",
+    "email": "captainlevis@yahoo.com",
+    "email_source": "https://captainlevis.com/",
     "source_url": "https://captainlevis.com/",
     "lat": 27.8778,
     "lng": -82.7292
@@ -1133,6 +1221,8 @@
     "zip": "33064",
     "phone": "(754) 200-4852",
     "website": "https://dockexperts.com/",
+    "email": "info@dockexperts.com",
+    "email_source": "https://dockexperts.com/talk-to-us/",
     "description": "Full Marine Construction, Boat Lift & Dock Supply Company.",
     "license": "SCC131152145&CGC1527192",
     "license_source_url": "https://myfmca.org/?membership=the-dock-experts",
@@ -1188,6 +1278,8 @@
     "zip": "34145",
     "phone": "(239) 389-4700",
     "website": "http://collierseawallanddock.com/",
+    "email": "info@collierseawallanddock.com",
+    "email_source": "https://www.collierseawallanddock.com/contact-colliersseawallanddockllc",
     "description": "Concrete & Vinyl Seawall installers, Boat Dock Builders, Boat Lift Installers, Vinyl Seawall distribution & Service of everything we build or install.",
     "license": "SCC131151736",
     "license_source_url": "https://myfmca.org/?membership=collier-seawall-dock-llc",
@@ -1227,6 +1319,8 @@
     "zip": "33993",
     "phone": "(239) 284-6830",
     "website": "https://www.seawallsavers.com/",
+    "email": "info@seawallsavers.com",
+    "email_source": "https://seawallsavers.com/",
     "description": "Seawall repair.",
     "license": "CBC1252534",
     "license_source_url": "https://myfmca.org/?membership=seawall-savers",
@@ -1264,6 +1358,8 @@
     "zip": "32935",
     "phone": "(321) 253-3625",
     "website": "https://www.dreamdocks.com/",
+    "email": "sales@dreamdocks.com",
+    "email_source": "https://www.dreamdocks.com/",
     "source_url": "https://www.dreamdocks.com/",
     "lat": 28.132909,
     "lng": -80.633108
@@ -1282,6 +1378,8 @@
     "zip": "32935",
     "phone": "(321) 615-7732",
     "website": "https://www.sunsetdockbuilders.com/",
+    "email": "docklife28@gmail.com",
+    "email_source": "https://www.sunsetdockbuilders.com/",
     "source_url": "https://www.sunsetdockbuilders.com/",
     "lat": 28.137006,
     "lng": -80.632968
@@ -1300,6 +1398,8 @@
     "zip": "32953",
     "phone": "(321) 720-4350",
     "website": "http://floridadocklife.com/",
+    "email": "davin@floridadocklife.com",
+    "email_source": "https://floridadocklife.com/contact/",
     "description": "Marine construction. Heavy duty and high end.",
     "license": "CBC1269442",
     "license_source_url": "https://myfmca.org/?membership=florida-dock-life-llc",
@@ -1321,6 +1421,8 @@
     "zip": "32953",
     "phone": "(321) 529-4513",
     "website": "https://www.integrity-marine.com/",
+    "email": "integritymarineconstruct@gmail.com",
+    "email_source": "https://www.integrity-marine.com/",
     "source_url": "https://www.integrity-marine.com/",
     "lat": 28.358329,
     "lng": -80.705915
@@ -1339,6 +1441,8 @@
     "zip": "33132",
     "phone": "(941) 420-0226",
     "website": "http://www.aboveboardmarine.com/",
+    "email": "info@aboveboardmarine.com",
+    "email_source": "https://www.aboveboardmarine.com/",
     "description": "We work all over the area in Port Charlotte, Boca Grande, and throughout Charlotte, Lee and Sarasota Counties.",
     "license": "CBC1262735; SCC131152111",
     "license_source_url": "https://myfmca.org/?membership=above-board-marine-construction-group-llc",
@@ -1377,6 +1481,8 @@
     "zip": "33101",
     "phone": "(305) 780-0293",
     "website": "https://dockdocktors1.com/",
+    "email": "dockdocktors1@gmail.com",
+    "email_source": "https://dockdocktors1.com/",
     "source_url": "https://dockdocktors1.com/",
     "lat": 25.7617,
     "lng": -80.1918
@@ -1394,6 +1500,8 @@
     "zip": "33027",
     "phone": "(954) 370-6161",
     "website": "https://www.thefoamguys.com/",
+    "email": "info@thefoamguys.com",
+    "email_source": "https://www.thefoamguys.com/",
     "source_url": "https://www.thefoamguys.com/"
   },
   {
@@ -1410,6 +1518,8 @@
     "zip": "34112",
     "phone": "(239) 353-7326",
     "website": "https://jmmarineconstruction.com/",
+    "email": "info@jmmarineconstruction.com",
+    "email_source": "https://jmmarineconstruction.com/",
     "license": "SCC131153513",
     "license_source_url": "https://www2.myfloridalicense.com/sto/file_download/extracts/CONSTRUCTIONLICENSE_1.csv",
     "source_url": "https://jmmarineconstruction.com/",
@@ -1430,6 +1540,8 @@
     "zip": "34104",
     "phone": "(239) 280-6054",
     "website": "http://www.kcmcfl.com/",
+    "email": "info@kcmcfl.com",
+    "email_source": "https://www.kcmcfl.com/contact-us",
     "description": "Collier county seawall inspections, construction and repair, dock construction and repair, boatlift installation, repair and maintenance and dredging services",
     "license": "LCC20230001719",
     "license_source_url": "https://myfmca.org/?membership=kalvin-calvin-marine-construction",
@@ -1469,6 +1581,8 @@
     "zip": "34275",
     "phone": "(941) 486-8137",
     "website": "https://www.abbottsconstruction.com/",
+    "email": "info@abbottsconstruction.com",
+    "email_source": "https://www.abbottsconstruction.com/",
     "description": "Abbotts\u2019 Construction Services, Inc.",
     "license": "CBC1267855",
     "license_source_url": "https://myfmca.org/?membership=abbotts-construction-services-inc",
@@ -1490,6 +1604,8 @@
     "zip": "33903",
     "phone": "(954) 480-3802",
     "website": "https://seawallmedic.com/",
+    "email": "info@seawallmedic.com",
+    "email_source": "https://seawallmedic.com/contact-free-estimate/",
     "source_url": "https://seawallmedic.com/",
     "lat": 26.660584,
     "lng": -81.890989
@@ -1508,6 +1624,8 @@
     "zip": "33334",
     "phone": "(954) 564-3715",
     "website": "http://www.atlanticharbormarineconstruction.com/",
+    "email": "info@atlanticharbormc.com",
+    "email_source": "https://www.atlanticharbormarineconstruction.com/contact",
     "description": "Atlantic Harbor Marine Construction, we specialize in delivering comprehensive marine construction services tailored to each client\u2019s unique needs.",
     "license": "CC01-1705-X",
     "license_source_url": "https://myfmca.org/?membership=atlantic-harbor-marine-construction",
@@ -1529,6 +1647,8 @@
     "zip": "34677",
     "phone": "(816) 556-2263",
     "website": "https://midcoastllc.com/",
+    "email": "office@midcoastllc.com",
+    "email_source": "https://midcoastllc.com/",
     "description": "Midcoast Marine Group is a full-service marine construction company located in west central Florida specializing in all aspects of Heavy Civil & Commercial Marine Construction.",
     "license": "CUC1225167",
     "license_source_url": "https://myfmca.org/?membership=midcoast-marine-group",
@@ -1570,6 +1690,8 @@
     "zip": "32835",
     "phone": "(407) 232-4983",
     "website": "https://cvsrestorations.com/",
+    "email": "cvsrestorations@gmail.com",
+    "email_source": "https://cvsrestorations.com/",
     "source_url": "https://cvsrestorations.com/",
     "lat": 28.517869,
     "lng": -81.481705
@@ -1609,6 +1731,8 @@
     "zip": "32809",
     "phone": "(407) 759-5444",
     "website": "https://orlandoseawallservices.com/",
+    "email": "estimates@orlandoseawallservices.com",
+    "email_source": "https://orlandoseawallservices.com/",
     "source_url": "https://orlandoseawallservices.com/",
     "lat": 28.474362,
     "lng": -81.365071
@@ -1627,6 +1751,8 @@
     "zip": "32839",
     "phone": "(407) 583-6251",
     "website": "https://summertimedocks.com/",
+    "email": "info@summertimedocks.com",
+    "email_source": "https://summertimedocks.com/",
     "source_url": "https://summertimedocks.com/",
     "lat": 28.508914,
     "lng": -81.406248
@@ -1665,6 +1791,8 @@
     "zip": "32401",
     "phone": "(850) 258-8349",
     "website": "https://www.vernonmarineconstruction.com/",
+    "email": "vernonmarine.2010@gmail.com",
+    "email_source": "https://www.vernonmarineconstruction.com/",
     "source_url": "https://www.vernonmarineconstruction.com/"
   },
   {
@@ -1681,6 +1809,8 @@
     "zip": "32401",
     "phone": "(850) 730-1316",
     "website": "https://gulfcoast-boatrepair-panamacity.com/",
+    "email": "info@gulfcoast-boatrepair-panamacity.com",
+    "email_source": "https://gulfcoast-boatrepair-panamacity.com/",
     "source_url": "https://gulfcoast-boatrepair-panamacity.com/",
     "lat": 30.1588,
     "lng": -85.6602
@@ -1737,6 +1867,8 @@
     "last_verified": "2026-12-14",
     "phone": "(850) 860-6466",
     "website": "https://poseidonboatliftservices.com/",
+    "email": "jonpinhorn.typedesign@gmail.com",
+    "email_source": "https://poseidonboatliftservices.com/",
     "source_url": "https://poseidonboatliftservices.com/",
     "lat": 30.407665,
     "lng": -87.218975
@@ -1774,6 +1906,8 @@
     "zip": "33064",
     "phone": "(954) 210-4392",
     "website": "https://aphmarineconstruction.com/",
+    "email": "info@aphmarineconstruction.com",
+    "email_source": "https://www.aphmarineconstruction.com/",
     "description": "APH Marine Construction is a professional, responsible, and reliable marine contractor you can count on to bring your project from start to finish and enjoying the experience along the way.",
     "license": "CGC1519677",
     "license_source_url": "https://myfmca.org/?membership=aph-marine-construction-llc",
@@ -1794,6 +1928,8 @@
     "zip": "33062",
     "phone": "(954) 866-2622",
     "website": "https://www.hydrosmarineconstruction.com/",
+    "email": "info@hydrosmc.com",
+    "email_source": "https://www.hydrosmarineconstruction.com/",
     "license": "SCC131152725",
     "license_source_url": "https://www2.myfloridalicense.com/sto/file_download/extracts/CONSTRUCTIONLICENSE_1.csv",
     "source_url": "https://www.hydrosmarineconstruction.com/"
@@ -1811,6 +1947,8 @@
     "zip": "33954",
     "phone": "(941) 629-4900",
     "website": "https://www.charlottecountyseawalls.com/",
+    "email": "charlottecountyseawalls@yahoo.com",
+    "email_source": "https://www.charlottecountyseawalls.com/",
     "source_url": "https://www.charlottecountyseawalls.com/"
   },
   {
@@ -1827,6 +1965,8 @@
     "zip": "33952",
     "phone": "(941) 763-5348",
     "website": "https://www.elieelectricservices.com/",
+    "email": "elie.electric.services@gmail.com",
+    "email_source": "https://www.elieelectricservices.com/",
     "description": "We are an electrical contracting company dedicated to marina applications such as boat lift, docks, shore power.",
     "license": "ER13015772",
     "license_source_url": "https://myfmca.org/?membership=elie-electric-services-llc",
@@ -1848,6 +1988,8 @@
     "zip": "33952",
     "phone": "(239) 205-8437",
     "website": "https://www.theboatliftpros.com/",
+    "email": "service@theboatliftpros.com",
+    "email_source": "https://www.theboatliftpros.com/",
     "source_url": "https://www.theboatliftpros.com/"
   },
   {
@@ -1864,6 +2006,8 @@
     "zip": "33569",
     "phone": "(813) 800-3625",
     "website": "http://www.marchmarineconstruction.com/",
+    "email": "jennifer@marchmarineconstruction.com",
+    "email_source": "https://marchmarineconstruction.com/contact",
     "description": "We are a marine construction company located in southern Hillsborough county.",
     "license": "SCC131152103",
     "license_source_url": "https://myfmca.org/?membership=march-marine-construction",
@@ -1885,6 +2029,8 @@
     "zip": "77034",
     "phone": "(701) 580-2954",
     "website": "https://torcsill.com/",
+    "email": "sales@torcsill.com",
+    "email_source": "https://torcsill.com/",
     "description": "TorcSill provides turn-key, creative, and cost-effective solutions for renewables\u2014Solar, Wind, Storage, Hydrogen, Renewable Fuels, and Carbon Capture.",
     "license": "SCC131152594",
     "license_source_url": "https://myfmca.org/?membership=torcsill-foundations-llc",
@@ -1904,6 +2050,8 @@
     "zip": "32773",
     "phone": "(850) 202-1452",
     "website": "https://poseidonmarine.com/",
+    "email": "support@poseidonmarine.com",
+    "email_source": "https://poseidonmarine.com/",
     "source_url": "https://poseidonmarine.com/",
     "lat": 28.779562,
     "lng": -81.260365
@@ -1943,6 +2091,8 @@
     "zip": "32459",
     "phone": "(850) 217-3257",
     "website": "https://wfdavisconstruction.com/",
+    "email": "info@wfdavisconstruction.com",
+    "email_source": "https://wfdavisconstruction.com/",
     "description": "Residential and commercial docks, boathouses, seawalls, boat lifts, rip rap, dune walkovers",
     "license": "6719-DO",
     "license_source_url": "https://myfmca.org/?membership=william-f-davis-construction-inc",
@@ -1961,6 +2111,8 @@
     "zip": "34239",
     "phone": "(941) 928-3646",
     "website": "https://adamsseawallrepair.com/",
+    "email": "justin@adamsseawallrepair.com",
+    "email_source": "https://adamsseawallrepair.com/",
     "source_url": "https://adamsseawallrepair.com/"
   },
   {
@@ -1977,6 +2129,8 @@
     "zip": "34233",
     "phone": "(941) 923-1522",
     "website": "https://customdockdavit.com/",
+    "email": "frontdesk@customdockdavit.com",
+    "email_source": "https://customdockdavit.com/",
     "source_url": "https://customdockdavit.com/",
     "lat": 27.270874,
     "lng": -82.482211
@@ -2015,6 +2169,8 @@
     "zip": "33707",
     "phone": "(727) 252-9915",
     "website": "https://gulfandbaymarine.com/",
+    "email": "office@gulfandbaymarine.com",
+    "email_source": "https://gulfandbaymarine.com/",
     "source_url": "https://gulfandbaymarine.com/"
   },
   {
@@ -2031,6 +2187,8 @@
     "zip": "32084",
     "phone": "(904) 659-9415",
     "website": "https://docksmd.com/",
+    "email": "steve@docksmd.com",
+    "email_source": "https://docksmd.com/",
     "source_url": "https://docksmd.com/"
   },
   {
@@ -2045,6 +2203,8 @@
     "last_verified": "2026-12-14",
     "phone": "(727) 343-7788",
     "website": "https://enterprisemarine.company/",
+    "email": "info@enterprisemarine.com",
+    "email_source": "https://enterprisemarine.company/contact",
     "source_url": "https://enterprisemarine.company/"
   },
   {
@@ -2134,6 +2294,8 @@
     "last_verified": "2026-12-14",
     "phone": "(772) 220-3625",
     "website": "https://www.treasurecoastbarge.com/",
+    "email": "treasurecoastbarge@yahoo.com",
+    "email_source": "https://www.treasurecoastbarge.com/",
     "source_url": "https://www.treasurecoastbarge.com/"
   },
   {
@@ -2169,6 +2331,8 @@
     "zip": "33619",
     "phone": "(813) 404-4249",
     "website": "https://sierrashorelinecreations.com/",
+    "email": "sierrashorelinecreations@gmail.com",
+    "email_source": "https://sierrashorelinecreations.com/",
     "source_url": "https://sierrashorelinecreations.com/",
     "lat": 27.944453,
     "lng": -82.399368
@@ -2187,6 +2351,8 @@
     "zip": "33602",
     "phone": "(813) 438-3033",
     "website": "https://www.specialtydocksolutions.com/",
+    "email": "specialtydocksolutions@gmail.com",
+    "email_source": "https://www.specialtydocksolutions.com/",
     "source_url": "https://www.specialtydocksolutions.com/"
   },
   {
@@ -2202,6 +2368,8 @@
     "zip": "33634",
     "phone": "(813) 447-2283",
     "website": "https://www.tbaboatliftservice.com/",
+    "email": "tbaboatliftservice@gmail.com",
+    "email_source": "https://www.tbaboatliftservice.com/",
     "source_url": "https://www.tbaboatliftservice.com/"
   },
   {
@@ -2217,6 +2385,8 @@
     "zip": "33606",
     "phone": "(813) 536-3984",
     "website": "https://tampadockbuilders.net/",
+    "email": "hello@tampadockbuilders.net",
+    "email_source": "https://www.tampadockbuilders.net/contact",
     "source_url": "https://tampadockbuilders.net/",
     "lat": 27.9506,
     "lng": -82.4572
@@ -2253,6 +2423,8 @@
     "zip": "33070",
     "phone": "(305) 853-5655",
     "website": "http://www.IslandMarineContractors.com/",
+    "email": "nthaler@islandmarinecontractors.com",
+    "email_source": "https://www.islandmarinecontractors.com/contact-island-marine-contractors/",
     "description": "We build docks, piers, seawalls, pilings, foundation pilings, sheet pile, vinyl seawalls, riprap retaining walls, we also offer barge service.",
     "license": "CGC1524735",
     "license_source_url": "https://myfmca.org/?membership=thaler-construction-dba-island-marine-contractors",
@@ -2274,6 +2446,8 @@
     "zip": "34285",
     "phone": "(941) 485-7422",
     "website": "https://www.rammarine.com/",
+    "email": "sales@rammarine.com",
+    "email_source": "https://rammarine.com/contact/",
     "description": "Ram Marine Services, Inc.",
     "license": "SCC131151013",
     "license_source_url": "https://myfmca.org/?membership=ram-marine-services",
@@ -2307,6 +2481,8 @@
     "last_verified": "2026-12-14",
     "phone": "(772) 234-4250",
     "website": "https://verodock.com/",
+    "email": "admin@verodock.com",
+    "email_source": "https://verodock.com/",
     "source_url": "https://verodock.com/"
   },
   {
@@ -2323,6 +2499,8 @@
     "zip": "33931",
     "phone": "(706) 678-1507",
     "website": "http://www.barnettsouthern.com/",
+    "email": "information@barnettsouthern.com",
+    "email_source": "https://barnettsouthern.com/contact/",
     "description": "Heavy Civil/Marine, Marine Environmental Services.",
     "license": "SCC131153118",
     "license_source_url": "https://myfmca.org/?membership=barnett-southern-corporation",
@@ -2357,6 +2535,8 @@
     "last_verified": "2026-12-14",
     "phone": "(561) 933-2727",
     "website": "https://www.dockprosandlifts.com/",
+    "email": "info@dockprosandlifts.com",
+    "email_source": "https://www.dockprosandlifts.com/",
     "source_url": "https://www.dockprosandlifts.com/"
   },
   {
@@ -2394,6 +2574,8 @@
     "zip": "32789",
     "phone": "(407) 539-4245",
     "website": "https://boondocksandoutdoor.com/",
+    "email": "info@boonoutdoor.com",
+    "email_source": "https://boondocksandoutdoor.com/",
     "source_url": "https://boondocksandoutdoor.com/",
     "lat": 28.608052,
     "lng": -81.376195
@@ -2496,6 +2678,8 @@
     "zip": "30041",
     "phone": "(770) 401-8205",
     "website": "https://www.thedockdoctor.com/",
+    "email": "contact@thedockdoctor.com",
+    "email_source": "https://www.thedockdoctor.com/",
     "source_url": "https://www.sam.usace.army.mil/Portals/46/docs/recreation/OP-SL/Brochures/Dock%20Builders%20List_5-1-25.pdf",
     "lat": 34.197517,
     "lng": -84.066088
@@ -2582,6 +2766,8 @@
     "zip": "30501",
     "phone": "(770) 540-1775",
     "website": "https://www.boatdockworks.com",
+    "email": "sales@boatdockworks.com",
+    "email_source": "https://boatdockworks.com/contact-us/",
     "source_url": "https://www.sam.usace.army.mil/Portals/46/docs/recreation/OP-SL/Brochures/Dock%20Builders%20List_5-1-25.pdf",
     "lat": 34.290981,
     "lng": -83.822676
@@ -2634,6 +2820,8 @@
     "zip": "30516",
     "phone": "(770) 536-0199",
     "website": "https://www.lakesidedockservices.com",
+    "email": "sales@lakesidedockservices.com",
+    "email_source": "https://www.lakesidedockservices.com",
     "source_url": "https://www.sam.usace.army.mil/Portals/46/docs/recreation/OP-SL/Brochures/Dock%20Builders%20List_5-1-25.pdf",
     "lat": 34.368778,
     "lng": -83.910153
@@ -2652,6 +2840,8 @@
     "zip": "30506",
     "phone": "(678) 450-4212",
     "website": "https://lighthousemarinesolutions.com",
+    "email": "chris@lighthousemarinesolutions.com",
+    "email_source": "https://lighthousemarinesolutions.com",
     "source_url": "https://www.sam.usace.army.mil/Portals/46/docs/recreation/OP-SL/Brochures/Dock%20Builders%20List_5-1-25.pdf",
     "lat": 34.250365,
     "lng": -83.998195
@@ -2688,6 +2878,8 @@
     "zip": "30501",
     "phone": "(770) 536-0189",
     "website": "https://www.martindocks.com/",
+    "email": "sales@martindocks.com",
+    "email_source": "https://www.martindocks.com/",
     "source_url": "https://www.sam.usace.army.mil/Portals/46/docs/recreation/OP-SL/Brochures/Dock%20Builders%20List_5-1-25.pdf",
     "lat": 34.317701,
     "lng": -83.869579
@@ -2741,6 +2933,8 @@
     "zip": "30553",
     "phone": "(706) 436-9000",
     "website": "https://www.primelakeservices.com/",
+    "email": "prime_lakeservices2019@gmail.com",
+    "email_source": "https://www.primelakeservices.com/",
     "source_url": "https://www.primelakeservices.com/"
   },
   {
@@ -2757,6 +2951,8 @@
     "zip": "31061",
     "phone": "(478) 968-5530",
     "website": "https://dockandseawall.com/",
+    "email": "gandedock@gmail.com",
+    "email_source": "https://dockandseawall.com/",
     "source_url": "https://dockandseawall.com/",
     "lat": 33.162,
     "lng": -83.2861
@@ -2775,6 +2971,8 @@
     "zip": "30656",
     "phone": "(404) 736-4648",
     "website": "https://jkey.us/",
+    "email": "contact@jkey.us",
+    "email_source": "https://jkey.us/",
     "source_url": "https://jkey.us/",
     "lat": 33.822394,
     "lng": -83.73238
@@ -2811,6 +3009,8 @@
     "zip": "62959",
     "phone": "(618) 294-6905",
     "website": "https://blueridgedock.com/",
+    "email": "office@blueridgedock.com",
+    "email_source": "https://blueridgedock.com/",
     "source_url": "https://blueridgedock.com/",
     "lat": 37.756059,
     "lng": -88.854043
@@ -2828,6 +3028,8 @@
     "zip": "60051",
     "phone": "(815) 385-9295",
     "website": "https://mchenrypiers.com/",
+    "email": "info@mchenrypiers.com",
+    "email_source": "https://mchenrypiers.com/",
     "source_url": "https://mchenrypiers.com/"
   },
   {
@@ -2844,6 +3046,8 @@
     "zip": "42120",
     "phone": "(270) 606-3322",
     "website": "https://www.superiordocksllc.com/",
+    "email": "johnathan@superiordocksllc.com",
+    "email_source": "https://www.superiordocksllc.com/",
     "source_url": "https://www.superiordocksllc.com/",
     "lat": 36.665687,
     "lng": -86.254766
@@ -2862,6 +3066,8 @@
     "zip": "42629",
     "phone": "(877) 662-2555",
     "website": "https://cumberlandtowboat.com/",
+    "email": "don@dchmarine.com",
+    "email_source": "https://cumberlandtowboat.com/contact",
     "source_url": "https://cumberlandtowboat.com/",
     "lat": 36.951239,
     "lng": -85.09202
@@ -2895,6 +3101,8 @@
     "zip": "70130",
     "phone": "(504) 524-7681",
     "website": "https://bkco.us/",
+    "email": "info@bkco.us",
+    "email_source": "https://bkco.us/",
     "source_url": "https://bkco.us/",
     "lat": 29.923206,
     "lng": -90.071727
@@ -2912,6 +3120,8 @@
     "zip": "70458",
     "phone": "(985) 200-2225",
     "website": "https://www.repairdocks.com/",
+    "email": "info@repairdocks.com",
+    "email_source": "https://www.repairdocks.com/",
     "source_url": "https://www.repairdocks.com/",
     "lat": 30.2752,
     "lng": -89.7814
@@ -2930,6 +3140,8 @@
     "zip": "70458",
     "phone": "(985) 646-2028",
     "website": "https://lamulle.com/",
+    "email": "info@lamulleconstruction.com",
+    "email_source": "https://lamulle.com/",
     "source_url": "https://lamulle.com/",
     "lat": 30.221658,
     "lng": -89.820254
@@ -2947,6 +3159,8 @@
     "zip": "02536",
     "phone": "(774) 612-3943",
     "website": "https://www.wsshultzco.com/",
+    "email": "shultzmarine@gmail.com",
+    "email_source": "https://www.wsshultzco.com/",
     "source_url": "https://www.wsshultzco.com/"
   },
   {
@@ -2963,6 +3177,8 @@
     "zip": "02649",
     "phone": "(508) 477-7880",
     "website": "https://beaconmarineco.com/",
+    "email": "info@beaconmarineco.com",
+    "email_source": "https://beaconmarineco.com/",
     "source_url": "https://beaconmarineco.com/",
     "lat": 41.631927,
     "lng": -70.461141
@@ -2980,6 +3196,8 @@
     "zip": "21813",
     "phone": "(410) 352-5095",
     "website": "https://www.oceancityboatlifts.com/",
+    "email": "oceancitylifts@aol.com",
+    "email_source": "https://www.oceancityboatlifts.com/",
     "source_url": "https://www.oceancityboatlifts.com/",
     "lat": 38.4443,
     "lng": -75.19298
@@ -2997,6 +3215,8 @@
     "zip": "21811",
     "phone": "(410) 641-9961",
     "website": "https://www.justritemarineinc.com/",
+    "email": "mike@justritemarine.com",
+    "email_source": "https://www.justritemarineinc.com/",
     "source_url": "https://www.justritemarineinc.com/"
   },
   {
@@ -3012,6 +3232,8 @@
     "zip": "20765",
     "phone": "(410) 507-8104",
     "website": "https://www.cppmarine.com/",
+    "email": "info@chesapeakepierandpile.com",
+    "email_source": "https://www.cppmarine.com/",
     "source_url": "https://www.cppmarine.com/"
   },
   {
@@ -3040,6 +3262,8 @@
     "last_verified": "2026-12-14",
     "phone": "(443) 883-6598",
     "website": "https://www.anchoredmc.com/",
+    "email": "anchoredmd@gmail.com",
+    "email_source": "https://www.anchoredmc.com/",
     "source_url": "https://www.anchoredmc.com/"
   },
   {
@@ -3055,6 +3279,8 @@
     "zip": "21144",
     "phone": "(443) 699-0722",
     "website": "https://waterfrontsolutionsmd.com/",
+    "email": "jay@waterfrontsolutionsmd.com",
+    "email_source": "https://waterfrontsolutionsmd.com/",
     "source_url": "https://waterfrontsolutionsmd.com/",
     "lat": 39.137,
     "lng": -76.6927
@@ -3091,6 +3317,8 @@
     "zip": "48843",
     "phone": "(517) 294-7476",
     "website": "https://watersedgedockandhoist.com/",
+    "email": "info@watersedgedockandhoist.com",
+    "email_source": "https://watersedgedockandhoist.com/",
     "source_url": "https://watersedgedockandhoist.com/",
     "lat": 42.538932,
     "lng": -83.949573
@@ -3124,6 +3352,8 @@
     "zip": "49648",
     "phone": "(231) 313-2627",
     "website": "https://www.northshoredock.com/",
+    "email": "info@northshoredock.com",
+    "email_source": "https://www.northshoredock.com/",
     "source_url": "https://www.northshoredock.com/"
   },
   {
@@ -3157,6 +3387,8 @@
     "zip": "49690",
     "phone": "(231) 645-6075",
     "website": "https://lake-shore-marine.com/",
+    "email": "lakeshore-marine@hotmail.com",
+    "email_source": "https://www.lake-shore-marine.com/",
     "source_url": "https://lake-shore-marine.com/"
   },
   {
@@ -3173,6 +3405,8 @@
     "zip": "48060",
     "phone": "(810) 334-5217",
     "website": "https://eastcoastmarineservices.com/",
+    "email": "chadnoetzel@gmail.com",
+    "email_source": "https://eastcoastmarineservices.com/",
     "source_url": "https://eastcoastmarineservices.com/",
     "lat": 42.994917,
     "lng": -82.443053
@@ -3204,6 +3438,8 @@
     "zip": "55359",
     "phone": "(763) 479-6835",
     "website": "https://crepeaudocks.com/",
+    "email": "info@crepeaudocks.com",
+    "email_source": "https://crepeaudocks.com/",
     "source_url": "https://crepeaudocks.com/"
   },
   {
@@ -3238,6 +3474,8 @@
     "zip": "55364",
     "phone": "(952) 221-5340",
     "website": "https://www.tonkabuilt.com/",
+    "email": "jake@tonkabuilt.com",
+    "email_source": "https://www.tonkabuilt.com/",
     "source_url": "https://www.tonkabuilt.com/",
     "lat": 44.956706,
     "lng": -93.679946
@@ -3256,6 +3494,8 @@
     "zip": "55397",
     "phone": "(612) 718-5251",
     "website": "https://www.servadock.com/",
+    "email": "carter@servadock.com",
+    "email_source": "https://servadock.com/contact",
     "source_url": "https://www.servadock.com/",
     "lat": 44.773702,
     "lng": -93.915805
@@ -3274,6 +3514,8 @@
     "zip": "65026",
     "phone": "(573) 692-5438",
     "website": "https://www.ultimatelifts.net/",
+    "email": "info@ultimatelifts.net",
+    "email_source": "https://www.ultimatelifts.net/",
     "source_url": "https://www.ultimatelifts.net/",
     "lat": 38.246448,
     "lng": -92.594376
@@ -3292,6 +3534,8 @@
     "zip": "65656",
     "phone": "(417) 538-2288",
     "website": "https://jamesriverdockservices.com/",
+    "email": "info@jamesriverdockservices.com",
+    "email_source": "https://jamesriverdockservices.com/",
     "source_url": "https://jamesriverdockservices.com/",
     "lat": 36.663439,
     "lng": -93.496358
@@ -3310,6 +3554,8 @@
     "zip": "65049",
     "phone": "(573) 745-4130",
     "website": "https://www.bigthunderdocks.com/",
+    "email": "docks@bigthundermarine.com",
+    "email_source": "https://www.bigthunderdocks.com/",
     "source_url": "https://www.bigthunderdocks.com/",
     "lat": 38.192838,
     "lng": -92.649846
@@ -3326,6 +3572,8 @@
     "last_verified": "2026-12-14",
     "zip": "65065",
     "website": "https://www.tricodocks.com/",
+    "email": "info@tricodocks.com",
+    "email_source": "https://www.tricodocks.com/contactus",
     "source_url": "https://www.tricodocks.com/"
   },
   {
@@ -3341,6 +3589,8 @@
     "zip": "65737",
     "phone": "(417) 272-8787",
     "website": "https://dandrdock.com/",
+    "email": "drdockbuilders@outlook.com",
+    "email_source": "https://dandrdock.com/",
     "source_url": "https://dandrdock.com/"
   },
   {
@@ -3356,6 +3606,8 @@
     "zip": "65072",
     "phone": "(573) 286-1504",
     "website": "https://dockinnovations.com/",
+    "email": "cj@dockinnovations.com",
+    "email_source": "https://dockinnovations.com/",
     "source_url": "https://dockinnovations.com/"
   },
   {
@@ -3372,6 +3624,8 @@
     "zip": "65747",
     "phone": "(417) 858-2628",
     "website": "https://fitzcomarine.com/",
+    "email": "ryan@fitzcomarine.com",
+    "email_source": "https://fitzcomarine.com/",
     "source_url": "https://fitzcomarine.com/",
     "lat": 36.609132,
     "lng": -93.618151
@@ -3389,6 +3643,8 @@
     "zip": "39520",
     "phone": "(601) 325-8988",
     "website": "https://coastalmarineservicesco.com/",
+    "email": "coastalmarineservices@outlook.com",
+    "email_source": "https://coastalmarineservicesco.com/",
     "source_url": "https://coastalmarineservicesco.com/",
     "lat": 30.3088,
     "lng": -89.33
@@ -3425,6 +3681,8 @@
     "zip": "39157",
     "phone": "(601) 519-0600",
     "website": "https://www.foremostfoundations.com/",
+    "email": "info@foremostfoundations.com",
+    "email_source": "https://www.foremostfoundations.com/",
     "source_url": "https://www.foremostfoundations.com/",
     "lat": 32.434022,
     "lng": -90.131989
@@ -3443,6 +3701,8 @@
     "zip": "28214",
     "phone": "(704) 726-9245",
     "website": "https://sweetwatermarineconstruction.com/",
+    "email": "info@sweetwatermarineconstruction.com",
+    "email_source": "https://www.sweetwatermarineconstruction.com/",
     "source_url": "https://sweetwatermarineconstruction.com/",
     "lat": 35.330489,
     "lng": -80.980133
@@ -3460,6 +3720,8 @@
     "zip": "28037",
     "phone": "(828) 781-1567",
     "website": "https://renegarconstruction.com/",
+    "email": "mandyrenegarrealestate@gmail.com",
+    "email_source": "https://renegarconstruction.com/",
     "source_url": "https://renegarconstruction.com/"
   },
   {
@@ -3476,6 +3738,8 @@
     "zip": "28443",
     "phone": "(910) 612-6107",
     "website": "https://www.intracoastalinstalls.com/",
+    "email": "info@intracoastalinstalls.com",
+    "email_source": "https://www.intracoastalinstalls.com/",
     "source_url": "https://www.intracoastalinstalls.com/",
     "lat": 34.3683,
     "lng": -77.7102
@@ -3492,6 +3756,8 @@
     "last_verified": "2026-12-14",
     "phone": "(828) 600-5253",
     "website": "https://www.lakepermitservices.com/",
+    "email": "office@lakepermitservices.com",
+    "email_source": "https://www.lakepermitservices.com/",
     "source_url": "https://www.lakepermitservices.com/"
   },
   {
@@ -3508,6 +3774,8 @@
     "zip": "28086",
     "phone": "(843) 568-8860",
     "website": "https://swampfoxdockandmarine.net/",
+    "email": "sales@swampfoxdockandmarine.net",
+    "email_source": "https://swampfoxdockandmarine.net/",
     "source_url": "https://swampfoxdockandmarine.net/"
   },
   {
@@ -3542,6 +3810,8 @@
     "zip": "27949",
     "phone": "(252) 261-3682",
     "website": "https://nemarineconstruction.com/",
+    "email": "julie@nemarineconst.com",
+    "email_source": "https://nemarineconstruction.com/",
     "source_url": "https://nemarineconstruction.com/",
     "lat": 36.069767,
     "lng": -75.718362
@@ -3559,6 +3829,8 @@
     "zip": "28746",
     "phone": "(828) 436-2869",
     "website": "https://www.lakeluredock.com/",
+    "email": "info@lakeluredock.com",
+    "email_source": "https://www.lakeluredock.com/",
     "source_url": "https://www.lakeluredock.com/"
   },
   {
@@ -3575,6 +3847,8 @@
     "zip": "28117",
     "phone": "(828) 610-5775",
     "website": "https://docksoflakenorman.com/",
+    "email": "sales@docksoflkn.com",
+    "email_source": "https://docksoflakenorman.com/",
     "source_url": "https://docksoflakenorman.com/",
     "lat": 35.603897,
     "lng": -80.931952
@@ -3592,6 +3866,8 @@
     "zip": "28557",
     "phone": "(252) 269-3591",
     "website": "https://buckconstructioninc.com/",
+    "email": "buckconstruction252@gmail.com",
+    "email_source": "https://buckconstructioninc.com/",
     "source_url": "https://buckconstructioninc.com/"
   },
   {
@@ -3608,6 +3884,8 @@
     "zip": "28673",
     "phone": "(704) 928-5813",
     "website": "https://dockserviceslkn.com/",
+    "email": "quoterequest@dockserviceslkn.com",
+    "email_source": "https://dockserviceslkn.com/",
     "source_url": "https://dockserviceslkn.com/",
     "lat": 35.619325,
     "lng": -80.941163
@@ -3626,6 +3904,8 @@
     "zip": "28673",
     "phone": "(704) 634-3555",
     "website": "https://lakenormandocks.com/",
+    "email": "lknmarineconstruction@gmail.com",
+    "email_source": "https://lakenormandocks.com/",
     "source_url": "https://lakenormandocks.com/",
     "lat": 35.613217,
     "lng": -80.987272
@@ -3643,6 +3923,8 @@
     "zip": "28411",
     "phone": "(910) 319-7690",
     "website": "https://loganmarine.com/",
+    "email": "info@loganmarine.com",
+    "email_source": "https://loganmarine.com/",
     "source_url": "https://loganmarine.com/"
   },
   {
@@ -3657,6 +3939,8 @@
     "last_verified": "2026-12-14",
     "phone": "(910) 386-9401",
     "website": "https://www.northendmarine.com/",
+    "email": "northendbuildersnc@gmail.com",
+    "email_source": "https://www.northendmarine.com/",
     "source_url": "https://www.northendmarine.com/"
   },
   {
@@ -3672,6 +3956,8 @@
     "zip": "28405",
     "phone": "(910) 262-7148",
     "website": "https://signaturebuildnc.com/",
+    "email": "mike@signaturebuildnc.com",
+    "email_source": "https://signaturebuildnc.com/",
     "source_url": "https://signaturebuildnc.com/"
   },
   {
@@ -3688,6 +3974,8 @@
     "zip": "28403",
     "phone": "(910) 726-0583",
     "website": "https://www.nvbmarine-ilm.com/",
+    "email": "info@nvbmarine-ilm.com",
+    "email_source": "https://www.nvbmarine-ilm.com/",
     "source_url": "https://www.nvbmarine-ilm.com/",
     "lat": 34.21117,
     "lng": -77.836632
@@ -3721,6 +4009,8 @@
     "zip": "03246",
     "phone": "(603) 293-4000",
     "website": "https://www.watermarkmarineconstruction.com/",
+    "email": "info@watermarkmarine.com",
+    "email_source": "https://www.watermarkmarineconstruction.com/",
     "source_url": "https://www.watermarkmarineconstruction.com/",
     "lat": 43.55869,
     "lng": -71.454186
@@ -3753,6 +4043,8 @@
     "zip": "08005",
     "phone": "(609) 361-3162",
     "website": "https://watersedgelbi.com/",
+    "email": "watersedgedesignandbuild@gmail.com",
+    "email_source": "https://watersedgelbi.com/",
     "source_url": "https://watersedgelbi.com/",
     "lat": 39.7526,
     "lng": -74.2221
@@ -3769,6 +4061,8 @@
     "last_verified": "2026-12-14",
     "phone": "(609) 573-0610",
     "website": "https://www.jpwilliamsconstruction.com/",
+    "email": "jpwilliamsconstruction@gmail.com",
+    "email_source": "https://www.jpwilliamsconstruction.com/",
     "source_url": "https://www.jpwilliamsconstruction.com/",
     "lat": 39.4101,
     "lng": -74.3646
@@ -3787,6 +4081,8 @@
     "zip": "08087",
     "phone": "(609) 290-9606",
     "website": "https://www.midatlanticmarineconstruction.com/",
+    "email": "ralph@midatlanticmarineconstruction.com",
+    "email_source": "https://www.midatlanticmarineconstruction.com/",
     "source_url": "https://www.midatlanticmarineconstruction.com/",
     "lat": 39.595592,
     "lng": -74.360444
@@ -3805,6 +4101,8 @@
     "zip": "08332",
     "phone": "(757) 287-1126",
     "website": "https://asmarineconstruct.com/",
+    "email": "brad@asmarineconstruct.com",
+    "email_source": "https://asmarineconstruct.com/",
     "source_url": "https://asmarineconstruct.com/",
     "lat": 39.325613,
     "lng": -75.036347
@@ -3823,6 +4121,8 @@
     "zip": "08230",
     "phone": "(609) 624-8702",
     "website": "https://www.waltersmarineinc.com/",
+    "email": "office@waltersmarineconstruction.com",
+    "email_source": "https://www.waltersmarineinc.com/",
     "source_url": "https://www.waltersmarineinc.com/",
     "lat": 39.19696,
     "lng": -74.74681
@@ -3857,6 +4157,8 @@
     "zip": "14712",
     "phone": "(716) 222-9548",
     "website": "https://www.bemuspointdockservice.com/",
+    "email": "bpdockser@gmail.com",
+    "email_source": "https://www.bemuspointdockservice.com/",
     "source_url": "https://www.bemuspointdockservice.com/",
     "lat": 42.13892,
     "lng": -79.3592
@@ -3875,6 +4177,8 @@
     "zip": "13904",
     "phone": "(607) 343-2639",
     "website": "https://dockworxllc.com/",
+    "email": "cnewhart@dockworxllc.com",
+    "email_source": "https://dockworxllc.com/contact-us/",
     "source_url": "https://dockworxllc.com/",
     "lat": 42.140561,
     "lng": -75.791395
@@ -3892,6 +4196,8 @@
     "zip": "14841",
     "phone": "(607) 227-0789",
     "website": "https://www.kellyscustomdocks.com/",
+    "email": "nkelly@kellyscustomdocks.com",
+    "email_source": "https://kellyscustomdocks.com/contact.php",
     "source_url": "https://www.kellyscustomdocks.com/"
   },
   {
@@ -3906,6 +4212,8 @@
     "last_verified": "2026-12-14",
     "phone": "(516) 990-3625",
     "website": "https://www.pearcemarine.com/",
+    "email": "inquiries@pearce118.com",
+    "email_source": "https://www.pearcemarine.com/",
     "source_url": "https://www.pearcemarine.com/"
   },
   {
@@ -3922,6 +4230,8 @@
     "zip": "11949",
     "phone": "(631) 661-2169",
     "website": "https://www.shorelinebulkheading.com/",
+    "email": "bulkheading@aol.com",
+    "email_source": "https://www.shorelinebulkheading.com/",
     "source_url": "https://www.shorelinebulkheading.com/",
     "lat": 40.824887,
     "lng": -72.830211
@@ -3957,6 +4267,8 @@
     "zip": "14519",
     "phone": "(585) 205-0707",
     "website": "https://www.hendriksemarine.com/",
+    "email": "hendriksemarinellc@gmail.com",
+    "email_source": "https://www.hendriksemarine.com/",
     "source_url": "https://www.hendriksemarine.com/",
     "lat": 43.274225,
     "lng": -77.35626
@@ -3975,6 +4287,8 @@
     "zip": "11773",
     "phone": "(516) 541-8819",
     "website": "https://kevelmarine.com/",
+    "email": "kevelmarine@verizon.net",
+    "email_source": "https://kevelmarine.com/",
     "source_url": "https://kevelmarine.com/",
     "lat": 40.649248,
     "lng": -73.500353
@@ -3992,6 +4306,8 @@
     "zip": "14555",
     "phone": "(585) 489-3625",
     "website": "https://burrowsmarine.com/",
+    "email": "jason@burrowsmarine.com",
+    "email_source": "https://burrowsmarine.com/",
     "source_url": "https://burrowsmarine.com/"
   },
   {
@@ -4008,6 +4324,8 @@
     "zip": "11795",
     "phone": "(631) 422-0943",
     "website": "https://www.bayviewdockbuilding.com/",
+    "email": "johnrainis@bayviewdockbuilding.com",
+    "email_source": "https://bayviewdockbuilding.com/contact-us.html",
     "source_url": "https://www.bayviewdockbuilding.com/",
     "lat": 40.691106,
     "lng": -73.288296
@@ -4026,6 +4344,8 @@
     "zip": "44319",
     "phone": "(330) 622-1429",
     "website": "https://aqualifeconstruction.com/",
+    "email": "emailus@aqualifeconstruction.com",
+    "email_source": "https://aqualifeconstruction.com/",
     "source_url": "https://aqualifeconstruction.com/",
     "lat": 40.99744,
     "lng": -81.557366
@@ -4044,6 +4364,8 @@
     "zip": "44077",
     "phone": "(440) 286-7135",
     "website": "https://metalcraftdocks.com/",
+    "email": "info@metalcraftdocks.com",
+    "email_source": "https://metalcraftdocks.com/contact-us/",
     "source_url": "https://metalcraftdocks.com/",
     "lat": 41.729236,
     "lng": -81.252391
@@ -4060,6 +4382,8 @@
     "last_verified": "2026-12-14",
     "phone": "(419) 370-8566",
     "website": "https://firelandsmarine.com/",
+    "email": "firelandsmarine@gmail.com",
+    "email_source": "https://firelandsmarine.com/",
     "source_url": "https://firelandsmarine.com/"
   },
   {
@@ -4076,6 +4400,8 @@
     "zip": "43558",
     "phone": "(419) 408-4583",
     "website": "https://www.deepwaterdesigns.com/",
+    "email": "deepwaterdesignsllc@gmail.com",
+    "email_source": "https://www.deepwaterdesigns.com/",
     "source_url": "https://www.deepwaterdesigns.com/",
     "lat": 41.54136,
     "lng": -83.93907
@@ -4094,6 +4420,8 @@
     "zip": "43611",
     "phone": "(419) 729-1676",
     "website": "https://www.brenner75.com/",
+    "email": "service@brenner75.com",
+    "email_source": "https://www.brenner75.com/contact-us",
     "source_url": "https://www.brenner75.com/",
     "lat": 41.688489,
     "lng": -83.485354
@@ -4111,6 +4439,8 @@
     "zip": "29901",
     "phone": "(843) 263-5974",
     "website": "https://www.baypointdock.com/",
+    "email": "davis@baypointdock.com",
+    "email_source": "https://www.baypointdock.com/",
     "source_url": "https://www.baypointdock.com/"
   },
   {
@@ -4125,6 +4455,8 @@
     "last_verified": "2026-12-14",
     "phone": "(803) 480-4478",
     "website": "https://www.coastaldockandresurfacing.com/",
+    "email": "office@coastaldockandresurfacing.com",
+    "email_source": "https://www.coastaldockandresurfacing.com/",
     "source_url": "https://www.coastaldockandresurfacing.com/"
   },
   {
@@ -4139,6 +4471,8 @@
     "last_verified": "2026-12-14",
     "phone": "(843) 304-5687",
     "website": "https://www.bakermarinecontracting.com/",
+    "email": "bakermarinecontracting@gmail.com",
+    "email_source": "https://www.bakermarinecontracting.com/",
     "source_url": "https://www.bakermarinecontracting.com/"
   },
   {
@@ -4155,6 +4489,8 @@
     "zip": "29414",
     "phone": "(843) 224-2653",
     "website": "https://www.charlestondockdoctors.com/",
+    "email": "info@charlestondockdoctors.com",
+    "email_source": "https://www.charlestondockdoctors.com/",
     "source_url": "https://www.charlestondockdoctors.com/",
     "lat": 32.832066,
     "lng": -80.041992
@@ -4171,6 +4507,8 @@
     "last_verified": "2026-12-14",
     "phone": "(843) 457-3366",
     "website": "https://myersmarineconstruction.com/",
+    "email": "glmmmc@gmail.com",
+    "email_source": "https://myersmarineconstruction.com/",
     "source_url": "https://myersmarineconstruction.com/"
   },
   {
@@ -4185,6 +4523,8 @@
     "last_verified": "2026-12-14",
     "phone": "(843) 508-5850",
     "website": "https://hiltonheadmarineconstruction.com/",
+    "email": "quotes@hiltonheadmarineconstruction.com",
+    "email_source": "https://hiltonheadmarineconstruction.com/",
     "source_url": "https://hiltonheadmarineconstruction.com/"
   },
   {
@@ -4201,6 +4541,8 @@
     "zip": "29455",
     "phone": "(843) 557-1595",
     "website": "https://www.blutidemarine.com/",
+    "email": "blutidemarine@outlook.com",
+    "email_source": "https://www.blutidemarine.com/",
     "source_url": "https://www.blutidemarine.com/",
     "lat": 32.765855,
     "lng": -80.114849
@@ -4219,6 +4561,8 @@
     "zip": "29710",
     "phone": "(704) 607-5626",
     "website": "https://edwardsgradingservice.com/",
+    "email": "info@edwardsgradingservice.com",
+    "email_source": "https://edwardsgradingservice.com/",
     "source_url": "https://edwardsgradingservice.com/",
     "lat": 35.097765,
     "lng": -81.071486
@@ -4237,6 +4581,8 @@
     "zip": "29464",
     "phone": "(843) 881-6750",
     "website": "https://docksunlimited.com/",
+    "email": "info@docksunlimited.com",
+    "email_source": "https://docksunlimited.com/",
     "source_url": "https://docksunlimited.com/",
     "lat": 32.811764,
     "lng": -79.851013
@@ -4254,6 +4600,8 @@
     "zip": "29464",
     "phone": "(843) 352-6102",
     "website": "https://cpaver.com/",
+    "email": "info@cpaver.com",
+    "email_source": "https://cpaver.com/",
     "source_url": "https://cpaver.com/",
     "lat": 32.8323,
     "lng": -79.8284
@@ -4272,6 +4620,8 @@
     "zip": "29576",
     "phone": "(843) 685-8355",
     "website": "https://waterbridgellc.com/",
+    "email": "info@waterbridgellc.com",
+    "email_source": "https://waterbridgellc.com/",
     "source_url": "https://waterbridgellc.com/",
     "lat": 33.579811,
     "lng": -79.020134
@@ -4308,6 +4658,8 @@
     "zip": "29470",
     "phone": "(843) 310-4347",
     "website": "https://www.dockmastersllc.com/",
+    "email": "info.dockmastersllc@gmail.com",
+    "email_source": "https://www.dockmastersllc.com/",
     "source_url": "https://www.dockmastersllc.com/"
   },
   {
@@ -4324,6 +4676,8 @@
     "zip": "29672",
     "phone": "(864) 650-5160",
     "website": "https://www.foothillsdockrepair.com/",
+    "email": "info@foothillsdockrepair.com",
+    "email_source": "https://www.foothillsdockrepair.com/contact-us",
     "source_url": "https://www.foothillsdockrepair.com/",
     "lat": 34.789043,
     "lng": -82.95225
@@ -4341,6 +4695,8 @@
     "address": "2227 Blue Ridge Blvd",
     "phone": "(864) 882-7671",
     "website": "https://kroegermarine.com/",
+    "email": "dockandrock@kroegermarine.com",
+    "email_source": "https://kroegermarine.com/",
     "source_url": "https://kroegermarine.com/",
     "lat": 34.7182,
     "lng": -83.008342
@@ -4375,6 +4731,8 @@
     "last_verified": "2026-12-14",
     "phone": "(423) 702-0393",
     "website": "https://bluehorizondocksanddecks.com/",
+    "email": "contact@bluehorizondocksanddecks.com",
+    "email_source": "https://bluehorizondocksanddecks.com/",
     "source_url": "https://bluehorizondocksanddecks.com/",
     "lat": 35.0457,
     "lng": -85.3094
@@ -4410,6 +4768,8 @@
     "zip": "77401",
     "phone": "(281) 501-7940",
     "website": "https://shoreprotect.com/",
+    "email": "hi@shoreprotect.com",
+    "email_source": "https://shoreprotect.com/",
     "source_url": "https://shoreprotect.com/",
     "lat": 29.7025,
     "lng": -95.462
@@ -4428,6 +4788,8 @@
     "zip": "78418",
     "phone": "(361) 834-7526",
     "website": "https://www.reparrotmarineconstruction.com/",
+    "email": "reparrot.mchr@gmail.com",
+    "email_source": "https://www.reparrotmarineconstruction.com/",
     "source_url": "https://www.reparrotmarineconstruction.com/",
     "lat": 27.58743,
     "lng": -97.22453
@@ -4445,6 +4807,8 @@
     "zip": "78417",
     "phone": "(361) 906-1468",
     "website": "https://completefoundationrepair.com/",
+    "email": "streem@streem.co",
+    "email_source": "https://completefoundationrepair.com/",
     "source_url": "https://completefoundationrepair.com/"
   },
   {
@@ -4460,6 +4824,8 @@
     "zip": "77055",
     "phone": "(713) 338-0787",
     "website": "https://houstondocks.com/",
+    "email": "contact@houstondocks.com",
+    "email_source": "https://houstondocks.com/",
     "source_url": "https://houstondocks.com/",
     "lat": 29.79038,
     "lng": -95.521371
@@ -4478,6 +4844,8 @@
     "zip": "77493",
     "phone": "(346) 820-2682",
     "website": "https://shoreprotectteam.com/",
+    "email": "shoreprotectteam@gmail.com",
+    "email_source": "https://shoreprotectteam.com/",
     "source_url": "https://shoreprotectteam.com/",
     "lat": 29.799436,
     "lng": -95.798248
@@ -4496,6 +4864,8 @@
     "zip": "77565",
     "phone": "(409) 626-0378",
     "website": "https://gulfcoastwaterfrontsolutions.com/",
+    "email": "waterfrontsolutions@aol.com",
+    "email_source": "https://gulfcoastwaterfrontsolutions.com/contact/",
     "source_url": "https://gulfcoastwaterfrontsolutions.com/"
   },
   {
@@ -4511,6 +4881,8 @@
     "zip": "78641",
     "phone": "(254) 780-6971",
     "website": "https://atxlakescapes.com/",
+    "email": "info@atxlakescapes.com",
+    "email_source": "https://atxlakescapes.com/",
     "source_url": "https://atxlakescapes.com/",
     "lat": 30.5788,
     "lng": -97.8531
@@ -4529,6 +4901,8 @@
     "zip": "77316",
     "phone": "(936) 777-3499",
     "website": "https://jordanmarineconstruction.com/",
+    "email": "info@jordanmarineconstruction.com",
+    "email_source": "https://jordanmarineconstruction.com/",
     "source_url": "https://jordanmarineconstruction.com/",
     "lat": 30.3877,
     "lng": -95.6966
@@ -4546,6 +4920,8 @@
     "zip": "77318",
     "phone": "(936) 447-2850",
     "website": "https://theboatliftcompany.com/",
+    "email": "boatlifts@theboatliftcompany.com",
+    "email_source": "https://theboatliftcompany.com/",
     "source_url": "https://theboatliftcompany.com/"
   },
   {
@@ -4562,6 +4938,8 @@
     "zip": "23464",
     "phone": "(757) 404-7142",
     "website": "https://www.waterwaysconstruction.com/",
+    "email": "careyparker00@gmail.com",
+    "email_source": "https://www.waterwaysconstruction.com/",
     "source_url": "https://www.waterwaysconstruction.com/",
     "lat": 36.824448,
     "lng": -76.201746
@@ -4580,6 +4958,8 @@
     "zip": "22578",
     "phone": "(804) 438-9200",
     "website": "https://docksofthebay.com/",
+    "email": "info@docksofthebay.com",
+    "email_source": "https://docksofthebay.com/",
     "source_url": "https://docksofthebay.com/",
     "lat": 37.649019,
     "lng": -76.390104
@@ -4598,6 +4978,8 @@
     "zip": "98052",
     "phone": "(425) 485-2871",
     "website": "https://www.oryanmarine.com/",
+    "email": "ryan@oryanmarine.com",
+    "email_source": "https://oryanmarine.com/contact",
     "source_url": "https://www.oryanmarine.com/",
     "lat": 47.682665,
     "lng": -122.142923
@@ -4633,6 +5015,8 @@
     "zip": "98105",
     "phone": "(206) 548-9800",
     "website": "https://waterfrontconstruction.com/",
+    "email": "info@boatliftsintl.com",
+    "email_source": "https://waterfrontconstruction.com/",
     "source_url": "https://waterfrontconstruction.com/"
   },
   {
@@ -4648,6 +5032,8 @@
     "zip": "53555",
     "phone": "(608) 513-0690",
     "website": "https://jdhellenbrand.com/",
+    "email": "jdhellenbrand@yahoo.com",
+    "email_source": "https://jdhellenbrand.com/",
     "source_url": "https://jdhellenbrand.com/",
     "lat": 43.3462,
     "lng": -89.566
@@ -4665,6 +5051,8 @@
     "zip": "53555",
     "phone": "(608) 592-4022",
     "website": "https://www.manke.com/",
+    "email": "manke@manke.com",
+    "email_source": "https://www.manke.com/contact",
     "source_url": "https://www.manke.com/"
   },
   {
@@ -4681,6 +5069,8 @@
     "zip": "54220",
     "phone": "(866) 714-2627",
     "website": "https://raise-rite.com/",
+    "email": "info@raiserite.com",
+    "email_source": "https://raise-rite.com/",
     "source_url": "https://raise-rite.com/",
     "lat": 44.08738,
     "lng": -87.703402
@@ -4698,6 +5088,8 @@
     "zip": "54235",
     "phone": "(920) 493-4404",
     "website": "https://wisconsinpws.com/",
+    "email": "jerry@wisconsinpws.com",
+    "email_source": "https://wisconsinpws.com/",
     "source_url": "https://wisconsinpws.com/"
   },
   {
@@ -4713,6 +5105,8 @@
     "zip": "54568",
     "phone": "(715) 200-5586",
     "website": "https://woodruffdockandlift.com/",
+    "email": "woodruffdockandlift@gmail.com",
+    "email_source": "https://woodruffdockandlift.com/contact-us/",
     "source_url": "https://woodruffdockandlift.com/"
   },
   {
