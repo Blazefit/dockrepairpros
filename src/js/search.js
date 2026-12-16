@@ -84,8 +84,11 @@
     section.hidden = false;
     const primary = (section.dataset.primary || '').toLowerCase();
     const title = one('#result-title');
-    title.textContent = 'Results for “' + query + '”';
-    document.title = title.textContent + ' | ' + one('.brand').textContent.trim();
+    const setTitle = text => {
+      title.textContent = text;
+      document.title = text + ' | ' + one('.brand').textContent.trim();
+    };
+    setTitle('Results for “' + query + '”');
     const pane = one('#matches');
     const status = one('#result-count');
     const links = one('#result-links');
@@ -133,7 +136,7 @@
     else {
       const words = q.split(' ');
       matches = pool.filter(e => {
-        const text = normalize([e.name, e.city, e.state, e.stateName, e.zip, e.services].join(' '));
+        const text = normalize([e.name, e.city, e.state, e.stateName, e.zip, e.services, e.keywords].join(' '));
         return words.every(word => text.includes(word));
       });
     }
@@ -193,7 +196,18 @@
       return;
     }
     links.hidden = !links.children.length;
-    status.textContent = plural(matches.length, 'listing') + where + (grouped ? '' : ' · ' + sorted);
+    if (found && found.city && !service && !nameSearch) {
+      const trade = section.dataset.trade || 'contractors';
+      setTitle(trade.charAt(0).toUpperCase() + trade.slice(1) + ' in ' + found.city + ', ' + found.state);
+      const primaryCount = matches.filter(e => e.primary).length;
+      const relatedCount = matches.length - primaryCount;
+      const serviceName = section.dataset.primary || 'the listed service';
+      let sentence = primaryCount + (primaryCount === 1 ? ' business lists ' : ' businesses list ') + serviceName;
+      if (relatedCount) sentence += ', with ' + relatedCount + (relatedCount === 1 ? ' additional marine contractor' : ' additional marine contractors');
+      status.textContent = sentence + '.';
+    } else {
+      status.textContent = plural(matches.length, 'listing') + where + (grouped ? '' : ' · ' + sorted);
+    }
 
     if (grouped) {
       document.body.classList.add('located');
@@ -209,14 +223,42 @@
       local.textContent = 'View ' + placeName + ' directory';
       sidebar.hidden = false;
       const altLinks = one('[data-alt-links]');
-      one('[data-alt-title]').textContent = found.city ? 'Looking outside ' + found.city + '?' : 'Looking in a different state?';
       const counts = new Map();
       for (const e of entries) {
         if (e.state !== found.state || (found.city && e.citySlug === found.citySlug)) continue;
-        if (!counts.has(e.citySlug)) counts.set(e.citySlug, { e, n: 0 });
-        counts.get(e.citySlug).n++;
+        if (!counts.has(e.citySlug)) counts.set(e.citySlug, { e, n: 0, lat: 0, lng: 0, located: 0 });
+        const row = counts.get(e.citySlug);
+        row.n++;
+        if (typeof e.lat === 'number' && typeof e.lng === 'number') {
+          row.lat += e.lat;
+          row.lng += e.lng;
+          row.located++;
+        }
       }
-      for (const { e, n } of [...counts.values()].sort((a, b) => b.n - a.n).slice(0, 6)) {
+      const originRows = entries.filter(e => found.city && e.state === found.state && e.citySlug === found.citySlug && typeof e.lat === 'number');
+      const origin = originRows.length ? {
+        lat: originRows.reduce((t, e) => t + e.lat, 0) / originRows.length,
+        lng: originRows.reduce((t, e) => t + e.lng, 0) / originRows.length
+      } : null;
+      const distance = (a, b) => {
+        const rad = d => d * Math.PI / 180;
+        const dLat = rad(b.lat - a.lat);
+        const dLng = rad(b.lng - a.lng);
+        const h = Math.sin(dLat / 2) ** 2 + Math.cos(rad(a.lat)) * Math.cos(rad(b.lat)) * Math.sin(dLng / 2) ** 2;
+        return 12742 * Math.asin(Math.sqrt(h));
+      };
+      let rows = [...counts.values()];
+      const located = origin ? rows.filter(row => row.located) : [];
+      const near = located.length >= 3;
+      if (near) {
+        rows = located.sort((a, b) => distance(origin, { lat: a.lat / a.located, lng: a.lng / a.located }) - distance(origin, { lat: b.lat / b.located, lng: b.lng / b.located }));
+      } else {
+        rows.sort((a, b) => b.n - a.n);
+      }
+      one('[data-alt-title]').textContent = found.city
+        ? (near ? 'Cities near ' + found.city : 'Other cities in ' + (found.stateName || found.state))
+        : 'Looking in a different state?';
+      for (const { e, n } of rows.slice(0, 6)) {
         altLinks.append(link(basePath + '/' + e.state.toLowerCase() + '/' + e.citySlug + '/', e.city + ' (' + plural(n, 'listing') + ')'));
       }
       if (found.city) altLinks.append(link(basePath + '/' + found.state.toLowerCase() + '/', 'Browse all ' + (found.stateName || found.state) + ' cities'));
@@ -260,7 +302,8 @@
 
     let displayed = 0;
     function renderBatch() {
-      const batch = matches.slice(displayed, displayed + 8);
+      const page = displayed === 0 && matches.length - 8 <= 2 ? matches.length : 8;
+      const batch = matches.slice(displayed, displayed + page);
       const previous = displayed;
       for (const entry of batch) {
         const item = one('#hit').content.cloneNode(true);

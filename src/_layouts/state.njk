@@ -63,7 +63,7 @@ bodyClass: state
     {% if meta.services.length > 1 %}
     <div class="service-filters" role="group" aria-label="Filter cities by service" hidden>
       <button type="button" aria-pressed="true" data-service="all">All services</button>
-      {% for s in meta.services %}<button type="button" aria-pressed="false" data-service="{{ s.slug }}">{{ s.name }} <span class="count">{{ s.count }}</span></button>{% endfor %}
+      {% for s in meta.services %}<button type="button" aria-pressed="false" data-service="{{ s.slug }}">{{ s.name }}<span class="count">{{ s.count }}</span></button>{% endfor %}
     </div>
     <label class="filter service-select" hidden>{{ icon('sliders') | safe }}<span class="sr-only">Filter cities by service</span>
       <select id="state-service"><option value="all">All services ({{ stateListings.length }})</option>{% for s in meta.services %}<option value="{{ s.slug }}">{{ s.name }} ({{ s.count }})</option>{% endfor %}</select>
@@ -93,7 +93,7 @@ bodyClass: state
     <aside class="state-owner-link" aria-label="For contractors">
       <strong>{{ config.copy.stateOwnerTitle | fill({ state: stateLabel }) }}</strong>
       <p>{{ config.copy.stateOwnerText }}</p>
-      <p class="links"><a href="{{ '/claim-listing/' | url }}" class="textlink">Find my listing{{ icon('arrow') | safe }}</a><a href="{{ ('/get-featured/?state=' + state | lower) | url }}" class="textlink">Explore placement{{ icon('arrow') | safe }}</a></p>
+      <p class="links"><a href="{{ '/claim-listing/' | url }}" class="textlink">Find my listing{{ icon('arrow') | safe }}</a><a href="{{ ('/get-featured/?state=' + state | lower) | url }}" class="textlink">See featured placement{{ icon('arrow') | safe }}</a></p>
     </aside>
     {% endset %}
     {% set showTop = meta.cities.length >= 10 and topCities.length >= 3 %}

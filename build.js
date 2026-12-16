@@ -246,9 +246,11 @@ const searchIndex = listings.map(l => ({
   phone: l.phone || '',
   website: l.website || '',
   services: l.serviceList.join(', '),
+  keywords: Array.isArray(l.services) ? l.services.join(', ') : String(l.services || ''),
   primary: l.primary,
   description: l.description ? String(l.description).slice(0, 240) : '',
-  featured: !!l.featured
+  featured: !!l.featured,
+  ...(typeof l.lat === 'number' && typeof l.lng === 'number' ? { lat: l.lat, lng: l.lng } : {})
 }));
 
 fs.writeFileSync(
