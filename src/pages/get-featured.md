@@ -36,7 +36,8 @@ templateEngineOverride: njk
           <p>One payment for 12 months of featured placement.</p>
           <p class="equivalent">Equivalent to $8.25 per month, billed annually.</p>
         </div>
-        <a href="{{ config.featuredPaymentUrl }}" class="btn highlight btn-purchase">Get featured for $99/year</a>
+        <a href="{{ config.featuredPaymentUrl }}" class="btn highlight btn-purchase">Get featured for {{ config.featuredPrice }}</a>
+        <p class="purchase-helper">After payment, email <a href="mailto:{{ config.contactEmail }}">{{ config.contactEmail }}</a> with your business name and city so we can activate the correct listing.</p>
         <a href="#preview" class="textlink">Preview my listing{{ icon('arrow') | safe }}</a>
         <a href="#request" class="textlink">Have questions? Ask us</a>
         {% else %}
@@ -75,12 +76,6 @@ templateEngineOverride: njk
     <div class="pricing-next-steps">
       <ol>{% for step in config.copy.pricingSteps %}<li><strong>{{ step.title }}</strong><span>{{ step.text }}</span></li>{% endfor %}</ol>
     </div>
-    <ul class="checklist offer-list before-pay">
-      <li>{{ icon('check') | safe }}<span>$99, paid once, for 12 months. It does not renew automatically.</span></li>
-      <li>{{ icon('check') | safe }}<span>The payment page does not collect the business or city. Tell us which listing to feature before or right after you pay.</span></li>
-      <li>{{ icon('check') | safe }}<span>If several businesses are featured in one city, they stay alphabetical above the standard listings.</span></li>
-      <li>{{ icon('check') | safe }}<span>A logo and project photo are added only after you email them. They are not uploaded by the payment page.</span></li>
-    </ul>
     <p class="small muted form-aside">Only need to correct a listing? <a href="{{ '/claim-listing/' | url }}">Find your listing</a> and claim it for free.</p>
   </section>
 
@@ -205,14 +200,14 @@ templateEngineOverride: njk
 
 <section class="sell pattern"><div class="wrap flex">
   {% if config.featuredPaymentUrl %}
-  <div><div class="price-lockup"><p class="price-amount"><span class="price">$99</span><span class="period">/ year</span></p></div><h2>Get featured for $99/year.</h2>
-  <p>One payment for 12 months. Featured listings appear above standard listings on the city page.</p></div>
-  <div class="actions"><a href="{{ config.featuredPaymentUrl }}" class="btn highlight btn-purchase">Get featured for $99/year</a><a href="#request" class="textlink">Have questions? Ask us</a></div>
+  <div><p class="kicker">{{ config.copy.bannerKicker }}</p><h2>Get featured for {{ config.featuredPrice }}.</h2>
+  <p>One payment for 12 months of placement above standard listings on your city page.</p></div>
+  <div class="actions"><a href="{{ config.featuredPaymentUrl }}" class="btn highlight btn-purchase">Get featured for {{ config.featuredPrice }}</a><a href="#request" class="textlink">Have questions? Ask us</a></div>
   {% else %}
   <div><p class="kicker">Featured placement</p><h2>Have questions? Ask us</h2>
   <p>{% if config.isDemo %}This demo does not take payment.{% else %}Payment is not set up on this directory.{% endif %}</p></div>
   <div class="actions"><a href="#request" class="btn highlight">Have questions? Ask us</a></div>
   {% endif %}
 </div></section>
-<nav class="dock" aria-label="Quick actions" data-watch="#request, .offer-actions, .sell .actions">{% if config.featuredPaymentUrl %}<a href="{{ config.featuredPaymentUrl }}" class="btn highlight">Get featured for $99/year</a>{% else %}<a href="#request" class="btn highlight">Have questions? Ask us</a>{% endif %}</nav>
+<nav class="dock" aria-label="Quick actions" data-watch="#request, .offer-actions, .sell .actions">{% if config.featuredPaymentUrl %}<a href="{{ config.featuredPaymentUrl }}" class="btn highlight">Get featured for {{ config.featuredPrice }}</a>{% else %}<a href="#request" class="btn highlight">Have questions? Ask us</a>{% endif %}</nav>
 <script src="{{ '/js/featured.js' | url }}" defer></script>
