@@ -138,7 +138,7 @@ bodyClass: city
       <div class="cards">{% for listing in related %}{{ card(listing, 3) | safe }}{% endfor %}</div>
     </div>
     {% endif %}
-    <p class="muted small sort-note">{% if featuredHere.length %}Featured listings are pinned to the top of this page and labeled Featured. {% endif %}{% if matching.length and related.length %}Businesses that list {{ config.primaryService }} are shown next. {% endif %}Standard listings are alphabetical. <a href="{{ '/about/#ranking' | url }}">How listings are ordered</a>.</p>
+    <p class="muted small sort-note">{% if featuredHere.length %}Featured listings appear above standard listings on this page, in alphabetical order. {% endif %}{% if matching.length and related.length %}Businesses that list {{ config.primaryService }} are shown next. {% endif %}Standard listings are alphabetical. <a href="{{ '/about/#ranking' | url }}">How listings are ordered</a>.</p>
     {% endif %}
     {% if meta and meta.nearby.length %}
     <h2 class="nearby">{{ 'Nearby cities' if meta.nearbyByDistance else 'Other cities in ' + stateLabel }}</h2>
@@ -147,7 +147,7 @@ bodyClass: city
   </section>
   <aside class="sidebar">
     {{ guide(state) | safe }}
-    {{ pitch('Marine contractor in ' + city + '?', 'See how your business could appear above standard listings in ' + city + '. Claiming your standard listing is free.', featureUrl) | safe }}
+    {{ pitch('Get featured in ' + city, 'Highlight your dock business for 12 months for $99.', featureUrl, 'Preview my placement') | safe }}
   </aside>
 </div>
 

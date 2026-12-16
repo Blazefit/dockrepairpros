@@ -19,6 +19,12 @@
   document.addEventListener('DOMContentLoaded', async () => {
     const page = one('.sell-page');
     const form = one('#featuredForm');
+    const ask = one('#request');
+    const openAsk = () => { if (ask) ask.open = true; };
+    if (ask) {
+      if (location.hash === '#request' || window.matchMedia('(min-width: 46rem)').matches) ask.open = true;
+      for (const link of all('a[href="#request"], a[href$="#request"]')) link.addEventListener('click', openAsk);
+    }
     if (!page || !form) return;
     const basePath = document.body.dataset.basePath || '';
     const primary = (page.dataset.primaryService || '').toLowerCase();
@@ -60,7 +66,7 @@
             const mono = img.parentElement.querySelector('[data-preview="initials"]');
             if (mono) mono.hidden = Boolean(urls[kind]);
           }
-          if (kind === 'photo') img.alt = urls[kind] ? 'Your project photo' : 'Illustrative waterfront image';
+          if (kind === 'photo') img.alt = urls[kind] ? 'Your project photo' : 'Illustrative boathouse and dock on pilings';
         }
       });
     }
@@ -72,7 +78,8 @@
       const city = field('city').value.trim();
       const state = field('state').value;
       fill('location', city ? city + (state ? ', ' + state : '') : '');
-      fill('phone', field('phone').value.trim());
+      const phone = field('phone');
+      fill('phone', phone ? phone.value.trim() : '');
     };
     form.addEventListener('input', live);
     window.addEventListener('pageshow', live);
@@ -187,6 +194,7 @@
       one('[data-picked-name]').textContent = listing.name;
       one('[data-picked-location]').textContent = listing.city + ', ' + listing.state;
       picked.hidden = false;
+      openAsk();
       personalize({ city: listing.city, citySlug: listing.citySlug, state: listing.state }, overwrite);
     }
 

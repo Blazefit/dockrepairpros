@@ -47,8 +47,8 @@
   --error: #a22929;
   --error-tint: #fdeeee;
   --logo: url("../assets/mark.svg");
-  --cover-sm: url("../assets/shore-sm.webp");
-  --cover-lg: url("../assets/shore.webp");
+  --cover-sm: url("../assets/dock-hero-sm.webp");
+  --cover-lg: url("../assets/dock-hero.webp");
   --pattern: url("../assets/contours.svg");
   --service-1: url("../assets/repair.svg");
   --service-2: url("../assets/build.svg");
@@ -210,7 +210,7 @@ body:has(input:focus, textarea:focus, dialog[open]) .dock { display: none; }
   background-color: var(--night);
   background-image: linear-gradient(0deg, rgb(var(--cover-ink) / .96), rgb(var(--cover-ink) / .74) 50%, rgb(var(--cover-ink) / .25)), linear-gradient(95deg, rgb(var(--cover-ink) / .66), transparent 92%), var(--cover-sm);
   background-size: cover;
-  background-position: 64% 49%;
+  background-position: center 78%;
   color: var(--paper);
   padding-block: 4.125rem 2.625rem;
 }
@@ -337,10 +337,27 @@ body:has(input:focus, textarea:focus, dialog[open]) .dock { display: none; }
 .pricing-reassurance { margin: .625rem 0 0; text-align: center; color: var(--muted); font-size: .875rem; }
 .featured-price { margin: 0 0 .35rem; font-size: 1.35rem; font-weight: 700; letter-spacing: -.01em; color: var(--night); }
 .featured-detail { margin: 0 0 1rem; }
+.price-lockup { margin: 0 0 1rem; }
+.price-amount { display: flex; align-items: baseline; gap: .5rem; line-height: 1; }
+.price-lockup .price { font-size: clamp(3.25rem, 5vw, 4.75rem); font-weight: 700; letter-spacing: -.045em; font-variant-numeric: tabular-nums; color: var(--ink); }
+.price-lockup .period { font-size: 1.5rem; font-weight: 700; }
+.price-lockup .equivalent { color: var(--muted); font-size: .9375rem; margin-top: .25rem; }
+.offer .price-lockup .price { color: var(--highlight); }
+.offer .price-lockup .period, .offer .price-lockup p { color: var(--paper); }
+.offer .price-lockup .equivalent { color: var(--accent-soft); }
+.btn-purchase { min-height: 3.5rem; font-size: 1.0625rem; }
+.advertising-contact { background: var(--paper); border: 1px solid var(--edge); border-radius: var(--radius); padding: 1.125rem 1.25rem; margin-top: var(--space); }
+.advertising-contact summary { cursor: pointer; font-size: 1.0625rem; font-weight: 700; color: var(--ink); min-height: 2.75rem; display: flex; align-items: center; }
+.advertising-contact[open] summary { margin-bottom: 1rem; }
+.field textarea { min-height: 7.5rem; }
+.license-list { display: flex; flex-wrap: wrap; gap: .5rem; }
+.license-number { display: inline-flex; padding: .3rem .625rem; border-radius: .375rem; background: var(--action-tint); color: var(--action-dark); font-weight: 700; font-variant-numeric: tabular-nums; }
+.license-note { margin-top: .5rem; }
+.before-pay { margin-top: 1rem; }
 @media (min-width: 60rem) {
   .searching.located .search-layout { grid-template-columns: minmax(0, 1fr) 21.25rem; gap: 3rem; }
-  .state .service-filters:not([hidden]) { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .625rem; max-width: 62.5rem; }
-  .state .service-filters button { display: flex; align-items: center; justify-content: space-between; gap: .5rem; border-radius: .625rem; text-align: left; }
+  .state .service-filters:not([hidden]) { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .625rem; max-width: 62.5rem; }
+  .state .service-filters button { display: grid; grid-template-columns: minmax(0, 1fr) max-content; align-items: center; gap: .75rem; border-radius: .625rem; text-align: left; }
 }
 @media (max-width: 40rem) {
   .why .placements { gap: 0; border: 1px solid var(--edge); border-radius: var(--radius); overflow: hidden; }
@@ -402,7 +419,7 @@ body:has(input:focus, textarea:focus, dialog[open]) .dock { display: none; }
 .service-filters button { min-height: 2.75rem; padding: .5rem .875rem; border-radius: 999px; border: 1px solid var(--line); background: var(--paper); color: var(--ink); font-weight: 700; font-size: .9375rem; }
 .service-filters button:hover { border-color: var(--action); }
 .service-filters [aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--paper); }
-.service-filters .count { font-weight: 400; color: var(--muted); margin-left: .125rem; }
+.service-filters .count { font-weight: 400; color: var(--muted); margin-left: .125rem; white-space: nowrap; overflow-wrap: normal; word-break: normal; font-variant-numeric: tabular-nums; flex-shrink: 0; }
 .service-filters [aria-pressed="true"] .count { color: #cfe1e6; }
 .alpha { display: flex; flex-wrap: wrap; gap: .25rem; margin-bottom: 1rem; }
 .alpha a { display: grid; place-items: center; min-width: 2.75rem; min-height: 2.75rem; border-radius: var(--radius-sm); font-weight: 700; text-decoration: none; background: var(--tint); }
@@ -445,7 +462,7 @@ body:has(input:focus, textarea:focus, dialog[open]) .dock { display: none; }
 .card .street { display: none; }
 .card.is-featured { background: linear-gradient(180deg, var(--gold-wash), var(--paper) 60%); border: 2px solid var(--gold-edge); box-shadow: 0 .75rem 2rem rgb(120 82 0 / .1); }
 .paid { justify-self: start; display: inline-block; line-height: 1.4; letter-spacing: .01em; font-size: .8125rem; color: var(--night); background-color: var(--highlight-hover); padding: .1875rem .5rem; border-radius: .3125rem; font-weight: 700; }
-.card-photo { display: block; width: 100%; height: auto; aspect-ratio: 2 / 1; object-fit: cover; background: var(--tint); }
+.card-photo { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; object-position: center 60%; background: var(--tint); }
 .nearby { margin-block: 2.5rem .75rem; }
 .profile-intro .mono { background: var(--ink); color: var(--paper); }
 .profile-intro .address { font-size: 1.0625rem; }
@@ -802,7 +819,7 @@ footer { border-top: 1px solid var(--edge); padding-block: 2.75rem calc(6.25rem 
     --cover: var(--cover-sm);
     padding-block: clamp(4rem,5.6vw,5.25rem) clamp(3.25rem,4.5vw,4.25rem);
     background-image: linear-gradient(90deg, rgb(var(--cover-ink) / .94), rgb(var(--cover-ink) / .8) 33%, rgb(var(--cover-ink) / .51) 55%, transparent 82%), var(--cover);
-    background-position: 54% 48%;
+    background-position: 68% 72%;
   }
   .hero .kicker { margin-bottom: 1.25rem; }
   .hero h1 { font-size: clamp(3.625rem, 5.6vw, 4.75rem); }

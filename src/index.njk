@@ -24,7 +24,7 @@ bodyClass: home
   </div>
 </section>
 
-<section class="wrap block results" aria-labelledby="result-title" data-primary="{{ config.primaryService }}" data-primary-heading="{{ config.copy.primaryGroupHeading }}" data-related-heading="{{ config.copy.relatedGroupHeading }}" data-related-note="{{ config.copy.relatedGroupNote }}" data-noun="{{ config.copy.contractorNoun }}" hidden>
+<section class="wrap block results" aria-labelledby="result-title" data-primary="{{ config.primaryService }}" data-trade="{{ config.copy.tradeLabel }}" data-primary-heading="{{ config.copy.primaryGroupHeading }}" data-related-heading="{{ config.copy.relatedGroupHeading }}" data-related-note="{{ config.copy.relatedGroupNote }}" data-noun="{{ config.copy.contractorNoun }}" hidden>
   <div class="search-layout">
     <div class="search-main">
       <div class="section-head"><h2 id="result-title" tabindex="-1">Search results</h2><a href="{{ '/' | url }}" class="textlink">Clear search</a></div>
@@ -45,7 +45,7 @@ bodyClass: home
         <p class="kicker">{{ config.copy.bannerKicker }}</p>
         <h2>{{ config.copy.bannerTitle }}</h2>
         <p>{{ config.copy.bannerText }}</p>
-        <a href="{{ '/get-featured/' | url }}" class="btn highlight">{{ icon('briefcase') | safe }}Explore featured placement</a>
+        <a href="{{ '/get-featured/' | url }}" class="btn highlight">{{ icon('briefcase') | safe }}Preview featured placement</a>
       </div>
     </aside>
   </div>
@@ -77,9 +77,10 @@ bodyClass: home
 {% set artServices = config.services | selectattr('art') %}
 {% if artServices.length %}
 <section class="block wrap discovery home-services" id="services">
-  <div class="section-head"><h2>Browse by service</h2>{% if topState %}<a href="{{ ('/' + topState.slug + '/') | url }}" class="textlink">Browse {{ topState.name }} cities</a>{% endif %}</div>
+  <div class="section-head"><h2>What does your dock need?</h2>{% if topState %}<a href="{{ ('/' + topState.slug + '/') | url }}" class="textlink">Browse {{ topState.name }} cities</a>{% endif %}</div>
+  <p>Browse contractors by the type of work you need.</p>
   <div class="services">{% for s in artServices %}<a href="{{ '/' | url }}?q={{ s.name | urlencode }}" class="service"><span class="illustration art-{{ s.art }}" aria-hidden="true"></span><span>{{ s.name }}</span></a>{% endfor %}</div>
-  <p class="small muted">Services reflect the published sources for each listing. {% for s in config.services | rejectattr('art') %}<a href="{{ '/' | url }}?q={{ s.name | urlencode }}">See all {{ s.name | lower }} listings</a> or {% endfor %}<a href="#states">choose a state</a>.</p>
+  <p class="small muted">Also looking for seawall or bulkhead work? {% for s in config.services | rejectattr('art') %}<a href="{{ '/' | url }}?q={{ s.name | urlencode }}">{{ s.name }}</a>{% if not loop.last %} or {% endif %}{% endfor %}.</p>
 </section>
 {% endif %}
 
@@ -105,7 +106,7 @@ bodyClass: home
 <section class="sell pattern"><div class="wrap flex">
   <div><p class="kicker">{{ config.copy.bannerKicker }}</p><h2>{{ config.copy.bannerTitle }}</h2>
   <p>{{ config.copy.bannerText }}</p></div>
-  <div class="actions"><a href="{{ '/get-featured/' | url }}" class="btn highlight">{{ icon('briefcase') | safe }}Explore featured placement</a><a href="{{ '/claim-listing/' | url }}" class="btn ghost">Find my listing</a></div>
+  <div class="actions"><a href="{{ '/get-featured/' | url }}" class="btn highlight">{{ icon('briefcase') | safe }}Preview featured placement</a><a href="{{ '/claim-listing/' | url }}" class="btn ghost">Find my listing</a></div>
 </div></section>
 
 <section class="soft discovery" id="how">
