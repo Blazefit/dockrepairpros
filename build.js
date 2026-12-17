@@ -235,6 +235,16 @@ fs.writeFileSync(
   }, null, 2)
 );
 
+let verifiedLicenseIds = new Set();
+try {
+  const licenseFile = path.join(srcDir, '_data', 'licenses.json');
+  if (fs.existsSync(licenseFile)) {
+    verifiedLicenseIds = new Set(Object.keys(JSON.parse(fs.readFileSync(licenseFile, 'utf8'))));
+  }
+} catch (error) {
+  console.warn('Could not load licenses.json:', error.message);
+}
+
 const searchIndex = listings.map(l => ({
   id: l.id,
   name: l.name,
@@ -250,6 +260,7 @@ const searchIndex = listings.map(l => ({
   primary: l.primary,
   description: l.description ? String(l.description).slice(0, 240) : '',
   featured: !!l.featured,
+  ...(verifiedLicenseIds.has(l.id) ? { licenseVerified: true } : {}),
   ...(typeof l.lat === 'number' && typeof l.lng === 'number' ? { lat: l.lat, lng: l.lng } : {})
 }));
 

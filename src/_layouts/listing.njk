@@ -91,6 +91,7 @@ bodyClass: listing
 
 {% set claimMail = 'mailto:' + config.contactEmail + '?subject=' + (('Claim ' + listing.name) | urlencode) %}
 {% set featureUrl = ('/get-featured/?listing=' + listing.id) | url %}
+{% set flLicense = licenses[listing.id] if licenses else null %}
 <div class="intro profile-intro pattern">
   <div class="wrap">
     <nav aria-label="Breadcrumb" class="crumbs"><a href="{{ '/' | url }}">Home</a><span aria-hidden="true">/</span><a href="{{ ('/' + listing.state.toLowerCase() + '/') | url }}">{{ listing.stateName }}</a><span aria-hidden="true">/</span><a href="{{ cityUrl }}">{{ listing.city }}</a><span aria-hidden="true">/</span><span aria-current="page">{{ listing.name }}</span></nav>
@@ -98,7 +99,9 @@ bodyClass: listing
       {% if listing.featured and listing.logo %}<img class="mono logo" src="{{ listing.logo }}" alt="{{ listing.name }} logo" width="84" height="84">
       {%- else %}<span class="mono" aria-hidden="true">{{ listing.name | initials }}</span>{% endif %}
       <div>{% if listing.featured %}<span class="paid">Featured · Paid placement</span>{% endif %}<h1>{{ listing.name }}</h1>
-        <p class="address">{{ icon('pin') | safe }}{{ listing.city }}, {{ listing.stateName }}</p></div>
+        <p class="address">{{ icon('pin') | safe }}{{ listing.city }}, {{ listing.stateName }}</p>
+        {% if flLicense and flLicense.status == 'active' %}<p class="small license-note"><a href="https://www.myfloridalicense.com/wl11.asp" target="_blank" rel="noopener">FL license verified: {{ flLicense.license_type }} {{ flLicense.license_number }}, active as of {{ flLicense.checked | shortDate }}</a></p>{% endif %}
+        </div>
     </div>
     {% if listing.phone or listing.website %}
     <div class="actions contact">
@@ -173,7 +176,7 @@ bodyClass: listing
         {% if listing.hours %}<div><dt>Hours</dt><dd>{{ listing.hours }}</dd></div>{% endif %}
         {% if listing.license %}
         <div><dt>Published license numbers</dt><dd><div class="license-list">{% for number in listing.license.split(',') %}{% set trimmed = number | trim %}{% if trimmed %}<span class="license-number">{% if listing.license_source_url and listing.license.split(',') | length == 1 %}<a href="{{ listing.license_source_url }}" target="_blank" rel="noopener">{{ trimmed }}</a>{% else %}{{ trimmed }}{% endif %}</span>{% endif %}{% endfor %}</div>{% if lookup %}<p class="license-note small muted">Check the current status and scope of each number in the <a href="{{ lookup.url }}" target="_blank" rel="noopener">{{ lookup.label }}</a>. A published number is not a verification by {{ config.siteName }}.</p>{% endif %}</dd></div>
-        {% else %}
+        {% elif not (flLicense and flLicense.status == 'active') %}
         <div><dt>License</dt><dd>We don't have a license number for this business. Ask the contractor for one{% if lookup %} and check it in the <a href="{{ lookup.url }}" target="_blank" rel="noopener">{{ lookup.label }}</a>{% endif %}.</dd></div>
         {% endif %}
       </dl>

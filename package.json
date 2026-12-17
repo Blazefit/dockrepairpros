@@ -5,7 +5,8 @@
   "scripts": {
     "build": "node build.js",
     "serve": "npx @11ty/eleventy --serve",
-    "clean": "rm -rf _site"
+    "clean": "rm -rf _site",
+    "test": "node scripts/test-licenses.mjs"
   },
   "keywords": [
     "directory",
@@ -15,6 +16,7 @@
   "author": "",
   "license": "MIT",
   "devDependencies": {
-    "@11ty/eleventy": "^2.0.1"
+    "@11ty/eleventy": "^2.0.1",
+    "playwright": "^1.49.1"
   }
 }

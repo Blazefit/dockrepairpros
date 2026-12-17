@@ -24,6 +24,7 @@ templateEngineOverride: njk
     <p>The directory has {{ stats.listings | plural('listing') }} in {{ stats.cities | plural('city', 'cities') }} across {{ stats.states | plural('state') }}. We don’t publish reviews or ratings.</p>
     <h2 id="sources">Where our listings come from</h2>
     {{ sources(stats) | safe }}
+    <p id="how-we-verify">Florida license badges use the Florida DBPR public license data, checked {{ "2026-12-17" | longDate }}.</p>
     <h2 id="ranking">How listings are ordered</h2>
     <p>On city pages, featured listings appear above standard listings, in alphabetical order, and are labeled Featured. More than one business can be featured in the same city. Below them, businesses that list {{ config.primaryService }} appear first, then businesses that list only related services. Standard listings are alphabetical. On state pages with more than 12 listings, paid placements appear in a separate section labeled Featured. In site search, featured listings are ordered ahead of standard listings in the same group.</p>
     <p>Featured placement changes visibility only. It says nothing about credentials or the quality of the work.</p>

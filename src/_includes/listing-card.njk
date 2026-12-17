@@ -5,10 +5,12 @@
 {% set matchName = (match or config.primaryService or '') | lower %}
 {% set showPhoto = listing.featured and listing.photo %}
 {% set tag = 'span' if preview else 'a' %}
+{% set flLicense = licenses[listing.id] if (licenses and listing.id and not preview) else null %}
 <article class="card{% if listing.featured %} is-featured{% endif %}{% if showPhoto %} has-photo{% endif %}" data-services="{% for s in listing.serviceList %}{{ s | slug }} {% endfor %}"{% if listing.primary %} data-primary{% endif %}{% if listing.mine %} data-mine{% endif %}{% if not preview %} data-listing="{{ listing.id }}"{% endif %}>
   {% if showPhoto %}<img class="card-photo" src="{{ listing.photo }}" alt="{{ listing.photo_alt or ('Project by ' + listing.name) }}" loading="lazy" width="800" height="400"{% if preview %} data-preview="photo"{% endif %}>{% endif %}
   <div class="card-body">
     {% if listing.featured %}<p class="paid">Featured · Paid placement</p>{% endif %}
+    {% if flLicense and flLicense.status == 'active' %}<p><span class="license-number">FL license verified</span></p>{% endif %}
     <div class="id-block">
       {% if listing.featured and listing.logo %}<img class="mono logo" src="{{ listing.logo }}" alt="" width="56" height="56" loading="lazy">
       {%- else %}<span class="mono" aria-hidden="true"{% if preview %} data-preview="initials"{% endif %}>{{ listing.initials or (listing.name | initials) }}</span>{% if preview and listing.featured %}<img class="mono logo" alt="" width="56" height="56" data-preview="logo" hidden>{% endif %}{% endif %}

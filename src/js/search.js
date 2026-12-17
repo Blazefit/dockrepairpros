@@ -322,6 +322,7 @@
             intro.hidden = false;
           }
         }
+        if (entry.licenseVerified) one('[data-license]', item).hidden = false;
         const profile = one('[data-profile]', item);
         profile.href = url;
         profile.setAttribute('aria-label', 'View profile for ' + entry.name);
