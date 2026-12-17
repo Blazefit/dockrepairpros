@@ -1867,8 +1867,6 @@
     "last_verified": "2026-12-14",
     "phone": "(850) 860-6466",
     "website": "https://poseidonboatliftservices.com/",
-    "email": "jonpinhorn.typedesign@gmail.com",
-    "email_source": "https://poseidonboatliftservices.com/",
     "source_url": "https://poseidonboatliftservices.com/",
     "lat": 30.407665,
     "lng": -87.218975
@@ -1976,7 +1974,7 @@
   },
   {
     "id": "the-boat-lift-pros-copy-port-charlotte",
-    "name": "The Boat Lift Pros Copy",
+    "name": "The Boat Lift Pro's",
     "services": "Dock repair, Dock building / new docks, Floating docks, Boat lifts (install / repair), Seawall / bulkhead work, Marine construction (general)",
     "city": "Port Charlotte",
     "state": "FL",
@@ -3221,7 +3219,7 @@
   },
   {
     "id": "chesapeake-pier-galesville",
-    "name": "chesapeake-pier",
+    "name": "Chesapeake Pier and Pile",
     "services": "Dock repair, Dock building / new docks, Boat lifts (install / repair), Pilings, Marine construction (general)",
     "city": "Galesville",
     "state": "MD",
