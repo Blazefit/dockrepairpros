@@ -1,0 +1,43 @@
+# Dock Repair Pros
+
+> Dock Repair Pros is a directory of local dock repair companies, dock builders and marine contractors in the United States, organized by state and city. Each listing shows the business name, location, phone and website where publicly available. Florida listings that match a current Florida DBPR license can show a license badge. Listings are free; businesses can claim or correct their listing.
+
+## Main pages
+
+- [Dock Repair Pros home](https://dockrepairpros.com/): search dock repair companies by city or state
+- [About](https://dockrepairpros.com/about/): what the directory is and how listings are sourced
+- [Claim a listing](https://dockrepairpros.com/claim-listing/): for businesses that want to claim or correct their listing
+- [Get featured](https://dockrepairpros.com/get-featured/): optional featured listing, $99 once for 12 months, no auto-renew
+
+## States
+
+- [Alabama dock repair companies](https://dockrepairpros.com/al/): cities in Alabama with listed companies
+- [Arkansas dock repair companies](https://dockrepairpros.com/ar/): cities in Arkansas with listed companies
+- [California dock repair companies](https://dockrepairpros.com/ca/): cities in California with listed companies
+- [Florida dock repair companies](https://dockrepairpros.com/fl/): cities in Florida with listed companies
+- [Georgia dock repair companies](https://dockrepairpros.com/ga/): cities in Georgia with listed companies
+- [Illinois dock repair companies](https://dockrepairpros.com/il/): cities in Illinois with listed companies
+- [Kentucky dock repair companies](https://dockrepairpros.com/ky/): cities in Kentucky with listed companies
+- [Louisiana dock repair companies](https://dockrepairpros.com/la/): cities in Louisiana with listed companies
+- [Massachusetts dock repair companies](https://dockrepairpros.com/ma/): cities in Massachusetts with listed companies
+- [Maryland dock repair companies](https://dockrepairpros.com/md/): cities in Maryland with listed companies
+- [Michigan dock repair companies](https://dockrepairpros.com/mi/): cities in Michigan with listed companies
+- [Minnesota dock repair companies](https://dockrepairpros.com/mn/): cities in Minnesota with listed companies
+- [Missouri dock repair companies](https://dockrepairpros.com/mo/): cities in Missouri with listed companies
+- [Mississippi dock repair companies](https://dockrepairpros.com/ms/): cities in Mississippi with listed companies
+- [North Carolina dock repair companies](https://dockrepairpros.com/nc/): cities in North Carolina with listed companies
+- [New Hampshire dock repair companies](https://dockrepairpros.com/nh/): cities in New Hampshire with listed companies
+- [New Jersey dock repair companies](https://dockrepairpros.com/nj/): cities in New Jersey with listed companies
+- [New York dock repair companies](https://dockrepairpros.com/ny/): cities in New York with listed companies
+- [Ohio dock repair companies](https://dockrepairpros.com/oh/): cities in Ohio with listed companies
+- [South Carolina dock repair companies](https://dockrepairpros.com/sc/): cities in South Carolina with listed companies
+- [Tennessee dock repair companies](https://dockrepairpros.com/tn/): cities in Tennessee with listed companies
+- [Texas dock repair companies](https://dockrepairpros.com/tx/): cities in Texas with listed companies
+- [Virginia dock repair companies](https://dockrepairpros.com/va/): cities in Virginia with listed companies
+- [Washington dock repair companies](https://dockrepairpros.com/wa/): cities in Washington with listed companies
+- [Wisconsin dock repair companies](https://dockrepairpros.com/wi/): cities in Wisconsin with listed companies
+- [West Virginia dock repair companies](https://dockrepairpros.com/wv/): cities in West Virginia with listed companies
+
+## All pages
+
+- [Sitemap](https://dockrepairpros.com/sitemap.xml): every state, city and listing page (194 city pages, 272 listing pages)
