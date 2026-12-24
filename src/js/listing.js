@@ -3,36 +3,66 @@
   document.addEventListener('DOMContentLoaded', function() {
     const modal = document.getElementById('claim');
     const triggers = Array.from(document.querySelectorAll('[data-claim]'));
-    if (!modal || !triggers.length || typeof modal.showModal !== 'function') return;
+    if (modal && triggers.length && typeof modal.showModal === 'function') {
+      let opener = null;
+      window.showClaimForm = function(event) {
+        if (event) event.preventDefault();
+        opener = event && event.currentTarget ? event.currentTarget : document.activeElement;
+        modal.showModal();
+        modal.scrollTop = 0;
+        const first = modal.querySelector('input:not([type="hidden"]):not([type="checkbox"])');
+        if (first) first.focus();
+      };
+      window.hideClaimForm = function() {
+        modal.close();
+      };
 
-    let opener = null;
-    window.showClaimForm = function(event) {
-      if (event) event.preventDefault();
-      opener = event && event.currentTarget ? event.currentTarget : document.activeElement;
-      modal.showModal();
-      modal.scrollTop = 0;
-      const first = modal.querySelector('input:not([type="hidden"]):not([type="checkbox"])');
-      if (first) first.focus();
-    };
-    window.hideClaimForm = function() {
-      modal.close();
-    };
-
-    for (const trigger of triggers) {
-      trigger.setAttribute('aria-controls', 'claim');
-      trigger.addEventListener('click', window.showClaimForm);
+      for (const trigger of triggers) {
+        trigger.setAttribute('aria-controls', 'claim');
+        trigger.addEventListener('click', window.showClaimForm);
+      }
+      modal.querySelector('.close').addEventListener('click', window.hideClaimForm);
+      modal.addEventListener('close', function() {
+        const target = opener && document.contains(opener) && opener.offsetParent !== null ? opener : triggers.find(t => t.offsetParent !== null);
+        if (target) target.focus();
+      });
+      modal.addEventListener('click', function(event) {
+        if (event.target !== modal) return;
+        const rect = modal.getBoundingClientRect();
+        if (event.clientX < rect.left || event.clientY < rect.top ||
+            event.clientX > rect.right || event.clientY > rect.bottom) modal.close();
+      });
+      if (location.hash === '#claim') window.showClaimForm();
     }
-    modal.querySelector('.close').addEventListener('click', window.hideClaimForm);
-    modal.addEventListener('close', function() {
-      const target = opener && document.contains(opener) && opener.offsetParent !== null ? opener : triggers.find(t => t.offsetParent !== null);
-      if (target) target.focus();
-    });
-    modal.addEventListener('click', function(event) {
-      if (event.target !== modal) return;
-      const rect = modal.getBoundingClientRect();
-      if (event.clientX < rect.left || event.clientY < rect.top ||
-          event.clientX > rect.right || event.clientY > rect.bottom) modal.close();
-    });
-    if (location.hash === '#claim') window.showClaimForm();
+
+    const copyButtons = Array.from(document.querySelectorAll('[data-copy-badge]'));
+    for (const button of copyButtons) {
+      button.addEventListener('click', function() {
+        const root = button.closest('.badge-embed');
+        const code = root && root.querySelector('.badge-code');
+        if (!code) return;
+        const text = code.value;
+        const label = 'Copy HTML';
+        const showCopied = function() {
+          button.textContent = 'Copied';
+          window.setTimeout(function() {
+            button.textContent = label;
+          }, 2000);
+        };
+        const fallbackCopy = function() {
+          code.focus();
+          code.select();
+          code.setSelectionRange(0, text.length);
+          try {
+            if (document.execCommand('copy')) showCopied();
+          } catch (err) {}
+        };
+        if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
+          navigator.clipboard.writeText(text).then(showCopied).catch(fallbackCopy);
+        } else {
+          fallbackCopy();
+        }
+      });
+    }
   });
 })();

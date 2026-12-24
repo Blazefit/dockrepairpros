@@ -134,6 +134,24 @@ bodyClass: listing
     <a href="{{ featureUrl }}" class="btn gold-outline">Preview my featured listing</a>
   </div>
   {% endif %}
+  {% set listingAbsoluteUrl = page.url | absoluteUrl %}
+  {% if flLicense and flLicense.status == 'active' %}
+  {% set badgeSummary = 'Embed your FL License Verified badge' %}
+  {% set badgeHtml %}
+<a href="{{ listingAbsoluteUrl }}" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:10px;padding:10px 14px;border-radius:10px;border:1px solid #d7e4e6;background:#fff;color:#092f42;text-decoration:none;font:700 14px/1.3 system-ui,-apple-system,BlinkMacSystemFont,sans-serif;box-shadow:0 1px 2px rgba(9,47,66,.06);max-width:100%;"><svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 28 28" aria-hidden="true" focusable="false" style="flex-shrink:0"><path fill="#006e67" d="M14 2.5 23 6.5v7.2c0 5.2-3.5 10-9 11.8-5.5-1.8-9-6.6-9-11.8V6.5l9-4z"/><path fill="none" stroke="#fff" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" d="m9.4 14.3 3.1 3.1 6.1-6.6"/></svg><span style="display:flex;flex-direction:column;gap:2px;min-width:0"><span style="letter-spacing:-.01em">FL License Verified</span><span style="font-weight:400;font-size:12px;line-height:1.35;color:#455f69">Dock Repair Pros · {{ flLicense.license_number }}</span></span></a>
+  {% endset %}
+  {% else %}
+  {% set badgeSummary = 'Add a listing badge to your site' %}
+  {% set badgeHtml %}
+<a href="{{ listingAbsoluteUrl }}" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:10px;padding:10px 14px;border-radius:10px;border:1px solid #d7e4e6;background:#fff;color:#092f42;text-decoration:none;font:700 14px/1.3 system-ui,-apple-system,BlinkMacSystemFont,sans-serif;box-shadow:0 1px 2px rgba(9,47,66,.06);max-width:100%;"><svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 28 28" aria-hidden="true" focusable="false" style="flex-shrink:0"><path fill="#006e67" d="M14 2.5 23 6.5v7.2c0 5.2-3.5 10-9 11.8-5.5-1.8-9-6.6-9-11.8V6.5l9-4z"/><path fill="none" stroke="#fff" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" d="m9.4 14.3 3.1 3.1 6.1-6.6"/></svg><span style="letter-spacing:-.01em">Listed on Dock Repair Pros</span></a>
+  {% endset %}
+  {% endif %}
+  <details class="badge-embed">
+    <summary>{{ badgeSummary }}</summary>
+    <div class="badge-preview">{{ badgeHtml | safe }}</div>
+    <textarea class="badge-code" readonly rows="4" aria-label="Badge HTML embed code">{{ badgeHtml | trim | e }}</textarea>
+    <button type="button" class="btn outline badge-copy" data-copy-badge>Copy HTML</button>
+  </details>
 </div>
 {% endset %}
 
