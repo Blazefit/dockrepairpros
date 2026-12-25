@@ -25,6 +25,17 @@
 </div>
 {%- endmacro %}
 
+{% macro quoteCta(heading = 'Need a quote for dock or boat lift work?', text = 'Dock Repair Pros is an independent directory. We share your request with a local licensed marine contractor (or contractors) who can quote the job.', city = '', buttonClass = 'action') -%}
+<aside class="quote-cta" aria-label="Cape Coral area quote request">
+  <div>
+    <p class="kicker">Cape Coral area homeowners</p>
+    <h2>{{ heading }}</h2>
+    <p>{{ text }}</p>
+  </div>
+  <a href="{{ ('/fl/cape-coral/get-quotes/' + ('?city=' + (city | urlencode) if city else '')) | url }}" class="btn {{ buttonClass }}">Request a quote</a>
+</aside>
+{%- endmacro %}
+
 {% macro promo(city, href) -%}
 <aside class="promo" aria-label="For contractors">
   <strong>Get featured in {{ city }} for $99/year.</strong>

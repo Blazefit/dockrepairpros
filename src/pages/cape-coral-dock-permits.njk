@@ -6,7 +6,7 @@ permalink: /cape-coral-dock-permits/index.html
 bodyClass: permits
 ---
 {% from "icons.njk" import icon %}
-{% from "panels.njk" import pitch with context %}
+{% from "panels.njk" import pitch, quoteCta with context %}
 {% set data = capeCoralPermits %}
 {% set dock = data.categories[0] %}
 {% set pageUrl = data.path | absoluteUrl %}
@@ -104,6 +104,7 @@ bodyClass: permits
     </nav>
     <h1>{{ data.h1 }}</h1>
     <p class="lede">{{ dock.permits }} dock &amp; boat-lift construction permits worth {{ dock.totalValueLabel }} declared value (median {{ dock.medianLabel }}), pulled from 1,849 Cape Coral Marine Improvement permits issued {{ data.dateLabel }}.</p>
+    {{ quoteCta('Planning dock or boat lift work?', 'Dock Repair Pros is an independent directory. If you want a contractor to quote a Cape Coral job, send a short request. It is shared with a local licensed marine contractor (or contractors). Permit counts on this page are public filings, not quotes.') | safe }}
   </div>
 </section>
 
@@ -272,9 +273,10 @@ bodyClass: permits
       <p>Use the directories to call contractors, then verify recent Cape Coral filings in EnerGov.</p>
     </div>
     <div class="actions">
-      <a href="{{ '/fl/cape-coral/' | url }}" class="btn highlight">{{ icon('search') | safe }}Cape Coral contractors</a>
+      <a href="{{ '/fl/cape-coral/get-quotes/' | url }}" class="btn action">Request a quote</a>
+      <a href="{{ '/fl/cape-coral/' | url }}" class="btn ghost">{{ icon('search') | safe }}Cape Coral contractors</a>
       <a href="{{ '/fl/fort-myers/' | url }}" class="btn ghost">Fort Myers contractors</a>
-      <a href="{{ '/claim-listing/' | url }}" class="btn ghost">Claim a listing</a>
     </div>
   </div>
 </section>
+<nav class="dock" aria-label="Quick actions" data-watch=".quote-cta, .sell .actions"><a href="{{ '/fl/cape-coral/get-quotes/' | url }}" class="btn action">Request a quote</a><a href="{{ '/fl/cape-coral/' | url }}" class="btn outline">Cape Coral listings</a></nav>

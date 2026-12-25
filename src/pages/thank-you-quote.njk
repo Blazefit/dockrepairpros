@@ -1,0 +1,24 @@
+---
+layout: base.njk
+title: Quote Request Received
+description: Your Cape Coral quote request was received. Dock Repair Pros is an independent directory and shares the request with a local licensed marine contractor.
+permalink: /thank-you/quote/index.html
+bodyClass: thanks
+---
+{% from "icons.njk" import icon %}
+<section class="intro pattern">
+  <div class="wrap narrow">
+    <span class="done-mark">{{ icon('circle-check') | safe }}</span>
+    <h1>We’ve received your quote request.</h1>
+    <p class="lede">Your request will be shared with a local licensed marine contractor (or contractors) who can quote the job. {{ config.siteName }} is an independent directory. We do not perform the work, and we cannot promise a specific number of quotes or when a contractor will reply.</p>
+  </div>
+</section>
+<section class="wrap block narrow">
+  <div class="actions">
+    <a href="{{ '/fl/cape-coral/' | url }}" class="btn dark">{{ icon('search') | safe }}Browse Cape Coral listings</a>
+    <a href="{{ '/cape-coral-dock-permits/' | url }}" class="textlink">Cape Coral permit leaderboard</a>
+  </div>
+  {% if config.contactEmail and 'PLACEHOLDER' not in config.contactEmail %}
+  <p class="small muted thanks-note">Questions in the meantime? Email <a href="mailto:{{ config.contactEmail }}">{{ config.contactEmail }}</a>.</p>
+  {% endif %}
+</section>

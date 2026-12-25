@@ -197,6 +197,7 @@
           if (field.type === 'tel' && field.value && field.value.replace(/\D/g, '').length < 10) field.setCustomValidity(messages.phone);
           if (field.type === 'url' && field.value && !/^https?:\/\//i.test(field.value)) field.setCustomValidity(messages.url);
           if (form.dataset.kind === 'featured' && (field.name === 'city' || field.name === 'state') && !field.value) field.setCustomValidity(messages.location);
+          if (form.dataset.kind === 'quote' && field.name === 'zip' && field.value && !/^\d{5}$/.test(field.value)) field.setCustomValidity('Enter a 5-digit ZIP code.');
         }
         if (!form.reportValidity()) {
           event.preventDefault();

@@ -19,7 +19,8 @@
     "subjects": {
       "featured": "dockrepairpros.com: new featured request",
       "claim": "dockrepairpros.com: listing claim",
-      "listing": "dockrepairpros.com: new listing request"
+      "listing": "dockrepairpros.com: new listing request",
+      "quote": "[homeowner lead] Cape Coral: quote request"
     }
   },
   "serviceTypes": [

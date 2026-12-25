@@ -23,6 +23,8 @@ templateEngineOverride: njk
     <p>Inclusion in the directory, a claimed listing or a featured placement does not mean a business is licensed, endorsed, vetted or recommended by {{ config.siteName }}, and is not an endorsement by any organization named as a source.</p>
     <h2>Featured placements</h2>
     <p>Featured listings are paid placements and are always labeled Featured. Placement affects visibility only. We do not guarantee calls, inquiries or jobs. Pricing and terms are agreed by email before any placement goes live.</p>
+    <h2>Homeowner quote requests</h2>
+    <p>A quote request is a way to ask a local marine contractor to contact you about dock, boat lift or related work. {{ config.siteName }} is an independent directory. We do not perform the work, guarantee a contractor’s qualifications, or promise a specific number of quotes or a reply time. Submitting a request shares the details you enter with a local licensed marine contractor (or contractors) for that request.</p>
     <h2>Corrections and removal</h2>
     <p>Business owners can <a href="{{ '/claim-listing/' | url }}">claim a listing</a> or email <a href="mailto:{{ config.contactEmail }}?subject=Listing%20correction">{{ config.contactEmail }}</a> to request a correction or removal.</p>
     <h2>Using the site</h2>

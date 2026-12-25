@@ -9,6 +9,7 @@
 - [Claim a listing](https://dockrepairpros.com/claim-listing/): for businesses that want to claim or correct their listing
 - [Get featured](https://dockrepairpros.com/get-featured/): optional featured listing, $99 once for 12 months, no auto-renew
 - [Cape Coral dock & boat-lift permit leaderboard](https://dockrepairpros.com/cape-coral-dock-permits/): public City of Cape Coral Marine Improvement permit totals and top contractors (Dec 24, 2025 through Dec 17, 2026)
+- [Cape Coral homeowner quote request](https://dockrepairpros.com/fl/cape-coral/get-quotes/): short form for Cape Coral homeowners to request a dock, boat lift or seawall quote. Dock Repair Pros is an independent directory and shares the request with a local licensed marine contractor (or contractors).
 
 ## States
 
@@ -41,4 +42,4 @@
 
 ## All pages
 
-- [Sitemap](https://dockrepairpros.com/sitemap.xml): every state, city, listing and public-data page (194 city pages, 272 listing pages, plus Cape Coral dock permits)
+- [Sitemap](https://dockrepairpros.com/sitemap.xml): every state, city, listing and public-data page (194 city pages, 272 listing pages, plus Cape Coral dock permits and the Cape Coral quote request page)
