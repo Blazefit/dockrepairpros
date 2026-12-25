@@ -1,0 +1,37 @@
+---
+layout: base.njk
+title: Quote Request Received
+description: Your Cape Coral quote request was received. Dock Repair Pros is an independent directory and shares the request with a local licensed marine contractor.
+permalink: /thank-you/quote/index.html
+bodyClass: thanks
+---
+{% from "icons.njk" import icon %}
+<section class="intro pattern">
+  <div class="wrap narrow">
+    <span class="done-mark">{{ icon('circle-check') | safe }}</span>
+    <h1>We’ve received your quote request.</h1>
+    <p class="lede">Your request will be shared with a local licensed marine contractor (or contractors) who can quote the job. {{ config.siteName }} is an independent directory. We do not perform the work, and we cannot promise a specific number of quotes or when a contractor will reply.</p>
+  </div>
+</section>
+<section class="wrap block narrow">
+  <div class="quote-summary" data-quote-thanks hidden>
+    <p class="choice-label">What you sent</p>
+    <dl class="quote-summary-list" data-quote-thanks-list></dl>
+  </div>
+  <div class="panel guide thanks-prep">
+    <h2>Before a contractor calls</h2>
+    <ul class="checklist">
+      <li>{{ icon('check') | safe }}<span>Have photos of the dock, lift or seawall ready if a contractor asks to see the work.</span></li>
+      <li>{{ icon('check') | safe }}<span>If the job involves a boat or lift, know the boat length and approximate weight.</span></li>
+      <li>{{ icon('check') | safe }}<span>Ask any contractor for their Florida license number and verify it on the <a href="https://www.myfloridalicense.com/portalsearches/VerifyLicensee?mode=0" target="_blank" rel="noopener">Florida DBPR license search</a>.</span></li>
+    </ul>
+  </div>
+  <div class="actions">
+    <a href="{{ '/fl/cape-coral/' | url }}" class="btn dark">{{ icon('search') | safe }}Browse Cape Coral listings</a>
+    <a href="{{ '/cape-coral-dock-permits/' | url }}" class="textlink">Cape Coral permit leaderboard</a>
+  </div>
+  {% if config.contactEmail and 'PLACEHOLDER' not in config.contactEmail %}
+  <p class="small muted thanks-note">Questions in the meantime? Email <a href="mailto:{{ config.contactEmail }}">{{ config.contactEmail }}</a>.</p>
+  {% endif %}
+</section>
+<script src="{{ '/js/quote.js' | url }}" defer></script>

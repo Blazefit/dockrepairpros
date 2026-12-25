@@ -3,7 +3,7 @@ layout: base.njk
 bodyClass: listing
 ---
 {% from "icons.njk" import icon %}
-{% from "panels.njk" import guide, formMeta, formFoot with context %}
+{% from "panels.njk" import guide, formMeta, formFoot, quoteCta with context %}
 
 {% set listing = null %}
 {% for item in listingsData.listings %}
@@ -11,6 +11,7 @@ bodyClass: listing
     {% set listing = item %}
   {% endif %}
 {% endfor %}
+{% set capeArea = listing and listing.state == 'FL' and (listing.city == 'Cape Coral' or listing.city == 'Fort Myers' or listing.city == 'North Fort Myers') %}
 
 {% if listing %}
 {% set cityUrl = ('/' + listing.state.toLowerCase() + '/' + listing.citySlug + '/') | url %}
@@ -157,6 +158,9 @@ bodyClass: listing
 
 <div class="wrap block two-col">
   <div>
+    {% if capeArea %}
+    {{ quoteCta('Need a quote for dock or boat lift work?', 'Not sent only to this business. A local licensed marine contractor can quote the job.', listing.city, 'action', 'listing-' + listing.id) | safe }}
+    {% endif %}
     <section class="profile-details">
       <h2>About {{ listing.name }}</h2>
       {% if listing.description %}

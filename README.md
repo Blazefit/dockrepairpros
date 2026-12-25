@@ -89,7 +89,7 @@ Example shape:
 
 ## Forms
 
-Claim listing, Get Featured and new-listing forms use [Web3Forms](https://web3forms.com/) (`https://api.web3forms.com/submit`). The endpoint, public access key, from-name and subjects live in `site.config.json` → `forms`. Each form includes a `botcheck` honeypot and redirects to `/thank-you/?type=featured|claim|listing`.
+Claim listing, Get Featured, new-listing and Cape Coral homeowner quote forms use [Web3Forms](https://web3forms.com/) (`https://api.web3forms.com/submit`). The endpoint, public access key, from-name and subjects live in `site.config.json` → `forms`. Each form includes a `botcheck` honeypot and redirects to `/thank-you/?type=featured|claim|listing`. The Cape Coral quote form redirects to `/thank-you/quote/`. The Cape Coral quote form lives at `/fl/cape-coral/get-quotes/`.
 
 ## Deploy
 

@@ -1,0 +1,228 @@
+---
+layout: base.njk
+title: Request a Dock or Boat Lift Quote in Cape Coral, FL
+description: Send a Cape Coral dock, boat lift or seawall quote request. Dock Repair Pros is an independent directory. Your details are shared with a local licensed marine contractor who can quote the job.
+permalink: /fl/cape-coral/get-quotes/index.html
+bodyClass: quote
+---
+{% from "icons.njk" import icon %}
+{% set pageUrl = '/fl/cape-coral/get-quotes/' | absoluteUrl %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "{{ '/' | absoluteUrl }}"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Florida",
+      "item": "{{ '/fl/' | absoluteUrl }}"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Cape Coral",
+      "item": "{{ '/fl/cape-coral/' | absoluteUrl }}"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Request a quote",
+      "item": "{{ pageUrl }}"
+    }
+  ]
+}
+</script>
+
+<section class="intro pattern">
+  <div class="wrap">
+    <nav aria-label="Breadcrumb" class="crumbs">
+      <a href="{{ '/' | url }}">Home</a><span aria-hidden="true">/</span>
+      <a href="{{ '/fl/' | url }}">Florida</a><span aria-hidden="true">/</span>
+      <a href="{{ '/fl/cape-coral/' | url }}">Cape Coral</a><span aria-hidden="true">/</span>
+      <span aria-current="page">Request a quote</span>
+    </nav>
+    <p class="kicker">Cape Coral homeowners</p>
+    <h1>Request a dock or boat lift quote</h1>
+    <p class="lede">A few questions about the job, then how a contractor can reach you.</p>
+  </div>
+</section>
+
+<div class="wrap block quote-layout">
+  <div class="panel form-box quote-panel">
+    <div class="quote-progress" data-quote-progress>
+      <p class="quote-progress-label" id="quote-progress-label">Step 1 of 4</p>
+      <div class="quote-progress-track" role="progressbar" aria-labelledby="quote-progress-label" aria-valuemin="1" aria-valuemax="4" aria-valuenow="1"><span data-quote-bar></span></div>
+    </div>
+    <p class="quote-step-status sr-only" data-quote-live aria-live="polite"></p>
+
+    <noscript>
+      <p class="small muted">JavaScript is off, so every question is on this page. Fill them in and send the request.</p>
+    </noscript>
+    <form id="quoteForm" method="POST" action="{{ config.forms.endpoint }}" class="request-form quote-form" data-kind="quote">
+      <input type="hidden" name="access_key" value="{{ config.forms.accessKey }}">
+      <input type="hidden" name="subject" id="quote_subject" value="[homeowner lead] Cape Coral: quote request">
+      <input type="hidden" name="from_name" value="{{ config.forms.fromName }}">
+      <input type="hidden" name="redirect" value="{{ '/thank-you/quote/' | absoluteUrl }}">
+      <input type="hidden" name="lead_type" value="homeowner">
+      <input type="hidden" name="market" value="Cape Coral, FL">
+      <input type="hidden" name="source_page" id="quote_source" value="">
+      <input type="checkbox" name="botcheck" class="hidden" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+      <div class="quote-stage">
+      <fieldset class="quote-step" data-step="1">
+        <legend>What work do you need?</legend>
+        <p class="muted small quote-help">Pick the closest match. You can add detail later.</p>
+        <p class="quote-error" id="err-project" data-error-for="project_type" role="alert" hidden>Choose the type of work.</p>
+        <div class="choice-grid" role="radiogroup" aria-required="true" aria-label="Project type" aria-describedby="err-project">
+          <label class="choice"><input type="radio" name="project_type" value="dock repair" required data-subject="dock repair"><span>Dock repair</span></label>
+          <label class="choice"><input type="radio" name="project_type" value="new dock" data-subject="new dock"><span>New dock</span></label>
+          <label class="choice"><input type="radio" name="project_type" value="boat lift repair" data-subject="boat lift repair" data-lift><span>Boat lift repair</span></label>
+          <label class="choice"><input type="radio" name="project_type" value="boat lift install" data-subject="boat lift install" data-lift><span>Boat lift install</span></label>
+          <label class="choice"><input type="radio" name="project_type" value="dock redecking" data-subject="dock redecking"><span>Dock redecking</span></label>
+          <label class="choice"><input type="radio" name="project_type" value="pilings" data-subject="pilings"><span>Pilings</span></label>
+          <label class="choice"><input type="radio" name="project_type" value="seawall or bulkhead" data-subject="seawall or bulkhead"><span>Seawall or bulkhead</span></label>
+          <label class="choice"><input type="radio" name="project_type" value="boat lift canopy or cover" data-subject="boat lift canopy or cover" data-lift><span>Boat lift canopy or cover</span></label>
+          <label class="choice"><input type="radio" name="project_type" value="not sure or more than one" data-subject="not sure or more than one"><span>Not sure, or more than one</span></label>
+        </div>
+      </fieldset>
+
+      <fieldset class="quote-step" data-step="2">
+        <legend>A few details about the job</legend>
+
+        <div class="choice-block">
+          <p class="choice-label" id="water-label">What kind of water is the property on?</p>
+          <p class="quote-error" id="err-water" data-error-for="water_access" role="alert" hidden>Choose the kind of water at the property.</p>
+          <div class="choice-grid compact" role="radiogroup" aria-labelledby="water-label" aria-required="true" aria-describedby="err-water">
+            <label class="choice"><input type="radio" name="water_access" value="Gulf-access canal" required><span>Gulf-access canal</span></label>
+            <label class="choice"><input type="radio" name="water_access" value="Freshwater canal"><span>Freshwater canal</span></label>
+            <label class="choice"><input type="radio" name="water_access" value="River, bay or other water"><span>River, bay or other water</span></label>
+            <label class="choice"><input type="radio" name="water_access" value="Not sure"><span>Not sure</span></label>
+          </div>
+        </div>
+
+        <div class="choice-block">
+          <p class="choice-label" id="timeline-label">When do you want the work done?</p>
+          <p class="quote-error" id="err-timeline" data-error-for="timeline" role="alert" hidden>Choose when you want the work done.</p>
+          <div class="choice-grid compact" role="radiogroup" aria-labelledby="timeline-label" aria-required="true" aria-describedby="err-timeline">
+            <label class="choice"><input type="radio" name="timeline" value="As soon as possible" required><span>As soon as possible</span></label>
+            <label class="choice"><input type="radio" name="timeline" value="Within a month"><span>Within a month</span></label>
+            <label class="choice"><input type="radio" name="timeline" value="In 1 to 3 months"><span>In 1 to 3 months</span></label>
+            <label class="choice"><input type="radio" name="timeline" value="Just gathering information"><span>Just gathering information</span></label>
+          </div>
+        </div>
+
+        <div class="field full quote-lift" data-lift-fields>
+          <label for="quote_lift">Boat or lift size <span data-lift-hint>(optional, if this request is about a lift)</span></label>
+          <select id="quote_lift" name="lift_size">
+            <option value="">Skip if you are not sure</option>
+            <option value="Jet ski or PWC">Jet ski or PWC</option>
+            <option value="Up to about 10,000 lb">Up to about 10,000 lb</option>
+            <option value="About 10,000 to 20,000 lb">About 10,000 to 20,000 lb</option>
+            <option value="Over 20,000 lb">Over 20,000 lb</option>
+          </select>
+        </div>
+
+      </fieldset>
+
+      <fieldset class="quote-step" data-step="3">
+        <legend>Where is the property?</legend>
+        <p class="muted small quote-help">Enter the ZIP code and city. A street or canal name helps a contractor plan a visit.</p>
+        <div class="fields">
+          <div class="field half">
+            <label for="quote_zip">ZIP code</label>
+            <input type="text" id="quote_zip" name="zip" required inputmode="numeric" autocomplete="postal-code" maxlength="5" pattern="[0-9]{5}" aria-describedby="err-zip">
+            <p class="quote-error" id="err-zip" data-error-for="zip" role="alert" hidden>Enter a 5-digit ZIP code.</p>
+            <p class="quote-note" id="zip-area-note" hidden>This ZIP is outside the Cape Coral, Fort Myers and North Fort Myers area. You can still send the request.</p>
+          </div>
+          <div class="field half">
+            <label for="quote_city">City</label>
+            <input type="text" id="quote_city" name="city" required autocomplete="address-level2" maxlength="85" value="Cape Coral" aria-describedby="err-city">
+            <p class="quote-error" id="err-city" data-error-for="city" role="alert" hidden>Enter the city.</p>
+          </div>
+          <div class="field full">
+            <label for="quote_street">Street or canal <span>(optional)</span></label>
+            <input type="text" id="quote_street" name="street" autocomplete="street-address" maxlength="140" placeholder="Street address or canal name">
+          </div>
+        </div>
+      </fieldset>
+
+      <fieldset class="quote-step" data-step="4">
+        <legend>How can a contractor reach you?</legend>
+        <div class="quote-summary" data-quote-summary hidden>
+          <p class="choice-label">Your request</p>
+          <dl class="quote-summary-list" data-quote-summary-list></dl>
+          <div class="quote-summary-edits">
+            <button type="button" class="textlink" data-quote-edit="0">Edit work</button>
+            <button type="button" class="textlink" data-quote-edit="1">Edit details</button>
+            <button type="button" class="textlink" data-quote-edit="2">Edit location</button>
+          </div>
+        </div>
+        <div class="fields">
+          <div class="field full">
+            <label for="quote_notes">Job notes <span>(optional)</span></label>
+            <textarea id="quote_notes" name="notes" rows="3" maxlength="1200" placeholder="Dock length, storm damage, lift brand, access notes"></textarea>
+          </div>
+          <div class="field full">
+            <label for="quote_name">Your name</label>
+            <input type="text" id="quote_name" name="name" required autocomplete="name" maxlength="100" aria-describedby="err-name">
+            <p class="quote-error" id="err-name" data-error-for="name" role="alert" hidden>Enter your name.</p>
+          </div>
+          <div class="field half">
+            <label for="quote_phone">Phone</label>
+            <input type="tel" id="quote_phone" name="phone" required autocomplete="tel" maxlength="32" inputmode="tel" aria-describedby="err-phone">
+            <p class="quote-error" id="err-phone" data-error-for="phone" role="alert" hidden>Enter a 10-digit phone number.</p>
+          </div>
+          <div class="field half">
+            <label for="quote_email">Email <span>(optional)</span></label>
+            <input type="email" id="quote_email" name="email" autocomplete="email" maxlength="254" aria-describedby="err-email">
+            <p class="quote-error" id="err-email" data-error-for="email" role="alert" hidden>Enter a valid email address.</p>
+          </div>
+        </div>
+        <p class="quote-consent">Submitting this form shares your name, contact details and project information with a local licensed marine contractor (or contractors) so they can quote this request. {{ config.siteName }} is an independent directory. We do not perform the work. See the <a href="{{ '/privacy/' | url }}">privacy policy</a>.</p>
+        <label class="choice consent-check">
+          <input type="checkbox" id="quote_consent" name="consent" value="yes" required aria-describedby="err-consent">
+          <span>I agree to share this request with a local licensed marine contractor (or contractors) for a quote.</span>
+        </label>
+        <p class="quote-error" id="err-consent" data-error-for="consent" role="alert" hidden>Confirm that this request can be shared for a quote.</p>
+        <button class="btn action submit" type="submit">Send quote request</button>
+      </fieldset>
+      </div>
+
+      <div class="quote-nav" data-quote-nav>
+        <button type="button" class="btn outline" data-quote-back hidden>Back</button>
+        <button type="button" class="btn action" data-quote-next>Continue</button>
+      </div>
+      <p class="form-status small" role="status" aria-live="polite"></p>
+      <p class="small muted form-help">Prefer to call a business yourself? <a href="{{ '/fl/cape-coral/' | url }}">Browse Cape Coral area listings</a>.</p>
+    </form>
+  </div>
+
+  <aside class="sidebar quote-aside">
+    <div class="panel guide">
+      <h2>{{ icon('clipboard') | safe }}What happens next</h2>
+      <ul class="checklist">
+        <li>{{ icon('check') | safe }}<span>{{ config.siteName }} is an independent directory. We do not perform dock or lift work.</span></li>
+        <li>{{ icon('check') | safe }}<span>Your request is shared with a local licensed marine contractor who can quote the job.</span></li>
+        <li>{{ icon('check') | safe }}<span>We do not promise a set number of quotes or a call-back time.</span></li>
+        <li>{{ icon('check') | safe }}<span>You can still call listed businesses directly from the <a href="{{ '/fl/cape-coral/' | url }}">Cape Coral directory</a>.</span></li>
+      </ul>
+    </div>
+    <div class="panel">
+      <h2>Cape Coral permit data</h2>
+      <p>The city issued 1,849 Marine Improvement permits from Dec 24, 2025 through Dec 17, 2026. That count is public filing volume, not a rating.</p>
+      <p><a href="{{ '/cape-coral-dock-permits/' | url }}" class="textlink">See the permit leaderboard{{ icon('arrow') | safe }}</a></p>
+    </div>
+  </aside>
+</div>
+<nav class="dock quote-dock" aria-label="Form actions" aria-hidden="true">
+  <button type="button" class="btn outline" data-dock-back hidden tabindex="-1">Back</button>
+  <button type="button" class="btn action" data-dock-next tabindex="-1">Continue</button>
+</nav>
+<script src="{{ '/js/quote.js' | url }}" defer></script>

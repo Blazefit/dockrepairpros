@@ -197,6 +197,13 @@
           if (field.type === 'tel' && field.value && field.value.replace(/\D/g, '').length < 10) field.setCustomValidity(messages.phone);
           if (field.type === 'url' && field.value && !/^https?:\/\//i.test(field.value)) field.setCustomValidity(messages.url);
           if (form.dataset.kind === 'featured' && (field.name === 'city' || field.name === 'state') && !field.value) field.setCustomValidity(messages.location);
+          if (form.dataset.kind === 'quote' && field.name === 'zip' && field.value && !/^\d{5}$/.test(field.value)) field.setCustomValidity('Enter a 5-digit ZIP code.');
+          if (form.dataset.kind === 'quote' && field.name === 'phone' && field.value) {
+            const digits = field.value.replace(/\D/g, '');
+            if (/[A-Za-z]/.test(field.value) || digits.length > 11 || (digits.length === 11 && digits[0] !== '1') || digits.length < 10) {
+              field.setCustomValidity('Enter a 10-digit phone number.');
+            }
+          }
         }
         if (!form.reportValidity()) {
           event.preventDefault();
@@ -233,9 +240,11 @@
           try { result = await response.json(); } catch (error) { result = null; }
           if (result && result.success) location.assign(redirect);
           else if (result) fail();
+          else if (form.dataset.kind === 'quote') fail();
           else fallback();
         } catch (error) {
-          fallback();
+          if (form.dataset.kind === 'quote') fail();
+          else fallback();
         }
       });
     }

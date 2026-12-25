@@ -4,7 +4,7 @@ bodyClass: city
 ---
 {% from "icons.njk" import icon %}
 {% from "listing-card.njk" import card with context %}
-{% from "panels.njk" import guide, pitch, promo with context %}
+{% from "panels.njk" import guide, pitch, promo, quoteCta with context %}
 {% set key = state + '|' + city %}
 {% set cityListings = listingsData.listingsByCity[key] or [] %}
 {% set meta = listingsData.cityMeta[key] %}
@@ -91,6 +91,9 @@ bodyClass: city
     {% if state == 'FL' and (city == 'Cape Coral' or city == 'Fort Myers') %}
     <p class="permit-note"><a href="{{ '/cape-coral-dock-permits/' | url }}">Cape Coral dock &amp; boat-lift permit leaderboard</a>: compare recent Marine Improvement permit volume and declared values for contractors serving this market.</p>
     {% endif %}
+    {% if state == 'FL' and city == 'Cape Coral' %}
+    {{ quoteCta(source = 'city-cape-coral') | safe }}
+    {% endif %}
   </div>
 </section>
 
@@ -154,4 +157,8 @@ bodyClass: city
   </aside>
 </div>
 
+{% if state == 'FL' and city == 'Cape Coral' %}
+<nav class="dock" aria-label="Quick actions" data-watch=".quote-cta, .intro">{% if n > 1 and meta.services.length > 1 %}<a href="#listings" class="btn dark">{{ icon('sliders') | safe }}Filter services</a>{% else %}<a href="#listings" class="btn dark">{{ icon('search') | safe }}See {{ noun if n == 1 else nouns }}</a>{% endif %}<a href="{{ '/fl/cape-coral/get-quotes/?from=city-cape-coral' | url }}" class="btn action">Request a quote</a></nav>
+{% else %}
 <nav class="dock" aria-label="Quick actions" data-watch=".intro, .results-toolbar">{% if n > 1 and meta.services.length > 1 %}<a href="#listings" class="btn dark">{{ icon('sliders') | safe }}Filter services</a>{% else %}<a href="#listings" class="btn dark">{{ icon('search') | safe }}See {{ noun if n == 1 else nouns }}</a>{% endif %}<a href="{{ stateUrl }}" class="btn outline">Change city</a></nav>
+{% endif %}
