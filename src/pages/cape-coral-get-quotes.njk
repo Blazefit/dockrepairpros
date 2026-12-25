@@ -64,6 +64,9 @@ bodyClass: quote
     </div>
     <p class="quote-step-status sr-only" data-quote-live aria-live="polite"></p>
 
+    <noscript>
+      <p class="small muted">JavaScript is off, so every question is on this page. Fill them in and send the request.</p>
+    </noscript>
     <form id="quoteForm" method="POST" action="{{ config.forms.endpoint }}" class="request-form quote-form" data-kind="quote">
       <input type="hidden" name="access_key" value="{{ config.forms.accessKey }}">
       <input type="hidden" name="subject" id="quote_subject" value="[homeowner lead] Cape Coral: quote request">
@@ -181,7 +184,7 @@ bodyClass: quote
         <p class="quote-consent">Submitting this form shares your name, contact details and project information with a local licensed marine contractor (or contractors) so they can quote this request. {{ config.siteName }} is an independent directory. We do not perform the work. See the <a href="{{ '/privacy/' | url }}">privacy policy</a>.</p>
         <label class="choice consent-check">
           <input type="checkbox" id="quote_consent" name="consent" value="yes" required aria-describedby="err-consent">
-          <span>I agree to share this request with a local marine contractor for a quote.</span>
+          <span>I agree to share this request with a local licensed marine contractor (or contractors) for a quote.</span>
         </label>
         <p class="quote-error" id="err-consent" data-error-for="consent" hidden>Confirm that this request can be shared for a quote.</p>
         <button class="btn action submit" type="submit">Send quote request</button>
@@ -195,9 +198,6 @@ bodyClass: quote
       <p class="form-status small" role="status" aria-live="polite"></p>
       <p class="small muted form-help">Prefer to call a business yourself? <a href="{{ '/fl/cape-coral/' | url }}">Browse Cape Coral area listings</a>.</p>
     </form>
-    <noscript>
-      <p class="small muted">JavaScript is off, so every question is on this page. Fill them in and send the request.</p>
-    </noscript>
   </div>
 
   <aside class="sidebar quote-aside">
