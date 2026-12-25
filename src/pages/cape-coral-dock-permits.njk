@@ -1,0 +1,280 @@
+---
+layout: base.njk
+title: Cape Coral Dock & Boat-Lift Permit Leaderboard (2025-2026)
+description: Cape Coral dock and boat-lift permit leaderboard from 1,849 Marine Improvement permits issued Dec 24, 2025 through Dec 17, 2026. Top contractors by volume, declared value and how to verify filings.
+permalink: /cape-coral-dock-permits/index.html
+bodyClass: permits
+---
+{% from "icons.njk" import icon %}
+{% from "panels.njk" import pitch with context %}
+{% set data = capeCoralPermits %}
+{% set dock = data.categories[0] %}
+{% set pageUrl = data.path | absoluteUrl %}
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "{{ '/' | absoluteUrl }}"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Florida",
+      "item": "{{ '/fl/' | absoluteUrl }}"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Cape Coral",
+      "item": "{{ '/fl/cape-coral/' | absoluteUrl }}"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Cape Coral Dock Permits",
+      "item": "{{ pageUrl }}"
+    }
+  ]
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {% for item in data.faq %}
+    {
+      "@type": "Question",
+      "name": {{ item.q | dump | safe }},
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": {{ item.a | dump | safe }}
+      }
+    }{% if not loop.last %},{% endif %}
+    {% endfor %}
+  ]
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": {{ data.title | dump | safe }},
+  "description": {{ data.description | dump | safe }},
+  "url": "{{ pageUrl }}",
+  "creator": {
+    "@type": "Organization",
+    "name": "{{ config.siteName }}",
+    "url": "{{ config.domain }}{{ config.basePath }}"
+  },
+  "temporalCoverage": "{{ data.dateStart }}/{{ data.dateEnd }}",
+  "spatialCoverage": {
+    "@type": "Place",
+    "name": "Cape Coral, Florida"
+  },
+  "variableMeasured": "Marine Improvement building permits",
+  "measurementTechnique": "City of Cape Coral ArcGIS Open Data FeatureServer/11 filtered to Permit_Type = Marine Improvement",
+  "isBasedOn": {{ data.source.apiUrl | dump | safe }},
+  "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "keywords": [
+    "Cape Coral",
+    "dock permits",
+    "boat lift",
+    "Marine Improvement",
+    "building permits"
+  ]
+}
+</script>
+
+<section class="intro pattern">
+  <div class="wrap">
+    <nav aria-label="Breadcrumb" class="crumbs">
+      <a href="{{ '/' | url }}">Home</a><span aria-hidden="true">/</span>
+      <a href="{{ '/fl/' | url }}">Florida</a><span aria-hidden="true">/</span>
+      <a href="{{ '/fl/cape-coral/' | url }}">Cape Coral</a><span aria-hidden="true">/</span>
+      <span aria-current="page">Cape Coral Dock Permits</span>
+    </nav>
+    <h1>{{ data.h1 }}</h1>
+    <p class="lede">{{ dock.permits }} dock &amp; boat-lift construction permits worth {{ dock.totalValueLabel }} declared value (median {{ dock.medianLabel }}), pulled from 1,849 Cape Coral Marine Improvement permits issued {{ data.dateLabel }}.</p>
+  </div>
+</section>
+
+<section class="trust" aria-label="Permit window facts">
+  <div class="wrap">
+    <div class="benefit"><span class="symbol">{{ icon('clipboard') | safe }}</span><div><strong>1,849 Marine Improvement permits</strong><p>Issued {{ data.dateStart | shortDate }} to {{ data.dateEnd | shortDate }}</p></div></div>
+    <div class="benefit"><span class="symbol">{{ icon('calendar') | safe }}</span><div><strong>{{ dock.permits }} dock &amp; boat-lift permits</strong><p>{{ dock.pct }} of the marine total · median {{ dock.medianLabel }}</p></div></div>
+    <div class="benefit"><span class="symbol">{{ icon('license') | safe }}</span><div><strong>{{ dock.totalValueLabel }} declared value</strong><p>Dock &amp; boat-lift construction / repair only</p></div></div>
+  </div>
+</section>
+
+<div class="wrap block two-col">
+  <div class="prose permit-main">
+    <h2 id="breakdown">Marine Improvement permit breakdown</h2>
+    <p>Cape Coral files docks, boat lifts, canopies, seawalls and related work under one Marine Improvement permit type. This page separates those scopes so canopy-only filings (median {{ data.categories[1].medianLabel }}) are not mixed with dock and boat-lift construction (median {{ dock.medianLabel }}).</p>
+
+    <div class="table-scroll" role="region" aria-labelledby="breakdown" tabindex="0">
+      <table class="data-table">
+        <caption class="sr-only">Cape Coral Marine Improvement permits by work description</caption>
+        <thead>
+          <tr>
+            <th scope="col">Work description</th>
+            <th scope="col" class="num">Permits</th>
+            <th scope="col" class="num">Share</th>
+            <th scope="col" class="num">Total declared value</th>
+            <th scope="col" class="num">Median</th>
+          </tr>
+        </thead>
+        <tbody>
+          {% for cat in data.categories %}
+          <tr>
+            <th scope="row">{{ cat.label }}{% if cat.id == 'dock-lift' %}<span class="table-note">IQR {{ cat.iqr }}</span>{% endif %}</th>
+            <td class="num">{{ cat.permits }}</td>
+            <td class="num">{{ cat.pct }}</td>
+            <td class="num">{% if cat.totalValueLabel %}{{ cat.totalValueLabel }}{% else %}—{% endif %}</td>
+            <td class="num">{% if cat.medianLabel %}{{ cat.medianLabel }}{% else %}—{% endif %}</td>
+          </tr>
+          {% endfor %}
+        </tbody>
+        <tfoot>
+          <tr>
+            <th scope="row">All Marine Improvement</th>
+            <td class="num">1,849</td>
+            <td class="num">100%</td>
+            <td class="num">—</td>
+            <td class="num">—</td>
+          </tr>
+        </tfoot>
+      </table>
+    </div>
+    <p class="small muted">{{ dock.note }} Removable canopy and cover-only permits are listed in a separate mini-table below because their declared values cluster much lower than dock and lift construction.</p>
+
+    <h2 id="leaderboard">Top 15 Cape Coral dock &amp; boat-lift construction contractors</h2>
+    <p>Ranked by permit count for dock and boat-lift construction or repair. Canopy/cover-only permits and owner-builder / unlisted contractor rows are excluded.</p>
+
+    <div class="table-scroll" role="region" aria-labelledby="leaderboard" tabindex="0">
+      <table class="data-table leaderboard">
+        <caption class="sr-only">Top 15 Cape Coral dock and boat-lift construction contractors by permit count</caption>
+        <thead>
+          <tr>
+            <th scope="col" class="num">Rank</th>
+            <th scope="col">Contractor</th>
+            <th scope="col" class="num">Permits</th>
+            <th scope="col" class="num">Median declared value</th>
+            <th scope="col" class="num">Total declared value</th>
+            <th scope="col" class="num">Latest permit</th>
+            <th scope="col">Directory listing</th>
+          </tr>
+        </thead>
+        <tbody>
+          {% for row in data.dockContractors %}
+          <tr>
+            <td class="num">{{ row.rank }}</td>
+            <th scope="row">{{ row.name }}</th>
+            <td class="num">{{ row.permits }}</td>
+            <td class="num">{{ row.medianLabel }}</td>
+            <td class="num">{{ row.totalLabel }}</td>
+            <td class="num">{{ row.latest }}</td>
+            <td>{% if row.listing %}<a href="{{ row.listing | url }}">View listing</a>{% else %}<a class="claim-hint" href="{{ '/claim-listing/' | url }}">Claim listing</a>{% endif %}</td>
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+
+    <h2 id="canopies">Top 5 removable boat-lift canopy &amp; cover installers</h2>
+    <p>Counted separately because removable covers often declare in the $2,000 to $7,000 range, versus a {{ dock.medianLabel }} median for dock and boat-lift construction.</p>
+
+    <div class="table-scroll" role="region" aria-labelledby="canopies" tabindex="0">
+      <table class="data-table">
+        <caption class="sr-only">Top 5 removable boat-lift canopy and cover installers</caption>
+        <thead>
+          <tr>
+            <th scope="col" class="num">Rank</th>
+            <th scope="col">Installer</th>
+            <th scope="col" class="num">Permits</th>
+            <th scope="col" class="num">Median declared value</th>
+            <th scope="col" class="num">Total declared value</th>
+            <th scope="col" class="num">Latest permit</th>
+          </tr>
+        </thead>
+        <tbody>
+          {% for row in data.canopyInstallers %}
+          <tr>
+            <td class="num">{{ row.rank }}</td>
+            <th scope="row">{{ row.name }}</th>
+            <td class="num">{{ row.permits }}</td>
+            <td class="num">{{ row.medianLabel }}</td>
+            <td class="num">{{ row.totalLabel }}</td>
+            <td class="num">{{ row.latest }}</td>
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+
+    <h2 id="verify">How to verify a Cape Coral dock contractor yourself</h2>
+    <div class="pricing-next-steps permit-steps">
+      <ol>
+        <li>
+          <strong>Search Cape Coral EnerGov</strong>
+          <span>Open the <a href="{{ data.source.enerGovUrl }}" target="_blank" rel="noopener">City of Cape Coral EnerGov Citizen Self Service</a> portal and search by contractor name or property address.</span>
+        </li>
+        <li>
+          <strong>Check the Florida DBPR license</strong>
+          <span>Confirm Marine Specialty or General Contractor status in the <a href="{{ data.source.dbprUrl }}" target="_blank" rel="noopener">Florida DBPR license search</a>.</span>
+        </li>
+        <li>
+          <strong>Compare the declared permit scope</strong>
+          <span>Read whether the filing covers dock and pilings, a lift only, or a removable canopy cover before you treat permit volume as comparable.</span>
+        </li>
+      </ol>
+    </div>
+
+    <h2 id="methodology">Methodology &amp; sources</h2>
+    <p>Figures come from the {{ data.source.name }} layer ({{ data.source.layer }}), queried with {{ data.source.filter }} and limited to permits issued {{ data.dateLabel }}.</p>
+    <ul class="source-list">
+      <li>{{ icon('check') | safe }}<span><a href="{{ data.source.apiUrl }}" target="_blank" rel="noopener">ArcGIS FeatureServer/11 API</a></span></li>
+      <li>{{ icon('check') | safe }}<span><a href="{{ data.source.enerGovUrl }}" target="_blank" rel="noopener">Cape Coral EnerGov Self Service</a> for individual permit lookups</span></li>
+      <li>{{ icon('check') | safe }}<span><a href="{{ data.source.dbprUrl }}" target="_blank" rel="noopener">Florida DBPR license search</a></span></li>
+    </ul>
+    <p class="small muted">Permit volume reflects city filings in this window. It is not an endorsement, rating or quality score. Declared values are what contractors reported on permits. Confirm current licensing, insurance and pricing directly before you hire.</p>
+
+    <h2 id="faq">Questions homeowners ask</h2>
+    {% for item in data.faq %}
+    <details class="question"><summary>{{ item.q }}</summary><p>{{ item.a }}</p></details>
+    {% endfor %}
+  </div>
+
+  <aside class="sidebar">
+    <div class="panel guide">
+      <h2>{{ icon('map') | safe }}Local directories</h2>
+      <p>Compare listed dock and marine contractors near the Cape Coral canals, then verify recent permits against this open data.</p>
+      <p><a href="{{ '/fl/cape-coral/' | url }}" class="textlink">Cape Coral directory{{ icon('arrow') | safe }}</a></p>
+      <p><a href="{{ '/fl/fort-myers/' | url }}" class="textlink">Fort Myers directory{{ icon('arrow') | safe }}</a></p>
+    </div>
+    {{ pitch('Missing from this leaderboard?', 'If you file Cape Coral Marine Improvement permits, claim or add your Dock Repair Pros listing so homeowners can find your profile next to the public permit record.', '/claim-listing/', 'Claim or add a listing') | safe }}
+  </aside>
+</div>
+
+<section class="sell pattern">
+  <div class="wrap flex">
+    <div>
+      <p class="kicker">Next step</p>
+      <h2>Browse Cape Coral and Fort Myers listings</h2>
+      <p>Use the directories to call contractors, then verify recent Cape Coral filings in EnerGov.</p>
+    </div>
+    <div class="actions">
+      <a href="{{ '/fl/cape-coral/' | url }}" class="btn highlight">{{ icon('search') | safe }}Cape Coral contractors</a>
+      <a href="{{ '/fl/fort-myers/' | url }}" class="btn ghost">Fort Myers contractors</a>
+      <a href="{{ '/claim-listing/' | url }}" class="btn ghost">Claim a listing</a>
+    </div>
+  </div>
+</section>

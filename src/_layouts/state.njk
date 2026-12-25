@@ -59,6 +59,9 @@ bodyClass: state
     {% if stateListings.length %}
     <p class="lede">{{ stateListings.length | plural(config.copy.contractorNoun, config.copy.contractorPlural) }} in {{ meta.cities.length | plural('city', 'cities') }}.
       {%- if config.primaryService and meta.primaryCount %} {{ meta.primaryCount | plural('listing') }} {{ 'includes' if meta.primaryCount == 1 else 'include' }} {{ config.primaryService }}.{% endif %}</p>
+    {% if state == 'FL' %}
+    <p class="permit-note"><a href="{{ '/cape-coral-dock-permits/' | url }}">Cape Coral dock &amp; boat-lift permit leaderboard</a>: city open-data filings for Marine Improvement work from Dec 24, 2025 through Dec 17, 2026.</p>
+    {% endif %}
     {{ searchForm('city-search', 'Filter cities or find a contractor by ZIP code', 'Enter a city or ZIP code') | safe }}
     {% if meta.services.length > 1 %}
     <div class="service-filters" role="group" aria-label="Filter cities by service" hidden>

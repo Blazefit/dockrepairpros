@@ -126,7 +126,10 @@ bodyClass: home
 <section class="block wrap" id="sources">
   <div class="sources-block">
     <div><p class="kicker">{{ icon('license') | safe }}Transparency</p><h2>Where our listings come from</h2></div>
-    <div class="prose">{{ sources(stats) | safe }}</div>
+    <div class="prose">
+      {{ sources(stats) | safe }}
+      <p class="permit-note"><a href="{{ '/cape-coral-dock-permits/' | url }}">Cape Coral dock &amp; boat-lift permit leaderboard</a>: 1,849 Marine Improvement permits issued Dec 24, 2025 through Dec 17, 2026, with top contractors by declared value.</p>
+    </div>
   </div>
 </section>
 {% endif %}
