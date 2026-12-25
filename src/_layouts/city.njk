@@ -88,6 +88,9 @@ bodyClass: city
       {%- else -%}{{ p | plural(noun, nouns) }} {{ 'lists' if p == 1 else 'list' }} {{ config.primaryService }}. Explore {{ (n - p) | plural('additional ' + config.copy.tradeLabelSingular, 'additional ' + config.copy.tradeLabel) }} below.
       {%- endif -%}
     </p>
+    {% if state == 'FL' and (city == 'Cape Coral' or city == 'Fort Myers') %}
+    <p class="permit-note"><a href="{{ '/cape-coral-dock-permits/' | url }}">Cape Coral dock &amp; boat-lift permit leaderboard</a>: compare recent Marine Improvement permit volume and declared values for contractors serving this market.</p>
+    {% endif %}
   </div>
 </section>
 

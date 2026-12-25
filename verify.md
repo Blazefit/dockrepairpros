@@ -18,7 +18,8 @@ Mocks, fixtures, sample listings and canned responses do not count as passing. U
 10. **Claim flow:** at https://dockrepairpros.com/claim-listing/ search `Treasure Coast Barge` and click Claim this listing. Expect the claim dialog to open on the listing page. Stop before sending.
 11. **Get featured:** open https://dockrepairpros.com/get-featured/. Expect $99 for 12 months, a working preview, and a purchase button that opens Stripe checkout. Paying: **only with Jason's OK**.
 12. **Forms:** send one real claim, one featured question and one listing request. Expect `/thank-you/?type=claim`, `featured` or `listing`, and an email from Web3Forms for each. **Only with Jason's OK.**
-13. **Root files:** open https://dockrepairpros.com/llms.txt, https://dockrepairpros.com/robots.txt and https://dockrepairpros.com/sitemap.xml. Expect 498 sitemap URLs, and state, city and listing counts in `llms.txt` that match the build.
+13. **Root files:** open https://dockrepairpros.com/llms.txt, https://dockrepairpros.com/robots.txt and https://dockrepairpros.com/sitemap.xml. Expect 499 sitemap URLs (including `/cape-coral-dock-permits/`), and state, city and listing counts in `llms.txt` that match the build.
+14. **Cape Coral permits:** open https://dockrepairpros.com/cape-coral-dock-permits/. Expect 1,849 Marine Improvement permits, the top-15 dock/lift leaderboard, FAQ JSON-LD, and no page-level horizontal overflow at 390px.
 
 Do not run `node scripts/test-web3forms.mjs` as a routine check. It sends real submissions, and it still looks for fields and a button the pages no longer have.
 

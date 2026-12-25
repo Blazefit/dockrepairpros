@@ -52,7 +52,17 @@ function capitalize(str) {
 }
 
 function removeGeneratedPages() {
-  const keep = new Set(['404.md', 'about.md', 'get-featured.md', 'thank-you.md', 'thank-you.njk', 'claim-listing.njk', 'privacy.md', 'terms.md']);
+  const keep = new Set([
+    '404.md',
+    'about.md',
+    'get-featured.md',
+    'thank-you.md',
+    'thank-you.njk',
+    'claim-listing.njk',
+    'privacy.md',
+    'terms.md',
+    'cape-coral-dock-permits.njk'
+  ]);
 
   fs.readdirSync(pagesDir, { withFileTypes: true }).forEach(entry => {
     if (keep.has(entry.name)) return;
@@ -354,6 +364,7 @@ try {
     '/claim-listing/',
     '/privacy/',
     '/terms/',
+    '/cape-coral-dock-permits/',
     ...Object.keys(listingsByState).map(state => `/${state.toLowerCase()}/`),
     ...Object.keys(listingsByCity).map(key => {
       const [state, city] = key.split('|');
