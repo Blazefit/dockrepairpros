@@ -159,7 +159,7 @@ bodyClass: listing
 <div class="wrap block two-col">
   <div>
     {% if capeArea %}
-    {{ quoteCta('Need a quote for dock or boat lift work?', 'Dock Repair Pros is an independent directory. Calling this business is still an option. A quote request is not sent only to this listing. It is shared with a local licensed marine contractor (or contractors) who can quote the job.', listing.city, 'outline') | safe }}
+    {{ quoteCta('Need a quote for dock or boat lift work?', 'Not sent only to this business. A local licensed marine contractor can quote the job.', listing.city, 'action', 'listing-' + listing.id) | safe }}
     {% endif %}
     <section class="profile-details">
       <h2>About {{ listing.name }}</h2>
