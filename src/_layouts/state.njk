@@ -60,7 +60,7 @@ bodyClass: state
     <p class="lede">{{ stateListings.length | plural(config.copy.contractorNoun, config.copy.contractorPlural) }} in {{ meta.cities.length | plural('city', 'cities') }}.
       {%- if config.primaryService and meta.primaryCount %} {{ meta.primaryCount | plural('listing') }} {{ 'includes' if meta.primaryCount == 1 else 'include' }} {{ config.primaryService }}.{% endif %}</p>
     {% if state == 'FL' %}
-    <p class="permit-note"><a href="{{ '/cape-coral-dock-permits/' | url }}">Cape Coral dock &amp; boat-lift permit leaderboard</a>: city open-data filings for Marine Improvement work from Dec 24, 2025 through Dec 17, 2026.</p>
+    <p class="permit-note"><a href="{{ '/fl/dock-permit-rules/' | url }}">Florida dock permit rules</a>: when a residential dock may be exempt under F.S. 403.813 and FDEP rule 62-330.051 (not legal advice). Also see the <a href="{{ '/cape-coral-dock-permits/' | url }}">Cape Coral dock &amp; boat-lift permit leaderboard</a> for city open-data filings from Dec 24, 2025 through Dec 17, 2026.</p>
     {% endif %}
     {{ searchForm('city-search', 'Filter cities or find a contractor by ZIP code', 'Enter a city or ZIP code') | safe }}
     {% if meta.services.length > 1 %}

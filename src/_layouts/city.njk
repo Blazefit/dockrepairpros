@@ -89,7 +89,7 @@ bodyClass: city
       {%- endif -%}
     </p>
     {% if state == 'FL' and (city == 'Cape Coral' or city == 'Fort Myers') %}
-    <p class="permit-note"><a href="{{ '/cape-coral-dock-permits/' | url }}">Cape Coral dock &amp; boat-lift permit leaderboard</a>: compare recent Marine Improvement permit volume and declared values for contractors serving this market.</p>
+    <p class="permit-note"><a href="{{ '/fl/dock-permit-rules/' | url }}">Florida dock permit rules</a>: F.S. 403.813 / FDEP 62-330.051 exemption paths for residential docks. Also compare recent filings on the <a href="{{ '/cape-coral-dock-permits/' | url }}">Cape Coral dock &amp; boat-lift permit leaderboard</a>.</p>
     {% endif %}
     {% if state == 'FL' and city == 'Cape Coral' %}
     {{ quoteCta(source = 'city-cape-coral') | safe }}
