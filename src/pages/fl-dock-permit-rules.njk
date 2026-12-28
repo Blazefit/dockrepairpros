@@ -1,0 +1,216 @@
+---
+layout: base.njk
+title: "Florida Dock Permit Rules: When a Residential Dock Is Exempt (FDEP 62-330.051 & F.S. 403.813)"
+description: "Plain-language Florida residential dock exemption and ERP paths under F.S. 403.813 and FDEP rule 62-330.051, plus fees from the FDEP dock permitting fact sheet. Not legal advice."
+permalink: /fl/dock-permit-rules/index.html
+bodyClass: permits
+---
+{% from "icons.njk" import icon %}
+{% from "panels.njk" import pitch, quoteCta with context %}
+{% set data = dockPermitRules %}
+{% set pageUrl = data.path | absoluteUrl %}
+{% set src = data.sources %}
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "{{ '/' | absoluteUrl }}"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Florida",
+      "item": "{{ '/fl/' | absoluteUrl }}"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Florida Dock Permit Rules",
+      "item": "{{ pageUrl }}"
+    }
+  ]
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": {{ data.title | dump | safe }},
+  "description": {{ data.description | dump | safe }},
+  "url": "{{ pageUrl }}",
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "{{ config.siteName }}",
+    "url": "{{ config.domain }}{{ config.basePath }}"
+  }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {% for item in data.faq %}
+    {
+      "@type": "Question",
+      "name": {{ item.q | dump | safe }},
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": {{ item.a | dump | safe }}
+      }
+    }{% if not loop.last %},{% endif %}
+    {% endfor %}
+  ]
+}
+</script>
+
+<section class="intro pattern">
+  <div class="wrap">
+    <nav aria-label="Breadcrumb" class="crumbs">
+      <a href="{{ '/' | url }}">Home</a><span aria-hidden="true">/</span>
+      <a href="{{ '/fl/' | url }}">Florida</a><span aria-hidden="true">/</span>
+      <span aria-current="page">Dock Permit Rules</span>
+    </nav>
+    <h1>{{ data.h1 }}</h1>
+    <p class="lede">Homeowner-focused summary of when a private residential dock may qualify for an FDEP Environmental Resource Permit exemption under <a href="{{ src.statute.url }}" target="_blank" rel="noopener">F.S. 403.813(1)</a> and <a href="{{ src.rule.url }}" target="_blank" rel="noopener">Fla. Admin. Code R. 62-330.051(5)</a>, with fee and size paths from the <a href="{{ src.factSheet.url }}" target="_blank" rel="noopener">FDEP dock permitting fact sheet</a>.</p>
+    {{ quoteCta('Planning dock or boat lift work in Cape Coral?', 'Send a short request if you want a local licensed marine contractor to quote the job.', '', 'action', 'permit-rules') | safe }}
+  </div>
+</section>
+
+<section class="trust" aria-label="Key limits">
+  <div class="wrap">
+    <div class="benefit"><span class="symbol">{{ icon('clipboard') | safe }}</span><div><strong>500 sq ft in OFW</strong><p>Exempt over-water cap in Outstanding Florida Waters (F.S. 403.813(1)(b))</p></div></div>
+    <div class="benefit"><span class="symbol">{{ icon('calendar') | safe }}</span><div><strong>1,000 sq ft outside OFW</strong><p>Exempt over-water cap outside OFW, and in artificial canals with roofs &amp; lifts counted in</p></div></div>
+    <div class="benefit"><span class="symbol">{{ icon('license') | safe }}</span><div><strong>Local rules still apply</strong><p>Exemptions do not waive submerged-land authorization or city/county requirements</p></div></div>
+  </div>
+</section>
+
+<div class="wrap block two-col">
+  <div class="prose permit-main">
+    <h2 id="which-path">Which path am I on?</h2>
+    <p>Use this table as a starting point only. Size caps, structure rules, and fees come from <a href="{{ src.statute.url }}" target="_blank" rel="noopener">F.S. 403.813(1)</a>, <a href="{{ src.rule.url }}" target="_blank" rel="noopener">rule 62-330.051(5)</a>, and the <a href="{{ src.factSheet.url }}" target="_blank" rel="noopener">FDEP fact sheet</a>. Confirm your site (including OFW or aquatic preserve status) with FDEP before you build.</p>
+
+    <div class="table-scroll" role="region" aria-labelledby="which-path" tabindex="0">
+      <table class="data-table">
+        <caption class="sr-only">Florida residential dock paths by size cap and FDEP fee</caption>
+        <thead>
+          <tr>
+            <th scope="col">Path</th>
+            <th scope="col">Size cap</th>
+            <th scope="col">FDEP fee</th>
+          </tr>
+        </thead>
+        <tbody>
+          {% for row in data.paths %}
+          <tr>
+            <th scope="row">{{ row.label }}</th>
+            <td>{{ row.size }}</td>
+            <td>{{ row.fee }}</td>
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+    <p class="small muted">*Online Self-Certification of exemption is free and is not available in aquatic preserves (FDEP fact sheet). Over-water area includes roofs, boat-cover canopies, elevated platforms, and decking.</p>
+
+    <h2 id="exempt-basics">Exempt private docks (F.S. 403.813(1)(b) &amp; rule 62-330.051(5)(b))</h2>
+    <p>A private dock, pier, or pilings may be exempt when it stays within the OFW / outside-OFW square-foot limits above and meets the other statutory conditions, including:</p>
+    <ul>
+      <li>Built on pilings or floating, with no fill or dredge beyond the pilings</li>
+      <li>Does not substantially impede water flow or create a navigational hazard</li>
+      <li>Recreational, noncommercial use</li>
+      <li>The sole exempt dock within 65 feet of shoreline (or one per platted lot if the lot has less than 65 feet of shoreline)</li>
+    </ul>
+    <p>Under rule 62-330.051(5)(b), exempt docks may include boat shelters, boat lifts, and roofs if the cumulative square footage of the dock plus associated structures over wetlands or surface waters stays within the 403.813(1)(b) limits. Structures may not be enclosed on more than three sides, and may not be used for residential habitation, commercial use, or storage beyond water-dependent recreational items.</p>
+    <p>In artificially created waterways and legally existing residential canal systems, F.S. 403.813(1)(i) and rule 62-330.051(5)(c) address private docks of 1,000 square feet or less (and seawalls in artificial waterways under (1)(i)), with roofs and lifts counted in the 1,000 under (5)(c), provided there is no water-quality violation, navigation impediment, or flood-control effect as stated in the statute.</p>
+
+    <h2 id="repair">Repair and replacement</h2>
+    <p>Under <a href="{{ src.statute.url }}" target="_blank" rel="noopener">F.S. 403.813(1)(d)</a>, replacement or repair of an existing dock may be exempt when there is no fill, the work stays within 5 feet of the same location, the structure is no larger than existing, and there is no added permanent aquatic-resource impact. Different materials and minor deviations needed to meet current construction standards are allowed.</p>
+    <p><a href="{{ src.rule.url }}" target="_blank" rel="noopener">Rule 62-330.051(5)(d)</a> adds that repair or replacement qualifies only if the existing structure is still functional, or was made non-functional within the last year by a discrete event such as a storm, flood, accident, or fire.</p>
+
+    <h2 id="lifts">Boat lifts, floating platforms, and canopies</h2>
+    <ul>
+      <li><strong>Counted in over-water area:</strong> roofs, boat-cover canopies, elevated platforms, and decking (FDEP fact sheet); shelters, lifts, and roofs under rule 62-330.051(5)(b)/(5)(c).</li>
+      <li><strong>Floating vessel platforms / floating boat lifts:</strong> F.S. 403.813(1)(s) — within a previously permitted slip, or not exceeding a combined 500 sq ft (200 sq ft in OFW) when associated with an exempt dock, a permitted dock with no defined slip, or attached to a bulkhead with no other docking structure; noncommercial use.</li>
+      <li><strong>Pile-supported boat lift:</strong> rule 62-330.051(5)(h) — inside an existing mooring area at a legally existing dock, if it does not conflict with permit conditions and adds no platforms, catwalks, or roofs.</li>
+    </ul>
+
+    <h2 id="aquatic-preserve">Aquatic preserves (fact sheet)</h2>
+    <p>The FDEP fact sheet notes that Self-Certification is not available in aquatic preserves. For single-family docks in aquatic preserves it describes a Letter of Consent for state submerged land, a 25-foot riparian setback (10 feet for marginal docks, with listed exceptions), an access walkway max 4 feet wide, a terminal platform max 160 square feet, no farther than −4 feet MLW depth, and no farther waterward than 500 feet from MHW or 20% of the waterbody width, whichever is less.</p>
+
+    <h2 id="general-individual">General Permit vs Individual ERP (fact sheet)</h2>
+    <p>A General Permit covers docks up to 2,000 square feet for one private noncommercial dock with no more than two vessels, an access walkway elevated and handrailed over resources, and a terminal platform not over resources ($250). An Individual ERP has no fixed size limit and covers multiple or commercial docks ($420; higher for 10 or more slips).</p>
+
+    <h2 id="check">How to check before you build</h2>
+    <div class="pricing-next-steps permit-steps">
+      <ol>
+        <li>
+          <strong>Start with FDEP Self-Certification</strong>
+          <span>Use the <a href="{{ src.depPortal.url }}" target="_blank" rel="noopener">DEP Business Portal</a> for online Self-Certification of exemption when available (free; not available in aquatic preserves per the fact sheet).</span>
+        </li>
+        <li>
+          <strong>Check OFW and aquatic preserve status</strong>
+          <span>Review your location in <a href="{{ src.mapDirect.url }}" target="_blank" rel="noopener">FDEP Map Direct</a> before you assume an exemption path.</span>
+        </li>
+        <li>
+          <strong>Get the local building permit</strong>
+          <span>F.S. 403.813 does not relieve local government requirements. Your city or county building permit is still typically required.</span>
+        </li>
+        <li>
+          <strong>Verify the contractor’s Florida license</strong>
+          <span>Confirm Marine Specialty or General Contractor status in the <a href="{{ src.dbprUrl }}" target="_blank" rel="noopener">Florida DBPR license search</a>.</span>
+        </li>
+      </ol>
+    </div>
+
+    <h2 id="sources">Sources</h2>
+    <ul class="source-list">
+      <li>{{ icon('check') | safe }}<span><a href="{{ src.statute.url }}" target="_blank" rel="noopener">{{ src.statute.label }}</a></span></li>
+      <li>{{ icon('check') | safe }}<span><a href="{{ src.rule.url }}" target="_blank" rel="noopener">{{ src.rule.label }}</a> · <a href="{{ src.rule.mirrorUrl }}" target="_blank" rel="noopener">Justia mirror</a></span></li>
+      <li>{{ icon('check') | safe }}<span><a href="{{ src.factSheet.url }}" target="_blank" rel="noopener">{{ src.factSheet.label }}</a></span></li>
+      <li>{{ icon('check') | safe }}<span><a href="{{ src.dbprUrl }}" target="_blank" rel="noopener">Florida DBPR license search</a></span></li>
+    </ul>
+    <p class="small muted">This page is not legal advice. Exemption and permit outcomes depend on your exact site and design. Confirm with FDEP and your city or county before you build or hire.</p>
+
+    <h2 id="faq">Questions homeowners ask</h2>
+    {% for item in data.faq %}
+    <details class="question"><summary>{{ item.q }}</summary><p>{{ item.a }}</p></details>
+    {% endfor %}
+  </div>
+
+  <aside class="sidebar">
+    <div class="panel guide">
+      <h2>{{ icon('map') | safe }}Related pages</h2>
+      <p>Browse Florida directories, then compare recent Cape Coral Marine Improvement filings when you are hiring in that market.</p>
+      <p><a href="{{ '/fl/' | url }}" class="textlink">Florida directory{{ icon('arrow') | safe }}</a></p>
+      <p><a href="{{ '/fl/cape-coral/' | url }}" class="textlink">Cape Coral directory{{ icon('arrow') | safe }}</a></p>
+      <p><a href="{{ '/cape-coral-dock-permits/' | url }}" class="textlink">Cape Coral permit leaderboard{{ icon('arrow') | safe }}</a></p>
+    </div>
+    {{ pitch('Marine contractor in Florida?', 'Claim or add your Dock Repair Pros listing so homeowners can find your profile next to local permit guidance.', '/claim-listing/', 'Claim or add a listing') | safe }}
+  </aside>
+</div>
+
+<section class="sell pattern">
+  <div class="wrap flex">
+    <div>
+      <p class="kicker">Next step</p>
+      <h2>Find Florida dock contractors</h2>
+      <p>Browse Florida listings, review Cape Coral permit filings, or request a Cape Coral-area quote.</p>
+    </div>
+    <div class="actions">
+      <a href="{{ '/fl/' | url }}" class="btn ghost">Florida directory</a>
+      <a href="{{ '/fl/cape-coral/' | url }}" class="btn ghost">Cape Coral listings</a>
+      <a href="{{ '/cape-coral-dock-permits/' | url }}" class="btn ghost">Cape Coral permits</a>
+      <a href="{{ '/fl/cape-coral/get-quotes/?from=permit-rules' | url }}" class="btn action">Request a quote</a>
+    </div>
+  </div>
+</section>
+<nav class="dock" aria-label="Quick actions" data-watch=".quote-cta, .sell .actions"><a href="{{ '/fl/cape-coral/get-quotes/?from=permit-rules' | url }}" class="btn action">Request a quote</a><a href="{{ '/fl/' | url }}" class="btn outline">Florida listings</a></nav>

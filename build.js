@@ -63,7 +63,8 @@ function removeGeneratedPages() {
     'privacy.md',
     'terms.md',
     'cape-coral-dock-permits.njk',
-    'cape-coral-get-quotes.njk'
+    'cape-coral-get-quotes.njk',
+    'fl-dock-permit-rules.njk'
   ]);
 
   fs.readdirSync(pagesDir, { withFileTypes: true }).forEach(entry => {
@@ -367,6 +368,7 @@ try {
     '/privacy/',
     '/terms/',
     '/cape-coral-dock-permits/',
+    '/fl/dock-permit-rules/',
     '/fl/cape-coral/get-quotes/',
     ...Object.keys(listingsByState).map(state => `/${state.toLowerCase()}/`),
     ...Object.keys(listingsByCity).map(key => {
