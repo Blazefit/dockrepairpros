@@ -9,6 +9,16 @@ templateEngineOverride: njk
 {% from "icons.njk" import icon %}
 {% from "panels.njk" import sources, pitch with context %}
 {% set stats = listingsData.stats %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "AboutPage",
+  "url": "{{ page.url | absoluteUrl }}",
+  "about": { "@id": "{{ config.domain }}{{ config.basePath }}/#organization" },
+  "mainEntity": { "@id": "{{ config.domain }}{{ config.basePath }}/#organization" },
+  "isPartOf": { "@id": "{{ config.domain }}{{ config.basePath }}/#website" }
+}
+</script>
 <section class="intro pattern">
   <div class="wrap">
     <nav aria-label="Breadcrumb" class="crumbs"><a href="{{ '/' | url }}">Home</a><span aria-hidden="true">/</span><span aria-current="page">About</span></nav>
