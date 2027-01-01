@@ -103,7 +103,7 @@
       <nav aria-label="Find {{ config.copy.tradeLabel }}"><strong>Find {{ config.copy.tradeLabel }}</strong>
         <a href="{{ '/#states' | url }}">Browse states</a>
         {% if topState %}<a href="{{ ('/' + topState.slug + '/') | url }}">{{ topState.name }} directory</a>{% endif %}
-        {% for s in config.services | selectattr('footer') %}<a href="{{ '/' | url }}?q={{ s.name | urlencode }}">{{ s.name }}</a>{% endfor %}
+        {% for s in config.services | selectattr('footer') %}<a href="{{ '/' | url }}?q={{ s.name | urlencode }}" rel="nofollow">{{ s.name }}</a>{% endfor %}
       </nav>
       <nav aria-label="For businesses"><strong>For businesses</strong>
         <a href="{{ '/claim-listing/' | url }}">Claim a listing</a>

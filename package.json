@@ -6,7 +6,7 @@
     "build": "node build.js",
     "serve": "npx @11ty/eleventy --serve",
     "clean": "rm -rf _site",
-    "test": "node scripts/test-licenses.mjs"
+    "test": "node scripts/test-robots.mjs && node scripts/test-licenses.mjs"
   },
   "keywords": [
     "directory",

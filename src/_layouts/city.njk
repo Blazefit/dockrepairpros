@@ -158,7 +158,7 @@ bodyClass: city
 </div>
 
 {% if state == 'FL' and city == 'Cape Coral' %}
-<nav class="dock" aria-label="Quick actions" data-watch=".quote-cta, .intro">{% if n > 1 and meta.services.length > 1 %}<a href="#listings" class="btn dark">{{ icon('sliders') | safe }}Filter services</a>{% else %}<a href="#listings" class="btn dark">{{ icon('search') | safe }}See {{ noun if n == 1 else nouns }}</a>{% endif %}<a href="{{ '/fl/cape-coral/get-quotes/?from=city-cape-coral' | url }}" class="btn action">Request a quote</a></nav>
+<nav class="dock" aria-label="Quick actions" data-watch=".quote-cta, .intro">{% if n > 1 and meta.services.length > 1 %}<a href="#listings" class="btn dark">{{ icon('sliders') | safe }}Filter services</a>{% else %}<a href="#listings" class="btn dark">{{ icon('search') | safe }}See {{ noun if n == 1 else nouns }}</a>{% endif %}<a href="{{ '/fl/cape-coral/get-quotes/?from=city-cape-coral' | url }}" class="btn action" rel="nofollow">Request a quote</a></nav>
 {% else %}
 <nav class="dock" aria-label="Quick actions" data-watch=".intro, .results-toolbar">{% if n > 1 and meta.services.length > 1 %}<a href="#listings" class="btn dark">{{ icon('sliders') | safe }}Filter services</a>{% else %}<a href="#listings" class="btn dark">{{ icon('search') | safe }}See {{ noun if n == 1 else nouns }}</a>{% endif %}<a href="{{ stateUrl }}" class="btn outline">Change city</a></nav>
 {% endif %}
