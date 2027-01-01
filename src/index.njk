@@ -79,8 +79,8 @@ bodyClass: home
 <section class="block wrap discovery home-services" id="services">
   <div class="section-head"><h2>What does your dock need?</h2>{% if topState %}<a href="{{ ('/' + topState.slug + '/') | url }}" class="textlink">Browse {{ topState.name }} cities</a>{% endif %}</div>
   <p>Browse contractors by the type of work you need.</p>
-  <div class="services">{% for s in artServices %}<a href="{{ '/' | url }}?q={{ s.name | urlencode }}" class="service"><span class="illustration art-{{ s.art }}" aria-hidden="true"></span><span>{{ s.name }}</span></a>{% endfor %}</div>
-  <p class="small muted">Also looking for seawall or bulkhead work? {% for s in config.services | rejectattr('art') %}<a href="{{ '/' | url }}?q={{ s.name | urlencode }}">{{ s.name }}</a>{% if not loop.last %} or {% endif %}{% endfor %}.</p>
+  <div class="services">{% for s in artServices %}<a href="{{ '/' | url }}?q={{ s.name | urlencode }}" class="service" rel="nofollow"><span class="illustration art-{{ s.art }}" aria-hidden="true"></span><span>{{ s.name }}</span></a>{% endfor %}</div>
+  <p class="small muted">Also looking for seawall or bulkhead work? {% for s in config.services | rejectattr('art') %}<a href="{{ '/' | url }}?q={{ s.name | urlencode }}" rel="nofollow">{{ s.name }}</a>{% if not loop.last %} or {% endif %}{% endfor %}.</p>
 </section>
 {% endif %}
 
